@@ -1,0 +1,43 @@
+language,query,topic,model,ms,precision,hit
+English,Learn artificial intelligence,AI models,tfidf,2.2066000383347273,0.0,0.0
+English,Learn artificial intelligence,AI models,en,2.8108999831601977,1.0,1.0
+Hindi,कृत्रिम बुद्धिमत्ता सीखें,AI models,tfidf,0.7112000021152198,0.0,0.0
+Hindi,कृत्रिम बुद्धिमत्ता सीखें,AI models,en,0.936600030399859,0.0,0.0
+Hinglish,AI model banana seekho,AI models,tfidf,1.2342000263743103,1.0,1.0
+Hinglish,AI model banana seekho,AI models,en,0.9515000274404883,1.0,1.0
+English,Improve communication skills,public speaking,tfidf,0.5175000405870378,0.0,0.0
+English,Improve communication skills,public speaking,en,0.5737000028602779,0.3,1.0
+Hindi,मंच पर बोलने का अभ्यास,public speaking,tfidf,0.6703999824821949,0.0,0.0
+Hindi,मंच पर बोलने का अभ्यास,public speaking,en,0.5945999873802066,0.0,0.0
+Hinglish,Stage par bolna kaise seekhe,public speaking,tfidf,0.7970999577082694,0.0,0.0
+Hinglish,Stage par bolna kaise seekhe,public speaking,en,0.8662000182084739,0.0,0.0
+English,Beginner fitness exercises,bodyweight exercises,tfidf,0.6503000040538609,1.0,1.0
+English,Beginner fitness exercises,bodyweight exercises,en,0.7023999933153391,1.0,1.0
+Hindi,बिना उपकरण की कसरत,bodyweight exercises,tfidf,0.4668000037781894,0.0,0.0
+Hindi,बिना उपकरण की कसरत,bodyweight exercises,en,0.8572000078856945,0.0,0.0
+Hinglish,Bina equipment ke bodyweight workout,bodyweight exercises,tfidf,0.9682000381872058,1.0,1.0
+Hinglish,Bina equipment ke bodyweight workout,bodyweight exercises,en,0.9661000221967697,1.0,1.0
+English,Life on a university campus,college life,tfidf,0.58970000827685,0.0,0.0
+English,Life on a university campus,college life,en,0.658300006762147,1.0,1.0
+Hindi,कॉलेज की ज़िंदगी,college life,tfidf,0.4255000385455787,0.0,0.0
+Hindi,कॉलेज की ज़िंदगी,college life,en,0.6334999925456941,0.0,0.0
+Hinglish,College ki masti,college life,tfidf,0.4971000016666949,1.0,1.0
+Hinglish,College ki masti,college life,en,0.6513999542221427,1.0,1.0
+English,Planning a monthly budget,budgeting,tfidf,0.6871999939903617,0.0,0.0
+English,Planning a monthly budget,budgeting,en,0.9669999708421528,1.0,1.0
+Hindi,महीने का बजट बनाना,budgeting,tfidf,0.7033000001683831,0.0,0.0
+Hindi,महीने का बजट बनाना,budgeting,en,0.7063999655656517,0.0,0.0
+Hinglish,Har mahine ka budget kaise banaye,budgeting,tfidf,0.41530001908540726,0.0,0.0
+Hinglish,Har mahine ka budget kaise banaye,budgeting,en,0.5996000254526734,1.0,1.0
+English,How to earn money online,,tfidf,0.37590001011267304,,
+English,How to earn money online,,en,0.5753000150434673,,
+Hinglish,Ghar baithe paise kaise kamaye,,tfidf,0.3530000103637576,,
+Hinglish,Ghar baithe paise kaise kamaye,,en,0.5822000093758106,,
+Hindi,बिना पैसे लगाए बिजनेस,,tfidf,0.6793999928049743,,
+Hindi,बिना पैसे लगाए बिजनेस,,en,0.6779999821446836,,
+English,Funny gaming videos,,tfidf,0.7723000016994774,,
+English,Funny gaming videos,,en,0.5856999778188765,,
+English,Horror gameplay,,tfidf,0.33350003650411963,,
+English,Horror gameplay,,en,0.4220000118948519,,
+English,Budget travel in India,,tfidf,0.40960003389045596,,
+English,Budget travel in India,,en,0.37209998117759824,,

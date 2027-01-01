@@ -1,0 +1,19 @@
+
+Running 10 tests using 1 worker
+
+(node:33652) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  1 tests\studio.spec.ts:19:1 › Creator overview, dates, retention, topics, planner, experiment and reports (26.7s)
+  ok  2 tests\studio.spec.ts:101:3 › YouTube CSV preview, mapping, analytics and rollback (3.7s)
+  ok  3 tests\studio.spec.ts:101:3 › Instagram CSV preview, mapping, analytics and rollback (3.9s)
+  ok  4 tests\ui.spec.ts:57:1 › registration, onboarding, live ranking, explanation and feedback (8.3s)
+  ok  5 tests\ui.spec.ts:97:1 › login, search comparison, history and algorithm lab (15.6s)
+  ok  6 tests\ui.spec.ts:133:1 › private MP4 import, playback, shorts and real analytics (8.5s)
+  ok  7 tests\ui.spec.ts:167:1 › desktop routes, viewport checks and mobile navigation (19.5s)
+http 503 http://127.0.0.1:5188/api/v1/recommendations/feed
+http 503 http://127.0.0.1:5188/api/v1/recommendations/feed
+  ok  8 tests\ui.spec.ts:212:1 › temporary demo and server failure recovery (3.2s)
+  ok  9 tests\ui.spec.ts:231:1 › session expiry returns to login and light mode works (2.6s)
+  ok 10 tests\ui.spec.ts:241:1 › administrator aggregates and status (2.3s)
+
+  10 passed (1.6m)

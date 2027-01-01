@@ -1,0 +1,22 @@
+language,query,topic,model,ms,precision,hit
+English,Learn artificial intelligence,AI models,multi,0.9146000375039876,1.0,1.0
+Hindi,कृत्रिम बुद्धिमत्ता सीखें,AI models,multi,0.5824000108987093,0.9,1.0
+Hinglish,AI model banana seekho,AI models,multi,0.6587000098079443,1.0,1.0
+English,Improve communication skills,public speaking,multi,0.6458000279963017,0.3,1.0
+Hindi,मंच पर बोलने का अभ्यास,public speaking,multi,0.6001000292599201,0.9,1.0
+Hinglish,Stage par bolna kaise seekhe,public speaking,multi,0.7390000391751528,0.0,0.0
+English,Beginner fitness exercises,bodyweight exercises,multi,0.7925999816507101,0.8,1.0
+Hindi,बिना उपकरण की कसरत,bodyweight exercises,multi,0.6075000273995101,0.0,0.0
+Hinglish,Bina equipment ke bodyweight workout,bodyweight exercises,multi,0.41370000690221786,1.0,1.0
+English,Life on a university campus,college life,multi,0.7399999885819852,1.0,1.0
+Hindi,कॉलेज की ज़िंदगी,college life,multi,0.7367999642156065,1.0,1.0
+Hinglish,College ki masti,college life,multi,0.7289000204764307,1.0,1.0
+English,Planning a monthly budget,budgeting,multi,0.45250001130625606,1.0,1.0
+Hindi,महीने का बजट बनाना,budgeting,multi,0.3755000070668757,1.0,1.0
+Hinglish,Har mahine ka budget kaise banaye,budgeting,multi,0.3361999988555908,1.0,1.0
+English,How to earn money online,,multi,0.35230000503361225,,
+Hinglish,Ghar baithe paise kaise kamaye,,multi,0.36339997313916683,,
+Hindi,बिना पैसे लगाए बिजनेस,,multi,0.3480999730527401,,
+English,Funny gaming videos,,multi,0.34710002364590764,,
+English,Horror gameplay,,multi,0.33710000570863485,,
+English,Budget travel in India,,multi,0.32890000147745013,,

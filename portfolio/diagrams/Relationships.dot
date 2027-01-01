@@ -1,0 +1,6 @@
+digraph G {graph [bgcolor="transparent" rankdir=LR pad=0.16 nodesep=.24 ranksep=.38];node [shape=box style="rounded,filled" color="#a2a6d0" fillcolor="#f2f3fc" fontname="Arial" fontcolor="#1a2042" fontsize=15 margin=".17,.12"];edge [color="#7464aa" penwidth=1.5 arrowsize=.7];accounts [fillcolor="#dfd7ff"]
+accounts->viewing_sessions;accounts->refresh_sessions;accounts->studio_profiles;accounts->local_media
+viewing_sessions->events;videos->events;local_media->playback_events
+studio_profiles->studio_batches;studio_profiles->studio_ideas;studio_profiles->studio_experiments
+studio_batches->studio_daily;studio_batches->studio_snapshots;studio_batches->studio_retention;studio_ideas->studio_calendar
+studio_profiles[fillcolor="#dcf6f7"];studio_batches[fillcolor="#dcf6f7"]}

@@ -1,0 +1,55 @@
+name: RC verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  portable:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: python -m pip install -r requirements-lite.txt && python -m pip check
+      - run: python -m pytest -q tests/test_phase1.py backend/tests/test_release.py -k 'not pg_restore'
+        env:
+          RECMIND_LITE: '1'
+      - run: npm ci && npm run unit && npm run build
+        working-directory: frontend
+      - run: python tools/check_release.py
+      - run: docker compose config --quiet
+        env:
+          APP_KEY: validation-only-not-a-deployed-key
+          DB_PASSWORD: validation-only
+          PG_ADMIN_PASSWORD: validation-only
+  integration:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'workflow_dispatch'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: python -m pip install --no-deps torch==2.10.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: python -m pip install -r requirements.txt && python -m pip check
+      - run: python -m src.recommendation.model_files
+      - run: python -m pytest -q tests backend/tests
+        env:
+          RECMIND_INTEGRATION: '1'
+          OMP_NUM_THREADS: '2'
+      - run: npm ci && npm run build && npx playwright install --with-deps chrome
+        working-directory: frontend
+      - run: python -m backend.browser_qa
+        env:
+          OMP_NUM_THREADS: '2'
+

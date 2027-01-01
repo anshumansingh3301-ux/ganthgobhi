@@ -1,0 +1,138 @@
+{
+  "frozen": true,
+  "selection": "validation NDCG10",
+  "key": "en",
+  "fields": "full",
+  "multi": false,
+  "order": [
+    "semantic",
+    "content",
+    "item",
+    "user",
+    "als",
+    "popularity"
+  ],
+  "winner": "optimized",
+  "semantic_best": "six_adaptive",
+  "configs": {
+    "six_weighted": {
+      "weights": [
+        0.4,
+        0.2,
+        0.2,
+        0.1,
+        0.08,
+        0.02
+      ],
+      "strategy": "weighted",
+      "pool": 100,
+      "penalty": 0,
+      "cap": 10,
+      "explore": 0,
+      "floor": 0.25,
+      "seed": 7445
+    },
+    "six_adaptive": {
+      "weights": [
+        0.4,
+        0.2,
+        0.2,
+        0.1,
+        0.08,
+        0.02
+      ],
+      "strategy": "adaptive",
+      "pool": 25,
+      "penalty": 0,
+      "cap": 10,
+      "explore": 0,
+      "floor": 0.25,
+      "seed": 7445
+    },
+    "six_rrf": {
+      "weights": [
+        0.4,
+        0.2,
+        0.2,
+        0.1,
+        0.08,
+        0.02
+      ],
+      "strategy": "rrf",
+      "pool": 25,
+      "penalty": 0,
+      "cap": 10,
+      "explore": 0,
+      "floor": 0.25,
+      "seed": 7445
+    },
+    "initial": {
+      "weights": [
+        0.25,
+        0.2,
+        0.25,
+        0.15,
+        0.1,
+        0.05
+      ],
+      "strategy": "weighted",
+      "pool": 100,
+      "penalty": 0,
+      "cap": 10,
+      "explore": 0,
+      "floor": 0.25,
+      "seed": 7445
+    },
+    "balanced": {
+      "weights": [
+        0.4,
+        0.2,
+        0.2,
+        0.1,
+        0.08,
+        0.02
+      ],
+      "strategy": "adaptive",
+      "pool": 25,
+      "penalty": 0.12,
+      "cap": 7,
+      "explore": 0.02,
+      "floor": 0.3,
+      "seed": 7445
+    },
+    "high_diversity": {
+      "weights": [
+        0.4,
+        0.2,
+        0.2,
+        0.1,
+        0.08,
+        0.02
+      ],
+      "strategy": "adaptive",
+      "pool": 25,
+      "penalty": 0.32,
+      "cap": 4,
+      "explore": 0.05,
+      "floor": 0.22,
+      "seed": 7445
+    },
+    "new_content": {
+      "weights": [
+        0.4,
+        0.2,
+        0.2,
+        0.1,
+        0.08,
+        0.02
+      ],
+      "strategy": "adaptive",
+      "pool": 25,
+      "penalty": 0.12,
+      "cap": 6,
+      "explore": 0.22,
+      "floor": 0.25,
+      "seed": 7445
+    }
+  }
+}

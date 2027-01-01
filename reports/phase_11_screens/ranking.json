@@ -1,0 +1,23 @@
+{
+  "before": [
+    "Arcade challenge",
+    "Arcade racing",
+    "City walks",
+    "Python hardware",
+    "Python systems"
+  ],
+  "after": [
+    "Python hardware",
+    "Arcade challenge",
+    "Python systems",
+    "Arcade racing",
+    "City walks"
+  ],
+  "restart": [
+    "Python hardware",
+    "Arcade challenge",
+    "Python systems",
+    "Arcade racing",
+    "City walks"
+  ]
+}

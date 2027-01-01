@@ -1,0 +1,42 @@
+{
+  "key": "multi",
+  "cuda": true,
+  "device": "cuda",
+  "metadata": {
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "packages": {
+      "torch": "2.10.0+cu128",
+      "sentence-transformers": "5.2.3",
+      "transformers": "4.57.6",
+      "numpy": "2.2.6"
+    }
+  },
+  "rows": 5000,
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "free_total_MiB": [
+    5080,
+    6140
+  ],
+  "cpu_128_s": 1.90954939997755,
+  "cpu_tensor": true,
+  "cuda_128_s": 0.09894659998826683,
+  "cuda_tensor": true,
+  "min_cpu_gpu_cos": 0.9999998807907104,
+  "full": {
+    "seconds": 3.4302054999861866,
+    "encoded": 5000,
+    "dimensions": 384,
+    "MiB": 7.32421875
+  },
+  "short": {
+    "seconds": 2.4560507999849506,
+    "encoded": 5000,
+    "dimensions": 384,
+    "MiB": 7.32421875
+  },
+  "peak_cuda_MiB": 479.27197265625,
+  "batch": 16,
+  "actual_device": "cuda:0",
+  "peak_process_MiB": 1656.73046875
+}

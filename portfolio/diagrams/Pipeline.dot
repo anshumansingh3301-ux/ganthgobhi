@@ -1,0 +1,9 @@
+digraph G {graph [bgcolor="transparent" rankdir=TB pad=0.16 nodesep=.24 ranksep=.38];node [shape=box style="rounded,filled" color="#a2a6d0" fillcolor="#f2f3fc" fontname="Arial" fontcolor="#1a2042" fontsize=15 margin=".17,.12"];edge [color="#7464aa" penwidth=1.5 arrowsize=.7];History[label="Preferences + session",fillcolor="#dfd7ff"]
+History->Text;History->Neighbours;History->Factors
+Text[label="TF-IDF + MiniLM"];Neighbours[label="Item / user KNN"];Factors[label="Implicit ALS"]
+Text->Pool;Neighbours->Pool;Factors->Pool
+Pool[label="Merge candidates",fillcolor="#dcf6f7"]
+Pool->Default;Pool->Test
+Default[label="Optimized hybrid"];Test[label="LambdaMART experiment"]
+Default->Policy;Test->Policy
+Policy[label="Diversity and top ten",fillcolor="#dfd7ff"]}

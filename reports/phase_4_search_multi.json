@@ -1,0 +1,548 @@
+[
+  {
+    "language": "English",
+    "query": "Learn artificial intelligence",
+    "topic": "AI models",
+    "model": "multi",
+    "ms": 0.9146000375039876,
+    "precision": 1.0,
+    "hit": 1,
+    "top": [
+      {
+        "id": "V0828",
+        "title": "A quick intro to AI models - Viewer Q&A",
+        "score": 0.48791080713272095
+      },
+      {
+        "id": "V0818",
+        "title": "The best of AI models - Viewer Q&A",
+        "score": 0.45645469427108765
+      },
+      {
+        "id": "V0829",
+        "title": "A quick intro to AI models - Creator diary",
+        "score": 0.4554848074913025
+      }
+    ]
+  },
+  {
+    "language": "Hindi",
+    "query": "कृत्रिम बुद्धिमत्ता सीखें",
+    "topic": "AI models",
+    "model": "multi",
+    "ms": 0.5824000108987093,
+    "precision": 0.9,
+    "hit": 1,
+    "top": [
+      {
+        "id": "V0828",
+        "title": "A quick intro to AI models - Viewer Q&A",
+        "score": 0.47332972288131714
+      },
+      {
+        "id": "V0829",
+        "title": "A quick intro to AI models - Creator diary",
+        "score": 0.46446454524993896
+      },
+      {
+        "id": "V0839",
+        "title": "Revisiting AI models - Creator diary",
+        "score": 0.45396849513053894
+      }
+    ]
+  },
+  {
+    "language": "Hinglish",
+    "query": "AI model banana seekho",
+    "topic": "AI models",
+    "model": "multi",
+    "ms": 0.6587000098079443,
+    "precision": 1.0,
+    "hit": 1,
+    "top": [
+      {
+        "id": "V0829",
+        "title": "A quick intro to AI models - Creator diary",
+        "score": 0.3930971324443817
+      },
+      {
+        "id": "V0839",
+        "title": "Revisiting AI models - Creator diary",
+        "score": 0.38257840275764465
+      },
+      {
+        "id": "V0849",
+        "title": "The story of AI models - Creator diary",
+        "score": 0.38120993971824646
+      }
+    ]
+  },
+  {
+    "language": "English",
+    "query": "Improve communication skills",
+    "topic": "public speaking",
+    "model": "multi",
+    "ms": 0.6458000279963017,
+    "precision": 0.3,
+    "hit": 1,
+    "top": [
+      {
+        "id": "V1618",
+        "title": "The best of memory techniques - Viewer Q&A",
+        "score": 0.42463600635528564
+      },
+      {
+        "id": "V1718",
+        "title": "The best of public speaking - Viewer Q&A",
+        "score": 0.401882529258728
+      },
+      {
+        "id": "V1620",
+        "title": "The best of memory techniques - Expert reactions",
+        "score": 0.37366983294487
+      }
+    ]
+  },
+  {
+    "language": "Hindi",
+    "query": "मंच पर बोलने का अभ्यास",
+    "topic": "public speaking",
+    "model": "multi",
+    "ms": 0.6001000292599201,
+    "precision": 0.9,
+    "hit": 1,
+    "top": [
+      {
+        "id": "V1739",
+        "title": "Revisiting public speaking - Creator diary",
+        "score": 0.5054126977920532
+      },
+      {
+        "id": "V1714",
+        "title": "Behind the scenes of public speaking - Creator diary",
+        "score": 0.492523193359375
+      },
+      {
+        "id": "V1729",
+        "title": "A quick intro to public speaking - Creator diary",
+        "score": 0.4901614487171173
+      }
+    ]
+  },
+  {
+    "language": "Hinglish",
+    "query": "Stage par bolna kaise seekhe",
+    "topic": "public speaking",
+    "model": "multi",
+    "ms": 0.7390000391751528,
+    "precision": 0.0,
+    "hit": 0,
+    "top": [
+      {
+        "id": "V4639",
+        "title": "Revisiting stage magic - Creator diary",
+        "score": 0.33507657051086426
+      },
+      {
+        "id": "V4629",
+        "title": "A quick intro to stage magic - Creator diary",
+        "score": 0.3290853500366211
+      },
+      {
+        "id": "V4619",
+        "title": "The best of stage magic - Creator diary",
+        "score": 0.3236607015132904
+      }
+    ]
+  },
+  {
+    "language": "English",
+    "query": "Beginner fitness exercises",
+    "topic": "bodyweight exercises",
+    "model": "multi",
+    "ms": 0.7925999816507101,
+    "precision": 0.8,
+    "hit": 1,
+    "top": [
+      {
+        "id": "V3429",
+        "title": "A quick intro to bodyweight exercises - Creator diary",
+        "score": 0.6120574474334717
+      },
+      {
+        "id": "V3409",
+        "title": "My first week with bodyweight exercises - Creator diary",
+        "score": 0.6093623638153076
+      },
+      {
+        "id": "V3439",
+        "title": "Revisiting bodyweight exercises - Creator diary",
+        "score": 0.6064377427101135
+      }
+    ]
+  },
+  {
+    "language": "Hindi",
+    "query": "बिना उपकरण की कसरत",
+    "topic": "bodyweight exercises",
+    "model": "multi",
+    "ms": 0.6075000273995101,
+    "precision": 0.0,
+    "hit": 0,
+    "top": [
+      {
+        "id": "V0877",
+        "title": "A quick intro to mechanical keyboards - Deep dive",
+        "score": 0.3185989558696747
+      },
+      {
+        "id": "V0897",
+        "title": "The story of mechanical keyboards - Deep dive",
+        "score": 0.3145771622657776
+      },
+      {
+        "id": "V0892",
+        "title": "A fresh take on mechanical keyboards - Deep dive",
+        "score": 0.307255357503891
+      }
+    ]
+  },
+  {
+    "language": "Hinglish",
+    "query": "Bina equipment ke bodyweight workout",
+    "topic": "bodyweight exercises",
+    "model": "multi",
+    "ms": 0.41370000690221786,
+    "precision": 1.0,
+    "hit": 1,
+    "top": [
+      {
+        "id": "V3439",
+        "title": "Revisiting bodyweight exercises - Creator diary",
+        "score": 0.6037335395812988
+      },
+      {
+        "id": "V3429",
+        "title": "A quick intro to bodyweight exercises - Creator diary",
+        "score": 0.5807594060897827
+      },
+      {
+        "id": "V3444",
+        "title": "A fresh take on bodyweight exercises - Creator diary",
+        "score": 0.5712642669677734
+      }
+    ]
+  },
+  {
+    "language": "English",
+    "query": "Life on a university campus",
+    "topic": "college life",
+    "model": "multi",
+    "ms": 0.7399999885819852,
+    "precision": 1.0,
+    "hit": 1,
+    "top": [
+      {
+        "id": "V2089",
+        "title": "Revisiting college life - Creator diary",
+        "score": 0.5422832369804382
+      },
+      {
+        "id": "V2099",
+        "title": "The story of college life - Creator diary",
+        "score": 0.5265106558799744
+      },
+      {
+        "id": "V2064",
+        "title": "Behind the scenes of college life - Creator diary",
+        "score": 0.5247707366943359
+      }
+    ]
+  },
+  {
+    "language": "Hindi",
+    "query": "कॉलेज की ज़िंदगी",
+    "topic": "college life",
+    "model": "multi",
+    "ms": 0.7367999642156065,
+    "precision": 1.0,
+    "hit": 1,
+    "top": [
+      {
+        "id": "V2086",
+        "title": "Revisiting college life - Quick highlights",
+        "score": 0.6011675596237183
+      },
+      {
+        "id": "V2089",
+        "title": "Revisiting college life - Creator diary",
+        "score": 0.6007351875305176
+      },
+      {
+        "id": "V2069",
+        "title": "The best of college life - Creator diary",
+        "score": 0.5884512066841125
+      }
+    ]
+  },
+  {
+    "language": "Hinglish",
+    "query": "College ki masti",
+    "topic": "college life",
+    "model": "multi",
+    "ms": 0.7289000204764307,
+    "precision": 1.0,
+    "hit": 1,
+    "top": [
+      {
+        "id": "V2089",
+        "title": "Revisiting college life - Creator diary",
+        "score": 0.36047911643981934
+      },
+      {
+        "id": "V2086",
+        "title": "Revisiting college life - Quick highlights",
+        "score": 0.3501194715499878
+      },
+      {
+        "id": "V2069",
+        "title": "The best of college life - Creator diary",
+        "score": 0.3461635112762451
+      }
+    ]
+  },
+  {
+    "language": "English",
+    "query": "Planning a monthly budget",
+    "topic": "budgeting",
+    "model": "multi",
+    "ms": 0.45250001130625606,
+    "precision": 1.0,
+    "hit": 1,
+    "top": [
+      {
+        "id": "V1039",
+        "title": "Revisiting budgeting - Creator diary",
+        "score": 0.5261647701263428
+      },
+      {
+        "id": "V1009",
+        "title": "My first week with budgeting - Creator diary",
+        "score": 0.5243183374404907
+      },
+      {
+        "id": "V1029",
+        "title": "A quick intro to budgeting - Creator diary",
+        "score": 0.523364782333374
+      }
+    ]
+  },
+  {
+    "language": "Hindi",
+    "query": "महीने का बजट बनाना",
+    "topic": "budgeting",
+    "model": "multi",
+    "ms": 0.3755000070668757,
+    "precision": 1.0,
+    "hit": 1,
+    "top": [
+      {
+        "id": "V1039",
+        "title": "Revisiting budgeting - Creator diary",
+        "score": 0.5302938222885132
+      },
+      {
+        "id": "V1029",
+        "title": "A quick intro to budgeting - Creator diary",
+        "score": 0.5286593437194824
+      },
+      {
+        "id": "V1009",
+        "title": "My first week with budgeting - Creator diary",
+        "score": 0.5225168466567993
+      }
+    ]
+  },
+  {
+    "language": "Hinglish",
+    "query": "Har mahine ka budget kaise banaye",
+    "topic": "budgeting",
+    "model": "multi",
+    "ms": 0.3361999988555908,
+    "precision": 1.0,
+    "hit": 1,
+    "top": [
+      {
+        "id": "V1039",
+        "title": "Revisiting budgeting - Creator diary",
+        "score": 0.4866943955421448
+      },
+      {
+        "id": "V1019",
+        "title": "The best of budgeting - Creator diary",
+        "score": 0.4841327667236328
+      },
+      {
+        "id": "V1029",
+        "title": "A quick intro to budgeting - Creator diary",
+        "score": 0.4839251637458801
+      }
+    ]
+  },
+  {
+    "language": "English",
+    "query": "How to earn money online",
+    "topic": null,
+    "model": "multi",
+    "ms": 0.35230000503361225,
+    "precision": null,
+    "hit": null,
+    "top": [
+      {
+        "id": "V1254",
+        "title": "A closer look at cash flow - Creator diary",
+        "score": 0.26191914081573486
+      },
+      {
+        "id": "V1279",
+        "title": "A quick intro to cash flow - Creator diary",
+        "score": 0.2611028254032135
+      },
+      {
+        "id": "V1289",
+        "title": "Revisiting cash flow - Creator diary",
+        "score": 0.2577773332595825
+      }
+    ]
+  },
+  {
+    "language": "Hinglish",
+    "query": "Ghar baithe paise kaise kamaye",
+    "topic": null,
+    "model": "multi",
+    "ms": 0.36339997313916683,
+    "precision": null,
+    "hit": null,
+    "top": [
+      {
+        "id": "V4019",
+        "title": "The best of Himalayan treks - Creator diary",
+        "score": 0.26534193754196167
+      },
+      {
+        "id": "V4039",
+        "title": "Revisiting Himalayan treks - Creator diary",
+        "score": 0.2522593140602112
+      },
+      {
+        "id": "V4029",
+        "title": "A quick intro to Himalayan treks - Creator diary",
+        "score": 0.25155800580978394
+      }
+    ]
+  },
+  {
+    "language": "Hindi",
+    "query": "बिना पैसे लगाए बिजनेस",
+    "topic": null,
+    "model": "multi",
+    "ms": 0.3480999730527401,
+    "precision": null,
+    "hit": null,
+    "top": [
+      {
+        "id": "V1279",
+        "title": "A quick intro to cash flow - Creator diary",
+        "score": 0.27517735958099365
+      },
+      {
+        "id": "V1299",
+        "title": "The story of cash flow - Creator diary",
+        "score": 0.2703120708465576
+      },
+      {
+        "id": "V1264",
+        "title": "Behind the scenes of cash flow - Creator diary",
+        "score": 0.2692583203315735
+      }
+    ]
+  },
+  {
+    "language": "English",
+    "query": "Funny gaming videos",
+    "topic": null,
+    "model": "multi",
+    "ms": 0.34710002364590764,
+    "precision": null,
+    "hit": null,
+    "top": [
+      {
+        "id": "V4696",
+        "title": "The story of animation - Quick highlights",
+        "score": 0.46668946743011475
+      },
+      {
+        "id": "V4651",
+        "title": "A closer look at animation - Quick highlights",
+        "score": 0.46479371190071106
+      },
+      {
+        "id": "V4691",
+        "title": "A fresh take on animation - Quick highlights",
+        "score": 0.4497950077056885
+      }
+    ]
+  },
+  {
+    "language": "English",
+    "query": "Horror gameplay",
+    "topic": null,
+    "model": "multi",
+    "ms": 0.33710000570863485,
+    "precision": null,
+    "hit": null,
+    "top": [
+      {
+        "id": "V0148",
+        "title": "The story of survival builds - Viewer Q&A",
+        "score": 0.45655950903892517
+      },
+      {
+        "id": "V0108",
+        "title": "My first week with survival builds - Viewer Q&A",
+        "score": 0.447506844997406
+      },
+      {
+        "id": "V0113",
+        "title": "Behind the scenes of survival builds - Viewer Q&A",
+        "score": 0.4474773406982422
+      }
+    ]
+  },
+  {
+    "language": "English",
+    "query": "Budget travel in India",
+    "topic": null,
+    "model": "multi",
+    "ms": 0.32890000147745013,
+    "precision": null,
+    "hit": null,
+    "top": [
+      {
+        "id": "V1037",
+        "title": "Revisiting budgeting - Deep dive",
+        "score": 0.41915738582611084
+      },
+      {
+        "id": "V1017",
+        "title": "The best of budgeting - Deep dive",
+        "score": 0.3929809331893921
+      },
+      {
+        "id": "V1039",
+        "title": "Revisiting budgeting - Creator diary",
+        "score": 0.39237692952156067
+      }
+    ]
+  }
+]

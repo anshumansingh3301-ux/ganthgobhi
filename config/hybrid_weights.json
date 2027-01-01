@@ -1,0 +1,129 @@
+{
+  "order": [
+    "content",
+    "item",
+    "user",
+    "als",
+    "popularity"
+  ],
+  "fixed": {
+    "w": [
+      0.35,
+      0.3,
+      0.2,
+      0.1,
+      0.05
+    ],
+    "strategy": "weighted",
+    "pool": 50,
+    "thresholds": [
+      5,
+      20,
+      40
+    ],
+    "diversity": 0.0,
+    "exploration": 0.0,
+    "seed": 7445,
+    "rare": 5
+  },
+  "rrf": {
+    "w": [
+      0.6,
+      0.18,
+      0.12,
+      0.07,
+      0.03
+    ],
+    "strategy": "rrf",
+    "pool": 25,
+    "thresholds": [
+      5,
+      20,
+      40
+    ],
+    "diversity": 0.0,
+    "exploration": 0.0,
+    "seed": 7445,
+    "rare": 5
+  },
+  "adaptive": {
+    "w": [
+      0.35,
+      0.3,
+      0.2,
+      0.1,
+      0.05
+    ],
+    "strategy": "adaptive",
+    "pool": 100,
+    "thresholds": [
+      8,
+      30,
+      45
+    ],
+    "diversity": 0.0,
+    "exploration": 0.0,
+    "seed": 7445,
+    "rare": 5
+  },
+  "optimized": {
+    "w": [
+      0.35,
+      0.3,
+      0.2,
+      0.1,
+      0.05
+    ],
+    "strategy": "adaptive",
+    "pool": 100,
+    "thresholds": [
+      8,
+      30,
+      45
+    ],
+    "diversity": 0.0,
+    "exploration": 0.0,
+    "seed": 7445,
+    "rare": 5
+  },
+  "diverse": {
+    "w": [
+      0.35,
+      0.3,
+      0.2,
+      0.1,
+      0.05
+    ],
+    "strategy": "adaptive",
+    "pool": 100,
+    "thresholds": [
+      8,
+      30,
+      45
+    ],
+    "diversity": 0.04,
+    "exploration": 0.12,
+    "seed": 7445,
+    "rare": 5
+  },
+  "unreranked": {
+    "w": [
+      0.35,
+      0.3,
+      0.2,
+      0.1,
+      0.05
+    ],
+    "strategy": "adaptive",
+    "pool": 100,
+    "thresholds": [
+      8,
+      30,
+      45
+    ],
+    "diversity": 0.0,
+    "exploration": 0.0,
+    "seed": 7445,
+    "rare": 5
+  }
+}

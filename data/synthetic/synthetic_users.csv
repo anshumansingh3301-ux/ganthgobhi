@@ -1,0 +1,1001 @@
+user_id,primary,secondary,favorite_topic
+U0001,Comedy,Science,pet bloopers
+U0002,Entertainment,Travel,animation
+U0003,Comedy,Education,school sketches
+U0004,Science,Entertainment,chemistry experiments
+U0005,Entertainment,Technology,talent shows
+U0006,Science,Gaming,genetics
+U0007,Fitness,Gaming,core workouts
+U0008,Gaming,Entertainment,level design
+U0009,Science,Education,volcanoes
+U0010,Technology,Science,Python automation
+U0011,Travel,Education,street food
+U0012,Comedy,Daily Vlogs,parodies
+U0013,Science,Finance,volcanoes
+U0014,Education,Comedy,public speaking
+U0015,Entertainment,Finance,music festivals
+U0016,Entertainment,Gaming,dance battles
+U0017,Travel,Comedy,island hopping
+U0018,Science,Travel,climate science
+U0019,Gaming,Technology,puzzle games
+U0020,Travel,Technology,Himalayan treks
+U0021,Science,Gaming,chemistry experiments
+U0022,Comedy,Technology,parodies
+U0023,Travel,Entertainment,Tokyo trains
+U0024,Gaming,Education,level design
+U0025,Education,Gaming,memory techniques
+U0026,Gaming,Entertainment,strategy games
+U0027,Gaming,Daily Vlogs,boss fights
+U0028,Education,Travel,creative writing
+U0029,Comedy,Travel,dad jokes
+U0030,Travel,Education,island hopping
+U0031,Gaming,Travel,puzzle games
+U0032,Daily Vlogs,Comedy,cafe shifts
+U0033,Technology,Science,phone cameras
+U0034,Science,Fitness,marine biology
+U0035,Fitness,Gaming,cycling
+U0036,Travel,Fitness,Tokyo trains
+U0037,Finance,Daily Vlogs,credit scores
+U0038,Finance,Entertainment,bank fees
+U0039,Daily Vlogs,Gaming,morning routines
+U0040,Gaming,Technology,racing games
+U0041,Finance,Entertainment,inflation
+U0042,Education,Fitness,study habits
+U0043,Comedy,Technology,office jokes
+U0044,Fitness,Travel,weight training
+U0045,Technology,Travel,mechanical keyboards
+U0046,Science,Finance,quantum physics
+U0047,Daily Vlogs,Education,city walks
+U0048,Travel,Gaming,street food
+U0049,Daily Vlogs,Entertainment,meal prep
+U0050,Science,Technology,genetics
+U0051,Technology,Finance,phone cameras
+U0052,Travel,Technology,heritage walks
+U0053,Entertainment,Daily Vlogs,drama series
+U0054,Education,Science,calculus
+U0055,Finance,Fitness,cash flow
+U0056,Travel,Comedy,heritage walks
+U0057,Daily Vlogs,Education,family dinners
+U0058,Gaming,Education,level design
+U0059,Science,Travel,quantum physics
+U0060,Fitness,Science,core workouts
+U0061,Education,Finance,memory techniques
+U0062,Daily Vlogs,Science,meal prep
+U0063,Education,Technology,public speaking
+U0064,Gaming,Comedy,puzzle games
+U0065,Comedy,Finance,comic timing
+U0066,Comedy,Entertainment,office jokes
+U0067,Finance,Fitness,compound interest
+U0068,Gaming,Finance,speedrunning
+U0069,Science,Education,black holes
+U0070,Technology,Entertainment,PC building
+U0071,Finance,Technology,bank fees
+U0072,Education,Finance,public speaking
+U0073,Travel,Comedy,Tokyo trains
+U0074,Finance,Comedy,credit scores
+U0075,Travel,Technology,street food
+U0076,Education,Travel,memory techniques
+U0077,Science,Travel,electricity
+U0078,Comedy,Travel,standup
+U0079,Daily Vlogs,Technology,family dinners
+U0080,Fitness,Daily Vlogs,mobility
+U0081,Comedy,Technology,office jokes
+U0082,Fitness,Science,recovery
+U0083,Technology,Science,phone cameras
+U0084,Comedy,Fitness,dad jokes
+U0085,Gaming,Fitness,boss fights
+U0086,Finance,Technology,budgeting
+U0087,Technology,Finance,battery life
+U0088,Fitness,Travel,running
+U0089,Technology,Comedy,WiFi networks
+U0090,Gaming,Comedy,survival builds
+U0091,Gaming,Technology,team tactics
+U0092,Gaming,Technology,aim practice
+U0093,Finance,Travel,inflation
+U0094,Science,Education,climate science
+U0095,Gaming,Entertainment,strategy games
+U0096,Travel,Science,island hopping
+U0097,Gaming,Fitness,team tactics
+U0098,Gaming,Science,racing games
+U0099,Technology,Finance,mechanical keyboards
+U0100,Daily Vlogs,Education,cafe shifts
+U0101,Entertainment,Finance,stage magic
+U0102,Daily Vlogs,Travel,meal prep
+U0103,Education,Science,memory techniques
+U0104,Technology,Fitness,AI models
+U0105,Science,Technology,quantum physics
+U0106,Finance,Travel,bank fees
+U0107,Entertainment,Gaming,film reviews
+U0108,Finance,Education,saving goals
+U0109,Education,Gaming,note taking
+U0110,Science,Gaming,chemistry experiments
+U0111,Travel,Entertainment,island hopping
+U0112,Fitness,Education,bodyweight exercises
+U0113,Gaming,Technology,team tactics
+U0114,Travel,Finance,street food
+U0115,Travel,Technology,desert camping
+U0116,Technology,Daily Vlogs,Linux desktops
+U0117,Gaming,Finance,speedrunning
+U0118,Daily Vlogs,Travel,room makeovers
+U0119,Daily Vlogs,Comedy,college life
+U0120,Entertainment,Gaming,dance battles
+U0121,Technology,Comedy,web design
+U0122,Education,Travel,creative writing
+U0123,Travel,Science,Tokyo trains
+U0124,Daily Vlogs,Finance,weekend errands
+U0125,Gaming,Finance,aim practice
+U0126,Science,Gaming,chemistry experiments
+U0127,Technology,Gaming,phone cameras
+U0128,Travel,Science,Goa beaches
+U0129,Travel,Finance,Himalayan treks
+U0130,Technology,Education,Python automation
+U0131,Comedy,Finance,awkward dates
+U0132,Finance,Gaming,credit scores
+U0133,Technology,Travel,web design
+U0134,Comedy,Gaming,comic timing
+U0135,Education,Finance,calculus
+U0136,Science,Travel,quantum physics
+U0137,Travel,Daily Vlogs,wildlife safaris
+U0138,Gaming,Finance,level design
+U0139,Comedy,Travel,parodies
+U0140,Fitness,Finance,yoga
+U0141,Entertainment,Finance,dance battles
+U0142,Travel,Education,Himalayan treks
+U0143,Education,Travel,calculus
+U0144,Entertainment,Gaming,music festivals
+U0145,Fitness,Travel,mobility
+U0146,Gaming,Comedy,aim practice
+U0147,Travel,Comedy,wildlife safaris
+U0148,Daily Vlogs,Finance,weekend errands
+U0149,Technology,Entertainment,AI models
+U0150,Education,Travel,exam prep
+U0151,Fitness,Daily Vlogs,stretching
+U0152,Comedy,Entertainment,awkward dates
+U0153,Entertainment,Science,film reviews
+U0154,Entertainment,Travel,theatre
+U0155,Fitness,Technology,swimming
+U0156,Technology,Travel,phone cameras
+U0157,Fitness,Finance,running
+U0158,Gaming,Science,puzzle games
+U0159,Technology,Travel,Linux desktops
+U0160,Education,Travel,exam prep
+U0161,Fitness,Entertainment,stretching
+U0162,Technology,Daily Vlogs,WiFi networks
+U0163,Finance,Comedy,index funds
+U0164,Fitness,Gaming,yoga
+U0165,Entertainment,Daily Vlogs,dance battles
+U0166,Education,Fitness,creative writing
+U0167,Daily Vlogs,Science,college life
+U0168,Technology,Fitness,Python automation
+U0169,Gaming,Education,team tactics
+U0170,Travel,Finance,backpacking
+U0171,Daily Vlogs,Finance,moving house
+U0172,Comedy,Daily Vlogs,comic timing
+U0173,Entertainment,Daily Vlogs,celebrity interviews
+U0174,Science,Finance,volcanoes
+U0175,Comedy,Travel,pet bloopers
+U0176,Finance,Fitness,bank fees
+U0177,Gaming,Education,survival builds
+U0178,Travel,Science,backpacking
+U0179,Education,Comedy,note taking
+U0180,Daily Vlogs,Comedy,morning routines
+U0181,Finance,Entertainment,budgeting
+U0182,Technology,Entertainment,battery life
+U0183,Fitness,Education,mobility
+U0184,Daily Vlogs,Gaming,weekend errands
+U0185,Fitness,Gaming,cycling
+U0186,Finance,Gaming,budgeting
+U0187,Finance,Entertainment,credit scores
+U0188,Technology,Comedy,PC building
+U0189,Entertainment,Travel,movie trailers
+U0190,Entertainment,Gaming,animation
+U0191,Entertainment,Education,talent shows
+U0192,Travel,Technology,heritage walks
+U0193,Comedy,Travel,school sketches
+U0194,Science,Finance,solar eclipses
+U0195,Fitness,Comedy,running
+U0196,Fitness,Daily Vlogs,bodyweight exercises
+U0197,Comedy,Technology,awkward dates
+U0198,Travel,Technology,Himalayan treks
+U0199,Fitness,Gaming,running
+U0200,Education,Fitness,note taking
+U0201,Education,Travel,memory techniques
+U0202,Comedy,Daily Vlogs,sibling pranks
+U0203,Technology,Finance,mechanical keyboards
+U0204,Gaming,Education,speedrunning
+U0205,Entertainment,Gaming,theatre
+U0206,Travel,Education,desert camping
+U0207,Travel,Entertainment,backpacking
+U0208,Gaming,Entertainment,retro games
+U0209,Education,Daily Vlogs,public speaking
+U0210,Gaming,Daily Vlogs,survival builds
+U0211,Gaming,Education,boss fights
+U0212,Science,Entertainment,solar eclipses
+U0213,Education,Science,language learning
+U0214,Education,Gaming,grammar
+U0215,Science,Travel,volcanoes
+U0216,Travel,Gaming,backpacking
+U0217,Gaming,Finance,boss fights
+U0218,Finance,Daily Vlogs,inflation
+U0219,Travel,Fitness,wildlife safaris
+U0220,Gaming,Science,retro games
+U0221,Gaming,Comedy,strategy games
+U0222,Technology,Gaming,web design
+U0223,Comedy,Fitness,parodies
+U0224,Gaming,Entertainment,aim practice
+U0225,Fitness,Gaming,core workouts
+U0226,Education,Gaming,language learning
+U0227,Technology,Finance,mechanical keyboards
+U0228,Entertainment,Travel,celebrity interviews
+U0229,Gaming,Education,puzzle games
+U0230,Technology,Fitness,robotics
+U0231,Technology,Education,battery life
+U0232,Technology,Travel,PC building
+U0233,Education,Technology,language learning
+U0234,Travel,Daily Vlogs,desert camping
+U0235,Daily Vlogs,Travel,college life
+U0236,Education,Technology,grammar
+U0237,Finance,Entertainment,compound interest
+U0238,Travel,Daily Vlogs,street food
+U0239,Finance,Comedy,credit scores
+U0240,Travel,Daily Vlogs,Tokyo trains
+U0241,Science,Gaming,chemistry experiments
+U0242,Technology,Finance,web design
+U0243,Finance,Technology,tax planning
+U0244,Gaming,Entertainment,level design
+U0245,Comedy,Travel,dad jokes
+U0246,Entertainment,Daily Vlogs,drama series
+U0247,Comedy,Travel,school sketches
+U0248,Entertainment,Comedy,celebrity interviews
+U0249,Finance,Travel,compound interest
+U0250,Entertainment,Comedy,stage magic
+U0251,Science,Entertainment,robot motion
+U0252,Travel,Science,street food
+U0253,Entertainment,Daily Vlogs,celebrity interviews
+U0254,Fitness,Gaming,swimming
+U0255,Science,Education,electricity
+U0256,Daily Vlogs,Comedy,cafe shifts
+U0257,Gaming,Travel,boss fights
+U0258,Daily Vlogs,Technology,family dinners
+U0259,Finance,Science,emergency funds
+U0260,Education,Daily Vlogs,note taking
+U0261,Gaming,Education,boss fights
+U0262,Education,Travel,geometry
+U0263,Science,Technology,quantum physics
+U0264,Finance,Gaming,saving goals
+U0265,Travel,Entertainment,Goa beaches
+U0266,Fitness,Comedy,cycling
+U0267,Entertainment,Technology,stage magic
+U0268,Fitness,Travel,bodyweight exercises
+U0269,Travel,Finance,backpacking
+U0270,Comedy,Finance,office jokes
+U0271,Comedy,Finance,standup
+U0272,Comedy,Gaming,improv
+U0273,Technology,Gaming,Linux desktops
+U0274,Daily Vlogs,Education,college life
+U0275,Travel,Daily Vlogs,street food
+U0276,Entertainment,Science,drama series
+U0277,Travel,Daily Vlogs,backpacking
+U0278,Daily Vlogs,Finance,cafe shifts
+U0279,Education,Gaming,study habits
+U0280,Science,Entertainment,chemistry experiments
+U0281,Fitness,Science,running
+U0282,Daily Vlogs,Finance,moving house
+U0283,Comedy,Entertainment,awkward dates
+U0284,Science,Gaming,solar eclipses
+U0285,Fitness,Education,mobility
+U0286,Science,Technology,quantum physics
+U0287,Entertainment,Finance,music festivals
+U0288,Technology,Science,robotics
+U0289,Fitness,Comedy,swimming
+U0290,Education,Technology,public speaking
+U0291,Technology,Comedy,PC building
+U0292,Entertainment,Fitness,stage magic
+U0293,Gaming,Education,survival builds
+U0294,Travel,Science,desert camping
+U0295,Gaming,Travel,team tactics
+U0296,Fitness,Finance,weight training
+U0297,Science,Comedy,electricity
+U0298,Comedy,Travel,standup
+U0299,Technology,Daily Vlogs,battery life
+U0300,Comedy,Travel,standup
+U0301,Fitness,Entertainment,recovery
+U0302,Fitness,Travel,cycling
+U0303,Fitness,Gaming,weight training
+U0304,Comedy,Travel,parodies
+U0305,Technology,Education,robotics
+U0306,Science,Fitness,climate science
+U0307,Gaming,Fitness,survival builds
+U0308,Education,Gaming,geometry
+U0309,Entertainment,Education,celebrity interviews
+U0310,Technology,Entertainment,mechanical keyboards
+U0311,Travel,Fitness,Himalayan treks
+U0312,Daily Vlogs,Science,commuting
+U0313,Technology,Entertainment,Linux desktops
+U0314,Fitness,Finance,yoga
+U0315,Comedy,Finance,comic timing
+U0316,Finance,Technology,bank fees
+U0317,Gaming,Fitness,survival builds
+U0318,Entertainment,Technology,celebrity interviews
+U0319,Gaming,Travel,racing games
+U0320,Science,Finance,quantum physics
+U0321,Finance,Technology,cash flow
+U0322,Science,Education,quantum physics
+U0323,Daily Vlogs,Comedy,meal prep
+U0324,Travel,Entertainment,backpacking
+U0325,Education,Gaming,language learning
+U0326,Education,Gaming,public speaking
+U0327,Travel,Gaming,Himalayan treks
+U0328,Science,Education,climate science
+U0329,Travel,Gaming,Goa beaches
+U0330,Fitness,Comedy,mobility
+U0331,Finance,Entertainment,credit scores
+U0332,Gaming,Finance,speedrunning
+U0333,Science,Comedy,robot motion
+U0334,Entertainment,Technology,stage magic
+U0335,Technology,Comedy,WiFi networks
+U0336,Entertainment,Fitness,stage magic
+U0337,Gaming,Comedy,racing games
+U0338,Travel,Education,wildlife safaris
+U0339,Travel,Finance,street food
+U0340,Entertainment,Finance,drama series
+U0341,Fitness,Daily Vlogs,recovery
+U0342,Science,Travel,black holes
+U0343,Fitness,Science,yoga
+U0344,Education,Fitness,note taking
+U0345,Travel,Comedy,road trips
+U0346,Daily Vlogs,Fitness,meal prep
+U0347,Fitness,Entertainment,running
+U0348,Technology,Gaming,web design
+U0349,Gaming,Entertainment,speedrunning
+U0350,Technology,Daily Vlogs,robotics
+U0351,Entertainment,Comedy,stage magic
+U0352,Education,Entertainment,calculus
+U0353,Education,Gaming,study habits
+U0354,Entertainment,Travel,animation
+U0355,Technology,Finance,phone cameras
+U0356,Fitness,Finance,core workouts
+U0357,Travel,Entertainment,Himalayan treks
+U0358,Comedy,Daily Vlogs,awkward dates
+U0359,Science,Travel,black holes
+U0360,Daily Vlogs,Science,morning routines
+U0361,Travel,Comedy,backpacking
+U0362,Gaming,Comedy,puzzle games
+U0363,Finance,Education,inflation
+U0364,Comedy,Entertainment,school sketches
+U0365,Travel,Daily Vlogs,Goa beaches
+U0366,Technology,Travel,robotics
+U0367,Science,Education,climate science
+U0368,Finance,Science,credit scores
+U0369,Fitness,Travel,stretching
+U0370,Education,Gaming,study habits
+U0371,Technology,Education,phone cameras
+U0372,Science,Finance,genetics
+U0373,Gaming,Entertainment,boss fights
+U0374,Science,Education,chemistry experiments
+U0375,Technology,Education,WiFi networks
+U0376,Education,Fitness,study habits
+U0377,Gaming,Entertainment,puzzle games
+U0378,Science,Education,solar eclipses
+U0379,Finance,Entertainment,saving goals
+U0380,Gaming,Education,puzzle games
+U0381,Fitness,Gaming,weight training
+U0382,Comedy,Daily Vlogs,school sketches
+U0383,Education,Technology,note taking
+U0384,Daily Vlogs,Travel,cafe shifts
+U0385,Daily Vlogs,Travel,weekend errands
+U0386,Science,Fitness,black holes
+U0387,Daily Vlogs,Travel,cafe shifts
+U0388,Education,Science,exam prep
+U0389,Science,Education,chemistry experiments
+U0390,Daily Vlogs,Travel,cafe shifts
+U0391,Gaming,Entertainment,survival builds
+U0392,Science,Travel,genetics
+U0393,Travel,Technology,heritage walks
+U0394,Gaming,Travel,puzzle games
+U0395,Fitness,Education,swimming
+U0396,Fitness,Comedy,weight training
+U0397,Gaming,Education,puzzle games
+U0398,Science,Daily Vlogs,quantum physics
+U0399,Entertainment,Technology,film reviews
+U0400,Comedy,Finance,pet bloopers
+U0401,Entertainment,Fitness,movie trailers
+U0402,Daily Vlogs,Education,commuting
+U0403,Travel,Daily Vlogs,heritage walks
+U0404,Technology,Gaming,PC building
+U0405,Comedy,Daily Vlogs,awkward dates
+U0406,Technology,Comedy,PC building
+U0407,Comedy,Finance,school sketches
+U0408,Education,Science,public speaking
+U0409,Science,Entertainment,genetics
+U0410,Entertainment,Daily Vlogs,movie trailers
+U0411,Finance,Entertainment,emergency funds
+U0412,Science,Technology,robot motion
+U0413,Comedy,Fitness,school sketches
+U0414,Comedy,Technology,parodies
+U0415,Gaming,Entertainment,puzzle games
+U0416,Entertainment,Daily Vlogs,film reviews
+U0417,Finance,Travel,saving goals
+U0418,Education,Gaming,grammar
+U0419,Travel,Finance,wildlife safaris
+U0420,Entertainment,Fitness,drama series
+U0421,Entertainment,Finance,celebrity interviews
+U0422,Travel,Technology,Goa beaches
+U0423,Daily Vlogs,Fitness,family dinners
+U0424,Fitness,Science,running
+U0425,Travel,Education,road trips
+U0426,Comedy,Daily Vlogs,parodies
+U0427,Technology,Entertainment,phone cameras
+U0428,Science,Fitness,black holes
+U0429,Daily Vlogs,Gaming,weekend errands
+U0430,Science,Fitness,genetics
+U0431,Entertainment,Technology,movie trailers
+U0432,Entertainment,Travel,dance battles
+U0433,Technology,Daily Vlogs,battery life
+U0434,Daily Vlogs,Travel,moving house
+U0435,Education,Gaming,creative writing
+U0436,Science,Comedy,chemistry experiments
+U0437,Comedy,Daily Vlogs,office jokes
+U0438,Technology,Gaming,phone cameras
+U0439,Education,Fitness,grammar
+U0440,Education,Daily Vlogs,memory techniques
+U0441,Finance,Fitness,inflation
+U0442,Education,Finance,grammar
+U0443,Finance,Comedy,index funds
+U0444,Science,Technology,genetics
+U0445,Science,Comedy,marine biology
+U0446,Travel,Finance,street food
+U0447,Travel,Fitness,heritage walks
+U0448,Comedy,Fitness,dad jokes
+U0449,Comedy,Science,parodies
+U0450,Gaming,Travel,team tactics
+U0451,Daily Vlogs,Education,commuting
+U0452,Entertainment,Comedy,talent shows
+U0453,Science,Comedy,electricity
+U0454,Finance,Science,cash flow
+U0455,Travel,Fitness,Goa beaches
+U0456,Science,Daily Vlogs,quantum physics
+U0457,Entertainment,Finance,drama series
+U0458,Fitness,Gaming,yoga
+U0459,Fitness,Technology,mobility
+U0460,Daily Vlogs,Entertainment,weekend errands
+U0461,Fitness,Comedy,swimming
+U0462,Technology,Science,PC building
+U0463,Finance,Technology,saving goals
+U0464,Science,Entertainment,robot motion
+U0465,Entertainment,Education,drama series
+U0466,Science,Technology,marine biology
+U0467,Technology,Comedy,battery life
+U0468,Travel,Science,wildlife safaris
+U0469,Education,Technology,calculus
+U0470,Finance,Science,tax planning
+U0471,Technology,Finance,AI models
+U0472,Technology,Travel,robotics
+U0473,Science,Daily Vlogs,volcanoes
+U0474,Technology,Daily Vlogs,WiFi networks
+U0475,Travel,Education,island hopping
+U0476,Entertainment,Travel,dance battles
+U0477,Education,Gaming,creative writing
+U0478,Technology,Finance,battery life
+U0479,Education,Travel,exam prep
+U0480,Comedy,Gaming,office jokes
+U0481,Travel,Education,Goa beaches
+U0482,Science,Finance,chemistry experiments
+U0483,Education,Gaming,calculus
+U0484,Comedy,Science,school sketches
+U0485,Technology,Entertainment,AI models
+U0486,Entertainment,Technology,film reviews
+U0487,Science,Technology,genetics
+U0488,Technology,Travel,mechanical keyboards
+U0489,Education,Science,language learning
+U0490,Travel,Science,road trips
+U0491,Education,Technology,study habits
+U0492,Finance,Entertainment,bank fees
+U0493,Education,Technology,note taking
+U0494,Fitness,Daily Vlogs,cycling
+U0495,Gaming,Travel,survival builds
+U0496,Science,Comedy,chemistry experiments
+U0497,Daily Vlogs,Education,college life
+U0498,Travel,Technology,Tokyo trains
+U0499,Fitness,Gaming,yoga
+U0500,Gaming,Comedy,puzzle games
+U0501,Finance,Fitness,bank fees
+U0502,Daily Vlogs,Education,city walks
+U0503,Finance,Travel,inflation
+U0504,Technology,Comedy,AI models
+U0505,Comedy,Gaming,sibling pranks
+U0506,Travel,Finance,Himalayan treks
+U0507,Daily Vlogs,Fitness,meal prep
+U0508,Travel,Comedy,wildlife safaris
+U0509,Daily Vlogs,Finance,commuting
+U0510,Entertainment,Finance,animation
+U0511,Education,Comedy,geometry
+U0512,Gaming,Education,boss fights
+U0513,Fitness,Education,yoga
+U0514,Travel,Finance,street food
+U0515,Education,Finance,public speaking
+U0516,Education,Comedy,calculus
+U0517,Education,Travel,note taking
+U0518,Technology,Science,battery life
+U0519,Education,Entertainment,creative writing
+U0520,Entertainment,Technology,talent shows
+U0521,Finance,Entertainment,compound interest
+U0522,Fitness,Gaming,weight training
+U0523,Fitness,Daily Vlogs,mobility
+U0524,Education,Daily Vlogs,note taking
+U0525,Science,Education,genetics
+U0526,Travel,Fitness,desert camping
+U0527,Gaming,Travel,strategy games
+U0528,Entertainment,Gaming,music festivals
+U0529,Science,Entertainment,electricity
+U0530,Daily Vlogs,Travel,college life
+U0531,Travel,Fitness,street food
+U0532,Comedy,Education,sibling pranks
+U0533,Fitness,Daily Vlogs,weight training
+U0534,Gaming,Finance,retro games
+U0535,Technology,Science,battery life
+U0536,Entertainment,Travel,drama series
+U0537,Daily Vlogs,Travel,cafe shifts
+U0538,Gaming,Science,speedrunning
+U0539,Travel,Comedy,street food
+U0540,Finance,Education,tax planning
+U0541,Education,Entertainment,calculus
+U0542,Technology,Gaming,robotics
+U0543,Daily Vlogs,Gaming,city walks
+U0544,Technology,Gaming,robotics
+U0545,Daily Vlogs,Gaming,moving house
+U0546,Travel,Gaming,street food
+U0547,Entertainment,Finance,animation
+U0548,Education,Travel,language learning
+U0549,Entertainment,Fitness,drama series
+U0550,Education,Travel,memory techniques
+U0551,Comedy,Finance,improv
+U0552,Travel,Gaming,backpacking
+U0553,Science,Entertainment,black holes
+U0554,Comedy,Gaming,sibling pranks
+U0555,Gaming,Entertainment,racing games
+U0556,Entertainment,Comedy,stage magic
+U0557,Daily Vlogs,Comedy,city walks
+U0558,Technology,Travel,Python automation
+U0559,Science,Fitness,quantum physics
+U0560,Education,Finance,study habits
+U0561,Entertainment,Education,theatre
+U0562,Entertainment,Daily Vlogs,film reviews
+U0563,Travel,Technology,Tokyo trains
+U0564,Gaming,Comedy,racing games
+U0565,Education,Entertainment,public speaking
+U0566,Finance,Education,inflation
+U0567,Finance,Comedy,bank fees
+U0568,Gaming,Technology,aim practice
+U0569,Technology,Comedy,Linux desktops
+U0570,Entertainment,Education,animation
+U0571,Technology,Education,phone cameras
+U0572,Comedy,Travel,office jokes
+U0573,Science,Entertainment,robot motion
+U0574,Fitness,Entertainment,cycling
+U0575,Education,Comedy,calculus
+U0576,Comedy,Entertainment,awkward dates
+U0577,Comedy,Travel,school sketches
+U0578,Fitness,Comedy,running
+U0579,Technology,Education,AI models
+U0580,Travel,Finance,island hopping
+U0581,Education,Technology,geometry
+U0582,Science,Daily Vlogs,robot motion
+U0583,Finance,Science,saving goals
+U0584,Education,Science,study habits
+U0585,Daily Vlogs,Education,college life
+U0586,Technology,Science,Python automation
+U0587,Fitness,Entertainment,yoga
+U0588,Entertainment,Science,dance battles
+U0589,Science,Comedy,climate science
+U0590,Comedy,Education,school sketches
+U0591,Science,Comedy,genetics
+U0592,Technology,Comedy,Linux desktops
+U0593,Travel,Daily Vlogs,island hopping
+U0594,Science,Travel,black holes
+U0595,Technology,Science,mechanical keyboards
+U0596,Daily Vlogs,Gaming,room makeovers
+U0597,Technology,Fitness,AI models
+U0598,Science,Travel,quantum physics
+U0599,Travel,Comedy,wildlife safaris
+U0600,Science,Entertainment,quantum physics
+U0601,Fitness,Gaming,mobility
+U0602,Finance,Entertainment,saving goals
+U0603,Gaming,Daily Vlogs,survival builds
+U0604,Comedy,Education,dad jokes
+U0605,Daily Vlogs,Travel,family dinners
+U0606,Entertainment,Daily Vlogs,stage magic
+U0607,Fitness,Gaming,weight training
+U0608,Entertainment,Daily Vlogs,movie trailers
+U0609,Gaming,Finance,survival builds
+U0610,Daily Vlogs,Finance,morning routines
+U0611,Gaming,Fitness,racing games
+U0612,Technology,Education,Linux desktops
+U0613,Technology,Gaming,web design
+U0614,Travel,Science,heritage walks
+U0615,Comedy,Travel,sibling pranks
+U0616,Fitness,Finance,running
+U0617,Finance,Daily Vlogs,budgeting
+U0618,Daily Vlogs,Gaming,cafe shifts
+U0619,Finance,Education,saving goals
+U0620,Education,Finance,memory techniques
+U0621,Science,Comedy,marine biology
+U0622,Science,Travel,black holes
+U0623,Technology,Fitness,battery life
+U0624,Finance,Daily Vlogs,credit scores
+U0625,Finance,Education,tax planning
+U0626,Comedy,Education,dad jokes
+U0627,Technology,Fitness,web design
+U0628,Entertainment,Fitness,dance battles
+U0629,Finance,Comedy,bank fees
+U0630,Fitness,Finance,mobility
+U0631,Comedy,Education,improv
+U0632,Fitness,Finance,core workouts
+U0633,Entertainment,Fitness,dance battles
+U0634,Finance,Daily Vlogs,compound interest
+U0635,Fitness,Finance,stretching
+U0636,Comedy,Fitness,office jokes
+U0637,Finance,Entertainment,inflation
+U0638,Travel,Daily Vlogs,street food
+U0639,Fitness,Comedy,mobility
+U0640,Technology,Fitness,phone cameras
+U0641,Finance,Travel,saving goals
+U0642,Comedy,Science,standup
+U0643,Travel,Fitness,Goa beaches
+U0644,Entertainment,Daily Vlogs,music festivals
+U0645,Entertainment,Technology,film reviews
+U0646,Comedy,Fitness,school sketches
+U0647,Education,Entertainment,public speaking
+U0648,Science,Comedy,electricity
+U0649,Finance,Daily Vlogs,bank fees
+U0650,Technology,Travel,Python automation
+U0651,Fitness,Daily Vlogs,core workouts
+U0652,Fitness,Daily Vlogs,recovery
+U0653,Education,Daily Vlogs,study habits
+U0654,Entertainment,Education,movie trailers
+U0655,Travel,Entertainment,wildlife safaris
+U0656,Finance,Comedy,budgeting
+U0657,Daily Vlogs,Travel,family dinners
+U0658,Travel,Daily Vlogs,backpacking
+U0659,Entertainment,Fitness,movie trailers
+U0660,Travel,Science,Himalayan treks
+U0661,Science,Gaming,marine biology
+U0662,Finance,Fitness,budgeting
+U0663,Education,Travel,grammar
+U0664,Fitness,Finance,mobility
+U0665,Comedy,Travel,improv
+U0666,Comedy,Science,dad jokes
+U0667,Technology,Comedy,robotics
+U0668,Education,Comedy,grammar
+U0669,Science,Travel,quantum physics
+U0670,Daily Vlogs,Fitness,cafe shifts
+U0671,Gaming,Fitness,team tactics
+U0672,Gaming,Fitness,boss fights
+U0673,Technology,Finance,AI models
+U0674,Education,Daily Vlogs,geometry
+U0675,Daily Vlogs,Finance,city walks
+U0676,Technology,Comedy,WiFi networks
+U0677,Finance,Fitness,cash flow
+U0678,Fitness,Daily Vlogs,running
+U0679,Entertainment,Comedy,theatre
+U0680,Technology,Education,Python automation
+U0681,Technology,Education,battery life
+U0682,Education,Gaming,grammar
+U0683,Technology,Entertainment,phone cameras
+U0684,Gaming,Travel,survival builds
+U0685,Fitness,Science,bodyweight exercises
+U0686,Travel,Daily Vlogs,road trips
+U0687,Finance,Comedy,budgeting
+U0688,Travel,Technology,wildlife safaris
+U0689,Technology,Fitness,Linux desktops
+U0690,Gaming,Travel,survival builds
+U0691,Education,Daily Vlogs,note taking
+U0692,Education,Science,grammar
+U0693,Gaming,Daily Vlogs,speedrunning
+U0694,Science,Daily Vlogs,robot motion
+U0695,Entertainment,Comedy,movie trailers
+U0696,Finance,Travel,budgeting
+U0697,Technology,Fitness,mechanical keyboards
+U0698,Travel,Education,heritage walks
+U0699,Travel,Science,road trips
+U0700,Education,Entertainment,note taking
+U0701,Education,Finance,grammar
+U0702,Comedy,Fitness,pet bloopers
+U0703,Science,Daily Vlogs,volcanoes
+U0704,Gaming,Fitness,boss fights
+U0705,Science,Comedy,volcanoes
+U0706,Entertainment,Daily Vlogs,theatre
+U0707,Science,Gaming,marine biology
+U0708,Travel,Entertainment,wildlife safaris
+U0709,Travel,Gaming,heritage walks
+U0710,Fitness,Technology,bodyweight exercises
+U0711,Travel,Technology,backpacking
+U0712,Finance,Daily Vlogs,tax planning
+U0713,Daily Vlogs,Fitness,city walks
+U0714,Comedy,Finance,improv
+U0715,Travel,Gaming,heritage walks
+U0716,Finance,Travel,index funds
+U0717,Entertainment,Travel,film reviews
+U0718,Comedy,Science,parodies
+U0719,Finance,Daily Vlogs,budgeting
+U0720,Fitness,Gaming,cycling
+U0721,Daily Vlogs,Science,meal prep
+U0722,Entertainment,Education,film reviews
+U0723,Fitness,Daily Vlogs,recovery
+U0724,Finance,Entertainment,cash flow
+U0725,Education,Daily Vlogs,study habits
+U0726,Technology,Entertainment,WiFi networks
+U0727,Technology,Gaming,WiFi networks
+U0728,Technology,Travel,PC building
+U0729,Daily Vlogs,Fitness,meal prep
+U0730,Gaming,Travel,speedrunning
+U0731,Entertainment,Comedy,talent shows
+U0732,Finance,Travel,saving goals
+U0733,Travel,Technology,Tokyo trains
+U0734,Daily Vlogs,Finance,family dinners
+U0735,Daily Vlogs,Entertainment,city walks
+U0736,Technology,Travel,Python automation
+U0737,Travel,Gaming,street food
+U0738,Education,Daily Vlogs,exam prep
+U0739,Education,Finance,memory techniques
+U0740,Daily Vlogs,Technology,family dinners
+U0741,Gaming,Technology,puzzle games
+U0742,Entertainment,Technology,talent shows
+U0743,Entertainment,Daily Vlogs,drama series
+U0744,Daily Vlogs,Education,college life
+U0745,Science,Daily Vlogs,climate science
+U0746,Education,Technology,memory techniques
+U0747,Entertainment,Comedy,movie trailers
+U0748,Entertainment,Daily Vlogs,music festivals
+U0749,Finance,Science,saving goals
+U0750,Comedy,Fitness,standup
+U0751,Gaming,Entertainment,survival builds
+U0752,Daily Vlogs,Technology,college life
+U0753,Education,Gaming,exam prep
+U0754,Science,Gaming,chemistry experiments
+U0755,Science,Fitness,genetics
+U0756,Science,Entertainment,chemistry experiments
+U0757,Science,Travel,electricity
+U0758,Technology,Fitness,web design
+U0759,Fitness,Comedy,running
+U0760,Daily Vlogs,Fitness,weekend errands
+U0761,Education,Gaming,note taking
+U0762,Finance,Fitness,compound interest
+U0763,Finance,Technology,inflation
+U0764,Science,Fitness,quantum physics
+U0765,Gaming,Fitness,retro games
+U0766,Fitness,Science,swimming
+U0767,Fitness,Daily Vlogs,core workouts
+U0768,Daily Vlogs,Entertainment,moving house
+U0769,Science,Entertainment,quantum physics
+U0770,Travel,Comedy,road trips
+U0771,Finance,Travel,bank fees
+U0772,Travel,Fitness,street food
+U0773,Travel,Fitness,Tokyo trains
+U0774,Education,Travel,public speaking
+U0775,Travel,Comedy,road trips
+U0776,Technology,Science,phone cameras
+U0777,Finance,Technology,compound interest
+U0778,Gaming,Technology,level design
+U0779,Science,Comedy,climate science
+U0780,Daily Vlogs,Science,room makeovers
+U0781,Education,Gaming,geometry
+U0782,Fitness,Comedy,recovery
+U0783,Travel,Technology,desert camping
+U0784,Fitness,Travel,recovery
+U0785,Finance,Technology,cash flow
+U0786,Entertainment,Comedy,film reviews
+U0787,Fitness,Travel,weight training
+U0788,Finance,Technology,emergency funds
+U0789,Technology,Entertainment,AI models
+U0790,Travel,Science,Goa beaches
+U0791,Daily Vlogs,Gaming,family dinners
+U0792,Gaming,Education,retro games
+U0793,Education,Daily Vlogs,creative writing
+U0794,Daily Vlogs,Travel,college life
+U0795,Travel,Science,street food
+U0796,Technology,Travel,battery life
+U0797,Daily Vlogs,Finance,city walks
+U0798,Entertainment,Fitness,movie trailers
+U0799,Technology,Science,mechanical keyboards
+U0800,Comedy,Entertainment,comic timing
+U0801,Fitness,Entertainment,core workouts
+U0802,Education,Gaming,public speaking
+U0803,Fitness,Daily Vlogs,bodyweight exercises
+U0804,Science,Entertainment,climate science
+U0805,Travel,Education,street food
+U0806,Daily Vlogs,Finance,commuting
+U0807,Travel,Comedy,Tokyo trains
+U0808,Education,Entertainment,study habits
+U0809,Gaming,Entertainment,team tactics
+U0810,Science,Finance,robot motion
+U0811,Daily Vlogs,Travel,commuting
+U0812,Finance,Entertainment,saving goals
+U0813,Finance,Technology,saving goals
+U0814,Comedy,Education,school sketches
+U0815,Finance,Gaming,tax planning
+U0816,Daily Vlogs,Science,meal prep
+U0817,Entertainment,Science,stage magic
+U0818,Travel,Comedy,Himalayan treks
+U0819,Gaming,Education,survival builds
+U0820,Daily Vlogs,Technology,weekend errands
+U0821,Technology,Finance,Python automation
+U0822,Travel,Fitness,Tokyo trains
+U0823,Daily Vlogs,Science,room makeovers
+U0824,Gaming,Travel,aim practice
+U0825,Education,Finance,creative writing
+U0826,Travel,Fitness,road trips
+U0827,Finance,Fitness,credit scores
+U0828,Comedy,Science,dad jokes
+U0829,Gaming,Daily Vlogs,strategy games
+U0830,Technology,Fitness,Python automation
+U0831,Daily Vlogs,Fitness,weekend errands
+U0832,Travel,Fitness,island hopping
+U0833,Science,Entertainment,genetics
+U0834,Science,Technology,electricity
+U0835,Gaming,Fitness,strategy games
+U0836,Finance,Comedy,compound interest
+U0837,Daily Vlogs,Education,meal prep
+U0838,Daily Vlogs,Entertainment,college life
+U0839,Daily Vlogs,Education,morning routines
+U0840,Comedy,Technology,dad jokes
+U0841,Education,Gaming,language learning
+U0842,Gaming,Technology,aim practice
+U0843,Finance,Travel,budgeting
+U0844,Comedy,Entertainment,comic timing
+U0845,Comedy,Daily Vlogs,sibling pranks
+U0846,Travel,Education,island hopping
+U0847,Finance,Daily Vlogs,saving goals
+U0848,Entertainment,Comedy,animation
+U0849,Science,Entertainment,electricity
+U0850,Education,Daily Vlogs,memory techniques
+U0851,Technology,Science,Linux desktops
+U0852,Technology,Education,battery life
+U0853,Science,Entertainment,robot motion
+U0854,Science,Travel,solar eclipses
+U0855,Fitness,Gaming,swimming
+U0856,Entertainment,Science,theatre
+U0857,Daily Vlogs,Entertainment,moving house
+U0858,Finance,Education,inflation
+U0859,Finance,Gaming,index funds
+U0860,Finance,Science,bank fees
+U0861,Science,Daily Vlogs,volcanoes
+U0862,Travel,Gaming,heritage walks
+U0863,Gaming,Finance,speedrunning
+U0864,Finance,Science,tax planning
+U0865,Finance,Gaming,compound interest
+U0866,Education,Daily Vlogs,grammar
+U0867,Technology,Fitness,PC building
+U0868,Education,Technology,study habits
+U0869,Education,Entertainment,creative writing
+U0870,Travel,Entertainment,island hopping
+U0871,Education,Technology,public speaking
+U0872,Technology,Fitness,AI models
+U0873,Gaming,Comedy,aim practice
+U0874,Science,Education,quantum physics
+U0875,Travel,Comedy,desert camping
+U0876,Finance,Fitness,budgeting
+U0877,Technology,Travel,battery life
+U0878,Comedy,Travel,sibling pranks
+U0879,Comedy,Science,comic timing
+U0880,Education,Fitness,exam prep
+U0881,Entertainment,Science,stage magic
+U0882,Daily Vlogs,Comedy,weekend errands
+U0883,Fitness,Comedy,cycling
+U0884,Entertainment,Finance,stage magic
+U0885,Fitness,Finance,swimming
+U0886,Gaming,Daily Vlogs,aim practice
+U0887,Education,Technology,calculus
+U0888,Science,Fitness,robot motion
+U0889,Education,Daily Vlogs,note taking
+U0890,Fitness,Entertainment,weight training
+U0891,Gaming,Technology,puzzle games
+U0892,Education,Comedy,grammar
+U0893,Science,Gaming,genetics
+U0894,Entertainment,Science,music festivals
+U0895,Travel,Education,Tokyo trains
+U0896,Gaming,Technology,boss fights
+U0897,Gaming,Science,retro games
+U0898,Travel,Gaming,street food
+U0899,Education,Comedy,note taking
+U0900,Comedy,Daily Vlogs,standup
+U0901,Finance,Education,budgeting
+U0902,Comedy,Technology,awkward dates
+U0903,Daily Vlogs,Travel,meal prep
+U0904,Gaming,Finance,survival builds
+U0905,Science,Finance,black holes
+U0906,Travel,Gaming,heritage walks
+U0907,Technology,Finance,web design
+U0908,Finance,Gaming,compound interest
+U0909,Gaming,Comedy,strategy games
+U0910,Technology,Fitness,AI models
+U0911,Fitness,Daily Vlogs,recovery
+U0912,Travel,Comedy,street food
+U0913,Education,Technology,exam prep
+U0914,Fitness,Entertainment,cycling
+U0915,Daily Vlogs,Finance,moving house
+U0916,Travel,Daily Vlogs,Goa beaches
+U0917,Travel,Finance,wildlife safaris
+U0918,Travel,Comedy,Himalayan treks
+U0919,Education,Travel,calculus
+U0920,Education,Comedy,creative writing
+U0921,Entertainment,Education,dance battles
+U0922,Travel,Science,wildlife safaris
+U0923,Technology,Finance,web design
+U0924,Daily Vlogs,Entertainment,morning routines
+U0925,Finance,Technology,saving goals
+U0926,Daily Vlogs,Travel,moving house
+U0927,Comedy,Entertainment,parodies
+U0928,Travel,Science,backpacking
+U0929,Travel,Finance,road trips
+U0930,Finance,Daily Vlogs,cash flow
+U0931,Finance,Science,compound interest
+U0932,Daily Vlogs,Gaming,commuting
+U0933,Fitness,Travel,recovery
+U0934,Entertainment,Science,music festivals
+U0935,Finance,Fitness,inflation
+U0936,Daily Vlogs,Gaming,meal prep
+U0937,Fitness,Travel,weight training
+U0938,Science,Entertainment,electricity
+U0939,Fitness,Education,weight training
+U0940,Fitness,Entertainment,recovery
+U0941,Gaming,Entertainment,strategy games
+U0942,Entertainment,Education,talent shows
+U0943,Technology,Entertainment,battery life
+U0944,Technology,Daily Vlogs,Python automation
+U0945,Education,Gaming,note taking
+U0946,Fitness,Travel,bodyweight exercises
+U0947,Travel,Education,backpacking
+U0948,Technology,Science,WiFi networks
+U0949,Finance,Fitness,inflation
+U0950,Finance,Education,tax planning
+U0951,Fitness,Finance,recovery
+U0952,Finance,Entertainment,tax planning
+U0953,Education,Science,geometry
+U0954,Gaming,Comedy,boss fights
+U0955,Gaming,Education,team tactics
+U0956,Finance,Science,budgeting
+U0957,Comedy,Science,standup
+U0958,Gaming,Daily Vlogs,strategy games
+U0959,Travel,Comedy,backpacking
+U0960,Entertainment,Daily Vlogs,drama series
+U0961,Science,Gaming,chemistry experiments
+U0962,Travel,Gaming,backpacking
+U0963,Daily Vlogs,Comedy,commuting
+U0964,Comedy,Technology,pet bloopers
+U0965,Technology,Entertainment,mechanical keyboards
+U0966,Education,Science,memory techniques
+U0967,Science,Daily Vlogs,volcanoes
+U0968,Science,Gaming,robot motion
+U0969,Gaming,Travel,team tactics
+U0970,Education,Science,memory techniques
+U0971,Technology,Finance,mechanical keyboards
+U0972,Fitness,Travel,weight training
+U0973,Travel,Comedy,desert camping
+U0974,Daily Vlogs,Education,room makeovers
+U0975,Science,Travel,solar eclipses
+U0976,Technology,Education,Linux desktops
+U0977,Travel,Gaming,desert camping
+U0978,Finance,Gaming,credit scores
+U0979,Technology,Daily Vlogs,AI models
+U0980,Entertainment,Comedy,film reviews
+U0981,Technology,Finance,robotics
+U0982,Finance,Technology,tax planning
+U0983,Fitness,Science,weight training
+U0984,Comedy,Science,standup
+U0985,Fitness,Education,running
+U0986,Fitness,Science,running
+U0987,Science,Entertainment,climate science
+U0988,Finance,Education,cash flow
+U0989,Technology,Travel,Linux desktops
+U0990,Science,Travel,volcanoes
+U0991,Technology,Daily Vlogs,web design
+U0992,Technology,Finance,robotics
+U0993,Technology,Fitness,AI models
+U0994,Education,Comedy,creative writing
+U0995,Fitness,Gaming,core workouts
+U0996,Technology,Education,mechanical keyboards
+U0997,Travel,Science,street food
+U0998,Comedy,Technology,office jokes
+U0999,Daily Vlogs,Technology,commuting
+U1000,Entertainment,Education,movie trailers

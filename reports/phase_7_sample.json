@@ -1,0 +1,25 @@
+{
+  "request_id": "c9954c8913eb45d7938ed406a827f7d1",
+  "model": "optimized",
+  "version": "optimized-v1",
+  "items": [
+    {
+      "video_id": "V0001",
+      "title": "A closer look at speedrunning - Quick highlights",
+      "creator_id": "C010",
+      "category": "Gaming",
+      "duration": 38,
+      "ranking_score": 0.7812500000000001,
+      "reason": "Strongest weighted signal: content",
+      "playable": false,
+      "contributions": {
+        "content": 0.7291666666666667,
+        "item": 0.0,
+        "user": 0.041666666666666685,
+        "als": 0.010416666666666671,
+        "popularity": 0.0
+      }
+    }
+  ],
+  "next_cursor": "e79577ac119141a2949d5bb0587d2880.1"
+}

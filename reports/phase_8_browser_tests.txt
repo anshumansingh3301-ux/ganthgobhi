@@ -1,0 +1,16 @@
+
+Running 7 tests using 1 worker
+
+(node:18616) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 tests\ui.spec.ts:57:1 › registration, onboarding, live ranking, explanation and feedback (12.6s)
+  ok 2 tests\ui.spec.ts:97:1 › login, search comparison, history and algorithm lab (22.3s)
+  ok 3 tests\ui.spec.ts:133:1 › private MP4 import, playback, shorts and real analytics (9.9s)
+  ok 4 tests\ui.spec.ts:167:1 › desktop routes, viewport checks and mobile navigation (19.2s)
+http 503 http://127.0.0.1:5188/api/v1/recommendations/feed
+http 503 http://127.0.0.1:5188/api/v1/recommendations/feed
+  ok 5 tests\ui.spec.ts:212:1 › temporary demo and server failure recovery (3.3s)
+  ok 6 tests\ui.spec.ts:231:1 › session expiry returns to login and light mode works (2.6s)
+  ok 7 tests\ui.spec.ts:241:1 › administrator aggregates and status (2.2s)
+
+  7 passed (1.2m)

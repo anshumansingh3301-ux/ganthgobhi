@@ -1,0 +1,449 @@
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+19  Hybrid simulator             20  Live feedback session
+21  Phase 3 benchmark results
+22  Semantic Video Search        23  Semantic Recommendations
+24  Multilingual Search          25  Semantic Similar Videos
+26  Compare TF-IDF and Semantic  27  Semantic Hybrid Recommendations
+28  GPU Status and Performance   29  Diversity Experiment
+30  Phase 4 Benchmark Results
+Select: Search (English / Hindi / Hinglish): Semantic en
+video_id                                         title   category    score
+   V0817             The best of AI models - Deep dive Technology 0.516191
+   V0827        A quick intro to AI models - Deep dive Technology 0.516048
+   V0828       A quick intro to AI models - Viewer Q&A Technology 0.514873
+   V0818            The best of AI models - Viewer Q&A Technology 0.514422
+   V0838             Revisiting AI models - Viewer Q&A Technology 0.511316
+   V0842         A fresh take on AI models - Deep dive Technology 0.510032
+   V0847            The story of AI models - Deep dive Technology 0.507905
+   V0837              Revisiting AI models - Deep dive Technology 0.506652
+   V0830 A quick intro to AI models - Expert reactions Technology 0.505499
+   V0826 A quick intro to AI models - Quick highlights Technology 0.505123
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+19  Hybrid simulator             20  Live feedback session
+21  Phase 3 benchmark results
+22  Semantic Video Search        23  Semantic Recommendations
+24  Multilingual Search          25  Semantic Similar Videos
+26  Compare TF-IDF and Semantic  27  Semantic Hybrid Recommendations
+28  GPU Status and Performance   29  Diversity Experiment
+30  Phase 4 Benchmark Results
+Select: User [U0001] or NEW: video_id                                                   title category    score
+   V2985    Five questions about pet bloopers - Expert reactions   Comedy 0.842277
+   V2990              Revisiting pet bloopers - Expert reactions   Comedy 0.837559
+   V2975 What surprised me about pet bloopers - Expert reactions   Comedy 0.833184
+   V2955        A closer look at pet bloopers - Expert reactions   Comedy 0.830080
+   V2960      My first week with pet bloopers - Expert reactions   Comedy 0.826770
+   V2980        A quick intro to pet bloopers - Expert reactions   Comedy 0.823456
+   V3000            The story of pet bloopers - Expert reactions   Comedy 0.819807
+   V2981    Five questions about pet bloopers - Quick highlights   Comedy 0.811466
+   V2995         A fresh take on pet bloopers - Expert reactions   Comedy 0.808846
+   V2986              Revisiting pet bloopers - Quick highlights   Comedy 0.803419
+{
+  "similarity": 0.8422771692276001,
+  "interests": [
+    "Comedy",
+    "Science",
+    "Finance"
+  ],
+  "matches": [
+    {
+      "id": "V2965",
+      "title": "Behind the scenes of pet bloopers - Expert reactions",
+      "cosine": 0.971802830696106
+    },
+    {
+      "id": "V2970",
+      "title": "The best of pet bloopers - Expert reactions",
+      "cosine": 0.9653968811035156
+    },
+    {
+      "id": "V2953",
+      "title": "A closer look at pet bloopers - Viewer Q&A",
+      "cosine": 0.9097533822059631
+    }
+  ],
+  "reason": "Closest positive history by text cosine. Profile also discounts skips, dislikes and old events."
+}
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+19  Hybrid simulator             20  Live feedback session
+21  Phase 3 benchmark results
+22  Semantic Video Search        23  Semantic Recommendations
+24  Multilingual Search          25  Semantic Similar Videos
+26  Compare TF-IDF and Semantic  27  Semantic Hybrid Recommendations
+28  GPU Status and Performance   29  Diversity Experiment
+30  Phase 4 Benchmark Results
+Select: Search (English / Hindi / Hinglish): Semantic multi
+video_id                                           title    category    score
+   V2086      Revisiting college life - Quick highlights Daily Vlogs 0.601168
+   V2089         Revisiting college life - Creator diary Daily Vlogs 0.600735
+   V2069        The best of college life - Creator diary Daily Vlogs 0.588451
+   V2096    The story of college life - Quick highlights Daily Vlogs 0.581337
+   V2099       The story of college life - Creator diary Daily Vlogs 0.580824
+   V2094    A fresh take on college life - Creator diary Daily Vlogs 0.576947
+   V2066     The best of college life - Quick highlights Daily Vlogs 0.576838
+   V2054   A closer look at college life - Creator diary Daily Vlogs 0.576401
+   V2091 A fresh take on college life - Quick highlights Daily Vlogs 0.575909
+   V2079   A quick intro to college life - Creator diary Daily Vlogs 0.571236
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+19  Hybrid simulator             20  Live feedback session
+21  Phase 3 benchmark results
+22  Semantic Video Search        23  Semantic Recommendations
+24  Multilingual Search          25  Semantic Similar Videos
+26  Compare TF-IDF and Semantic  27  Semantic Hybrid Recommendations
+28  GPU Status and Performance   29  Diversity Experiment
+30  Phase 4 Benchmark Results
+Select: Video: video_id                                                   title category    score
+   V0041         A fresh take on speedrunning - Quick highlights   Gaming 0.977910
+   V0036              Revisiting speedrunning - Quick highlights   Gaming 0.976898
+   V0016             The best of speedrunning - Quick highlights   Gaming 0.971469
+   V0021 What surprised me about speedrunning - Quick highlights   Gaming 0.971092
+   V0026        A quick intro to speedrunning - Quick highlights   Gaming 0.971064
+   V0011    Behind the scenes of speedrunning - Quick highlights   Gaming 0.961379
+   V0031    Five questions about speedrunning - Quick highlights   Gaming 0.948753
+   V0046            The story of speedrunning - Quick highlights   Gaming 0.941657
+   V0006      My first week with speedrunning - Quick highlights   Gaming 0.931306
+   V0028              A quick intro to speedrunning - Viewer Q&A   Gaming 0.814864
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+19  Hybrid simulator             20  Live feedback session
+21  Phase 3 benchmark results
+22  Semantic Video Search        23  Semantic Recommendations
+24  Multilingual Search          25  Semantic Similar Videos
+26  Compare TF-IDF and Semantic  27  Semantic Hybrid Recommendations
+28  GPU Status and Performance   29  Diversity Experiment
+30  Phase 4 Benchmark Results
+Select: Search (English / Hindi / Hinglish): TF-IDF
+video_id                                                title    category    score
+   V2083       Five questions about college life - Viewer Q&A Daily Vlogs 0.577352
+   V2058         My first week with college life - Viewer Q&A Daily Vlogs 0.576475
+   V2063       Behind the scenes of college life - Viewer Q&A Daily Vlogs 0.576475
+   V2068                The best of college life - Viewer Q&A Daily Vlogs 0.576475
+   V2073    What surprised me about college life - Viewer Q&A Daily Vlogs 0.576475
+   V2088                 Revisiting college life - Viewer Q&A Daily Vlogs 0.576475
+   V2093            A fresh take on college life - Viewer Q&A Daily Vlogs 0.576475
+   V2098               The story of college life - Viewer Q&A Daily Vlogs 0.576475
+   V2081 Five questions about college life - Quick highlights Daily Vlogs 0.576300
+   V2082        Five questions about college life - Deep dive Daily Vlogs 0.573051
+Semantic multi
+video_id                                                title    category    score
+   V2089              Revisiting college life - Creator diary Daily Vlogs 0.360479
+   V2086           Revisiting college life - Quick highlights Daily Vlogs 0.350120
+   V2069             The best of college life - Creator diary Daily Vlogs 0.346164
+   V2064    Behind the scenes of college life - Creator diary Daily Vlogs 0.342265
+   V2099            The story of college life - Creator diary Daily Vlogs 0.341367
+   V2061 Behind the scenes of college life - Quick highlights Daily Vlogs 0.336146
+   V2054        A closer look at college life - Creator diary Daily Vlogs 0.335141
+   V2094         A fresh take on college life - Creator diary Daily Vlogs 0.328093
+   V2096         The story of college life - Quick highlights Daily Vlogs 0.327787
+   V2079        A quick intro to college life - Creator diary Daily Vlogs 0.326286
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+19  Hybrid simulator             20  Live feedback session
+21  Phase 3 benchmark results
+22  Semantic Video Search        23  Semantic Recommendations
+24  Multilingual Search          25  Semantic Similar Videos
+26  Compare TF-IDF and Semantic  27  Semantic Hybrid Recommendations
+28  GPU Status and Performance   29  Diversity Experiment
+30  Phase 4 Benchmark Results
+Select: User [U0001] or NEW: six_adaptive
+video_id                                                   title category    score  adjustment
+   V2955        A closer look at pet bloopers - Expert reactions   Comedy 0.514124    0.000000
+   V2985    Five questions about pet bloopers - Expert reactions   Comedy 0.507813    0.000000
+   V2990              Revisiting pet bloopers - Expert reactions   Comedy 0.479795    0.000000
+   V2975 What surprised me about pet bloopers - Expert reactions   Comedy 0.463423    0.000000
+   V2960      My first week with pet bloopers - Expert reactions   Comedy 0.432364    0.000000
+   V2980        A quick intro to pet bloopers - Expert reactions   Comedy 0.430744    0.000000
+   V3000            The story of pet bloopers - Expert reactions   Comedy 0.407854    0.000000
+   V2995         A fresh take on pet bloopers - Expert reactions   Comedy 0.361143    0.000000
+   V2981    Five questions about pet bloopers - Quick highlights   Comedy 0.328762    0.000000
+   V2536              Revisiting office jokes - Quick highlights   Comedy 0.310519    0.000000
+Explain video [first]: {
+  "video_id": "V2955",
+  "title": "A closer look at pet bloopers - Expert reactions",
+  "category": "Comedy",
+  "score": 0.5141242603658488,
+  "base": 0.5141242603658488,
+  "adjustment": 0.0,
+  "contributions": {
+    "semantic": 0.3050767215810696,
+    "content": 0.13892633700413803,
+    "item": 0.07012120178064118,
+    "user": 0.0,
+    "als": 0.0,
+    "popularity": 0.0
+  },
+  "weights": {
+    "semantic": 0.35156250000000006,
+    "content": 0.15625000000000003,
+    "item": 0.25390625,
+    "user": 0.1171875,
+    "als": 0.10937499999999999,
+    "popularity": 0.01171875
+  },
+  "collaborative": 0.07012120178064118,
+  "semantic_evidence": {
+    "similarity": 0.8300803899765015,
+    "interests": [
+      "Comedy",
+      "Science",
+      "Finance"
+    ],
+    "matches": [
+      {
+        "id": "V2965",
+        "title": "Behind the scenes of pet bloopers - Expert reactions",
+        "cosine": 0.9872047305107117
+      },
+      {
+        "id": "V2970",
+        "title": "The best of pet bloopers - Expert reactions",
+        "cosine": 0.9814503788948059
+      },
+      {
+        "id": "V2953",
+        "title": "A closer look at pet bloopers - Viewer Q&A",
+        "cosine": 0.9420641660690308
+      }
+    ],
+    "reason": "Closest positive history by text cosine. Profile also discounts skips, dislikes and old events."
+  },
+  "strongest": "semantic"
+}
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+19  Hybrid simulator             20  Live feedback session
+21  Phase 3 benchmark results
+22  Semantic Video Search        23  Semantic Recommendations
+24  Multilingual Search          25  Semantic Similar Videos
+26  Compare TF-IDF and Semantic  27  Semantic Hybrid Recommendations
+28  GPU Status and Performance   29  Diversity Experiment
+30  Phase 4 Benchmark Results
+Select: CUDA True
+NVIDIA GeForce RTX 4050 Laptop GPU Free/total MiB [4568, 6140]
+Recorded benchmark {'key': 'en', 'cuda': True, 'device': 'cuda', 'metadata': {'model': 'sentence-transformers/all-MiniLM-L6-v2', 'revision': '1110a243fdf4706b3f48f1d95db1a4f5529b4d41', 'packages': {'torch': '2.10.0+cu128', 'sentence-transformers': '5.2.3', 'transformers': '4.57.6', 'numpy': '2.2.6'}}, 'rows': 5000, 'gpu': 'NVIDIA GeForce RTX 4050 Laptop GPU', 'free_total_MiB': [5080, 6140], 'cpu_128_s': 0.8448665000032634, 'cpu_tensor': True, 'cuda_128_s': 0.09425359999295324, 'cuda_tensor': True, 'min_cpu_gpu_cos': 0.9999998807907104, 'full': {'seconds': 2.230709500028752, 'encoded': 5000, 'dimensions': 384, 'MiB': 7.32421875}, 'short': {'seconds': 1.7440671999938786, 'encoded': 5000, 'dimensions': 384, 'MiB': 7.32421875}, 'peak_cuda_MiB': 115.2412109375, 'batch': 16, 'actual_device': 'cuda:0', 'peak_process_MiB': 1298.04296875}
+Recorded benchmark {'key': 'multi', 'cuda': True, 'device': 'cuda', 'metadata': {'model': 'sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2', 'revision': 'e8f8c211226b894fcb81acc59f3b34ba3efd5f42', 'packages': {'torch': '2.10.0+cu128', 'sentence-transformers': '5.2.3', 'transformers': '4.57.6', 'numpy': '2.2.6'}}, 'rows': 5000, 'gpu': 'NVIDIA GeForce RTX 4050 Laptop GPU', 'free_total_MiB': [5080, 6140], 'cpu_128_s': 1.90954939997755, 'cpu_tensor': True, 'cuda_128_s': 0.09894659998826683, 'cuda_tensor': True, 'min_cpu_gpu_cos': 0.9999998807907104, 'full': {'seconds': 3.4302054999861866, 'encoded': 5000, 'dimensions': 384, 'MiB': 7.32421875}, 'short': {'seconds': 2.4560507999849506, 'encoded': 5000, 'dimensions': 384, 'MiB': 7.32421875}, 'peak_cuda_MiB': 479.27197265625, 'batch': 16, 'actual_device': 'cuda:0', 'peak_process_MiB': 1656.73046875}
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+19  Hybrid simulator             20  Live feedback session
+21  Phase 3 benchmark results
+22  Semantic Video Search        23  Semantic Recommendations
+24  Multilingual Search          25  Semantic Similar Videos
+26  Compare TF-IDF and Semantic  27  Semantic Hybrid Recommendations
+28  GPU Status and Performance   29  Diversity Experiment
+30  Phase 4 Benchmark Results
+Select: User [U0001] or NEW: 1 Maximum relevance
+2 Balanced discovery
+3 High diversity
+4 New content discovery
+5 Semantic enhanced
+Preset 1-5: high_diversity
+video_id                                                   title category     score  adjustment
+   V2955        A closer look at pet bloopers - Expert reactions   Comedy  0.547053    0.032929
+   V3561 Behind the scenes of quantum physics - Quick highlights  Science  0.216085   -0.021176
+   V2985    Five questions about pet bloopers - Expert reactions   Comedy  0.192991   -0.314821
+   V2504           A closer look at office jokes - Creator diary   Comedy  0.121795   -0.184142
+   V2990              Revisiting pet bloopers - Expert reactions   Comedy  0.053391   -0.426404
+   V3513           Behind the scenes of black holes - Viewer Q&A  Science  0.051747   -0.155476
+   V2586                   Revisiting standup - Quick highlights   Comedy -0.021036   -0.298710
+   V2682         Five questions about sibling pranks - Deep dive   Comedy -0.067283   -0.322543
+   V2975 What surprised me about pet bloopers - Expert reactions   Comedy -0.108254   -0.571677
+   V2536              Revisiting office jokes - Quick highlights   Comedy -0.213905   -0.524424
+Explain video [first]: {
+  "video_id": "V2955",
+  "title": "A closer look at pet bloopers - Expert reactions",
+  "category": "Comedy",
+  "score": 0.547052945235277,
+  "base": 0.5141242603658488,
+  "adjustment": 0.03292868486942824,
+  "contributions": {
+    "semantic": 0.3050767215810696,
+    "content": 0.13892633700413803,
+    "item": 0.07012120178064118,
+    "user": 0.0,
+    "als": 0.0,
+    "popularity": 0.0
+  },
+  "weights": {
+    "semantic": 0.35156250000000006,
+    "content": 0.15625000000000003,
+    "item": 0.25390625,
+    "user": 0.1171875,
+    "als": 0.10937499999999999,
+    "popularity": 0.01171875
+  },
+  "collaborative": 0.07012120178064118,
+  "semantic_evidence": {
+    "similarity": 0.8300803899765015,
+    "interests": [
+      "Comedy",
+      "Science",
+      "Finance"
+    ],
+    "matches": [
+      {
+        "id": "V2965",
+        "title": "Behind the scenes of pet bloopers - Expert reactions",
+        "cosine": 0.9872047305107117
+      },
+      {
+        "id": "V2970",
+        "title": "The best of pet bloopers - Expert reactions",
+        "cosine": 0.9814503788948059
+      },
+      {
+        "id": "V2953",
+        "title": "A closer look at pet bloopers - Viewer Q&A",
+        "cosine": 0.9420641660690308
+      }
+    ],
+    "reason": "Closest positive history by text cosine. Profile also discounts skips, dislikes and old events."
+  },
+  "strongest": "semantic"
+}
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+19  Hybrid simulator             20  Live feedback session
+21  Phase 3 benchmark results
+22  Semantic Video Search        23  Semantic Recommendations
+24  Multilingual Search          25  Semantic Similar Videos
+26  Compare TF-IDF and Semantic  27  Semantic Hybrid Recommendations
+28  GPU Status and Performance   29  Diversity Experiment
+30  Phase 4 Benchmark Results
+Select:     period          model      P10      R10   NDCG10     HR10  category_diversity  coverage
+historical        content 0.026300 0.040971 0.046379 0.243000            0.469200  0.783000
+historical           item 0.031500 0.047870 0.042962 0.270000            0.134111  0.683200
+historical      optimized 0.054900 0.084779 0.073913 0.435000            0.009578  0.666600
+historical            rrf 0.057500 0.089869 0.077607 0.449000            0.000667  0.818200
+historical       semantic 0.051600 0.079788 0.065742 0.403000            0.005222  0.752200
+historical   six_weighted 0.053800 0.082790 0.072978 0.425000            0.003533  0.761400
+historical   six_adaptive 0.051000 0.080238 0.067883 0.400000            0.008111  0.804800
+historical        six_rrf 0.053300 0.082393 0.071475 0.426000            0.003222  0.793600
+historical        initial 0.054400 0.084114 0.073349 0.437000            0.005289  0.722200
+historical       balanced 0.048500 0.076012 0.065368 0.386000            0.029822  0.796000
+historical high_diversity 0.043300 0.068333 0.060114 0.353000            0.053644  0.779600
+historical    new_content 0.047100 0.073124 0.063087 0.384000            0.043044  0.785200
+     fresh        content 0.030200 0.042504 0.051118 0.273000            0.468356  0.758000
+     fresh           item 0.043300 0.060914 0.055228 0.354000            0.065556  0.606600
+     fresh      optimized 0.059500 0.084102 0.072746 0.467000            0.010956  0.627400
+     fresh            rrf 0.067900 0.096227 0.083340 0.527000            0.000200  0.782200
+     fresh       semantic 0.062400 0.087138 0.075781 0.481000            0.006289  0.739000
+     fresh   six_weighted 0.065500 0.092767 0.078182 0.500000            0.002067  0.732000
+     fresh   six_adaptive 0.060700 0.085361 0.072979 0.475000            0.009756  0.781400
+     fresh        six_rrf 0.065000 0.091310 0.078506 0.507000            0.002289  0.769400
+     fresh        initial 0.065400 0.092402 0.078268 0.500000            0.002133  0.679000
+     fresh       balanced 0.056100 0.079268 0.068729 0.444000            0.024067  0.767400
+     fresh high_diversity 0.050600 0.070895 0.062146 0.411000            0.038644  0.747200
+     fresh    new_content 0.055400 0.077684 0.068000 0.443000            0.031578  0.755200
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+19  Hybrid simulator             20  Live feedback session
+21  Phase 3 benchmark results
+22  Semantic Video Search        23  Semantic Recommendations
+24  Multilingual Search          25  Semantic Similar Videos
+26  Compare TF-IDF and Semantic  27  Semantic Hybrid Recommendations
+28  GPU Status and Performance   29  Diversity Experiment
+30  Phase 4 Benchmark Results
+Select: Goodbye

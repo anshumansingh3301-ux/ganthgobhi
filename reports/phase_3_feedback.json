@@ -1,0 +1,534 @@
+{
+  "user": "U0001",
+  "action": "dislike",
+  "explanation": {
+    "video_id": "V2959",
+    "title": "My first week with pet bloopers - Creator diary",
+    "rank": 1,
+    "original_rank": 1,
+    "score": 0.585540835290704,
+    "base": 0.585540835290704,
+    "exploration": 0.0,
+    "mmr": 0.0,
+    "contributions": {
+      "content": 0.15979781422953632,
+      "item": 0.27560041277706676,
+      "user": 0.08490767900518946,
+      "als": 0.06523492927891146,
+      "popularity": 0.0
+    },
+    "weights": {
+      "content": 0.2592592592592593,
+      "item": 0.3611111111111111,
+      "user": 0.2222222222222222,
+      "als": 0.12962962962962965,
+      "popularity": 0.027777777777777776
+    },
+    "fallback": false,
+    "reason": "Co-watch patterns link this to your history. Category: Comedy. Rank 1 to 1."
+  },
+  "before": [
+    {
+      "video_id": "V2959",
+      "title": "My first week with pet bloopers - Creator diary",
+      "rank": 1,
+      "original_rank": 1,
+      "score": 0.585540835290704,
+      "base": 0.585540835290704,
+      "exploration": 0.0,
+      "mmr": 0.0,
+      "contributions": {
+        "content": 0.15979781422953632,
+        "item": 0.27560041277706676,
+        "user": 0.08490767900518946,
+        "als": 0.06523492927891146,
+        "popularity": 0.0
+      },
+      "weights": {
+        "content": 0.2592592592592593,
+        "item": 0.3611111111111111,
+        "user": 0.2222222222222222,
+        "als": 0.12962962962962965,
+        "popularity": 0.027777777777777776
+      },
+      "fallback": false
+    },
+    {
+      "video_id": "V2586",
+      "title": "Revisiting standup - Quick highlights",
+      "rank": 2,
+      "original_rank": 2,
+      "score": 0.5266599416725536,
+      "base": 0.5266599416725536,
+      "exploration": 0.0,
+      "mmr": 0.0,
+      "contributions": {
+        "content": 0.004534941400893681,
+        "item": 0.24686604979542465,
+        "user": 0.17582722507993484,
+        "als": 0.09943172539630042,
+        "popularity": 0.0
+      },
+      "weights": {
+        "content": 0.2592592592592593,
+        "item": 0.3611111111111111,
+        "user": 0.2222222222222222,
+        "als": 0.12962962962962965,
+        "popularity": 0.027777777777777776
+      },
+      "fallback": false
+    },
+    {
+      "video_id": "V2955",
+      "title": "A closer look at pet bloopers - Expert reactions",
+      "rank": 3,
+      "original_rank": 3,
+      "score": 0.5256492444967144,
+      "base": 0.5256492444967144,
+      "exploration": 0.0,
+      "mmr": 0.0,
+      "contributions": {
+        "content": 0.24921202870152964,
+        "item": 0.191268239463669,
+        "user": 0.08516897633151571,
+        "als": 0.0,
+        "popularity": 0.0
+      },
+      "weights": {
+        "content": 0.2592592592592593,
+        "item": 0.3611111111111111,
+        "user": 0.2222222222222222,
+        "als": 0.12962962962962965,
+        "popularity": 0.027777777777777776
+      },
+      "fallback": false
+    },
+    {
+      "video_id": "V2536",
+      "title": "Revisiting office jokes - Quick highlights",
+      "rank": 4,
+      "original_rank": 4,
+      "score": 0.517993680088603,
+      "base": 0.517993680088603,
+      "exploration": 0.0,
+      "mmr": 0.0,
+      "contributions": {
+        "content": 0.0,
+        "item": 0.3472283924089047,
+        "user": 0.1707652876796983,
+        "als": 0.0,
+        "popularity": 0.0
+      },
+      "weights": {
+        "content": 0.2592592592592593,
+        "item": 0.3611111111111111,
+        "user": 0.2222222222222222,
+        "als": 0.12962962962962965,
+        "popularity": 0.027777777777777776
+      },
+      "fallback": false
+    },
+    {
+      "video_id": "V2504",
+      "title": "A closer look at office jokes - Creator diary",
+      "rank": 5,
+      "original_rank": 5,
+      "score": 0.5174902949070763,
+      "base": 0.5174902949070763,
+      "exploration": 0.0,
+      "mmr": 0.0,
+      "contributions": {
+        "content": 0.0,
+        "item": 0.3611111111111111,
+        "user": 0.14861975629637514,
+        "als": 0.007759427499590041,
+        "popularity": 0.0
+      },
+      "weights": {
+        "content": 0.2592592592592593,
+        "item": 0.3611111111111111,
+        "user": 0.2222222222222222,
+        "als": 0.12962962962962965,
+        "popularity": 0.027777777777777776
+      },
+      "fallback": false
+    },
+    {
+      "video_id": "V3561",
+      "title": "Behind the scenes of quantum physics - Quick highlights",
+      "rank": 6,
+      "original_rank": 6,
+      "score": 0.4936295004528794,
+      "base": 0.4936295004528794,
+      "exploration": 0.0,
+      "mmr": 0.0,
+      "contributions": {
+        "content": 0.0,
+        "item": 0.26487048074595354,
+        "user": 0.18868083267376518,
+        "als": 0.0400781870331607,
+        "popularity": 0.0
+      },
+      "weights": {
+        "content": 0.2592592592592593,
+        "item": 0.3611111111111111,
+        "user": 0.2222222222222222,
+        "als": 0.12962962962962965,
+        "popularity": 0.027777777777777776
+      },
+      "fallback": false
+    },
+    {
+      "video_id": "V2956",
+      "title": "My first week with pet bloopers - Quick highlights",
+      "rank": 7,
+      "original_rank": 7,
+      "score": 0.47550747937284793,
+      "base": 0.47550747937284793,
+      "exploration": 0.0,
+      "mmr": 0.0,
+      "contributions": {
+        "content": 0.21421824117331162,
+        "item": 0.17919528262205378,
+        "user": 0.08209395557748249,
+        "als": 0.0,
+        "popularity": 0.0
+      },
+      "weights": {
+        "content": 0.2592592592592593,
+        "item": 0.3611111111111111,
+        "user": 0.2222222222222222,
+        "als": 0.12962962962962965,
+        "popularity": 0.027777777777777776
+      },
+      "fallback": false
+    },
+    {
+      "video_id": "V2981",
+      "title": "Five questions about pet bloopers - Quick highlights",
+      "rank": 8,
+      "original_rank": 8,
+      "score": 0.47350098408893687,
+      "base": 0.47350098408893687,
+      "exploration": 0.0,
+      "mmr": 0.0,
+      "contributions": {
+        "content": 0.35500666264388253,
+        "item": 0.0783213140718912,
+        "user": 0.04017300737316314,
+        "als": 0.0,
+        "popularity": 0.0
+      },
+      "weights": {
+        "content": 0.41176470588235303,
+        "item": 0.286764705882353,
+        "user": 0.17647058823529413,
+        "als": 0.10294117647058826,
+        "popularity": 0.022058823529411766
+      },
+      "fallback": false
+    },
+    {
+      "video_id": "V2682",
+      "title": "Five questions about sibling pranks - Deep dive",
+      "rank": 9,
+      "original_rank": 9,
+      "score": 0.47052349030661167,
+      "base": 0.47052349030661167,
+      "exploration": 0.0,
+      "mmr": 0.0,
+      "contributions": {
+        "content": 0.0,
+        "item": 0.2799848761167452,
+        "user": 0.19053861418986642,
+        "als": 0.0,
+        "popularity": 0.0
+      },
+      "weights": {
+        "content": 0.2592592592592593,
+        "item": 0.3611111111111111,
+        "user": 0.2222222222222222,
+        "als": 0.12962962962962965,
+        "popularity": 0.027777777777777776
+      },
+      "fallback": false
+    },
+    {
+      "video_id": "V2939",
+      "title": "Revisiting comic timing - Creator diary",
+      "rank": 10,
+      "original_rank": 10,
+      "score": 0.42190895771247694,
+      "base": 0.42190895771247694,
+      "exploration": 0.0,
+      "mmr": 0.0,
+      "contributions": {
+        "content": 0.0,
+        "item": 0.2976853673876548,
+        "user": 0.12422359032482218,
+        "als": 0.0,
+        "popularity": 0.0
+      },
+      "weights": {
+        "content": 0.2592592592592593,
+        "item": 0.3611111111111111,
+        "user": 0.2222222222222222,
+        "als": 0.12962962962962965,
+        "popularity": 0.027777777777777776
+      },
+      "fallback": false
+    }
+  ],
+  "after": [
+    {
+      "video_id": "V2586",
+      "title": "Revisiting standup - Quick highlights",
+      "rank": 1,
+      "original_rank": 1,
+      "score": 0.5225940737841052,
+      "base": 0.5225940737841052,
+      "exploration": 0.0,
+      "mmr": 0.0,
+      "contributions": {
+        "content": 0.0,
+        "item": 0.24727383770502434,
+        "user": 0.17586876317961278,
+        "als": 0.09945147289946801,
+        "popularity": 0.0
+      },
+      "weights": {
+        "content": 0.2592592592592593,
+        "item": 0.3611111111111111,
+        "user": 0.2222222222222222,
+        "als": 0.12962962962962965,
+        "popularity": 0.027777777777777776
+      },
+      "fallback": false
+    },
+    {
+      "video_id": "V2536",
+      "title": "Revisiting office jokes - Quick highlights",
+      "rank": 2,
+      "original_rank": 2,
+      "score": 0.5181740728910129,
+      "base": 0.5181740728910129,
+      "exploration": 0.0,
+      "mmr": 0.0,
+      "contributions": {
+        "content": 0.0,
+        "item": 0.3472779455779777,
+        "user": 0.17081135780380227,
+        "als": 8.476950923298128e-05,
+        "popularity": 0.0
+      },
+      "weights": {
+        "content": 0.2592592592592593,
+        "item": 0.3611111111111111,
+        "user": 0.2222222222222222,
+        "als": 0.12962962962962965,
+        "popularity": 0.027777777777777776
+      },
+      "fallback": false
+    },
+    {
+      "video_id": "V2504",
+      "title": "A closer look at office jokes - Creator diary",
+      "rank": 3,
+      "original_rank": 3,
+      "score": 0.5176358875784501,
+      "base": 0.5176358875784501,
+      "exploration": 0.0,
+      "mmr": 0.0,
+      "contributions": {
+        "content": 0.0,
+        "item": 0.3611111111111111,
+        "user": 0.14868565362915853,
+        "als": 0.007839122838180489,
+        "popularity": 0.0
+      },
+      "weights": {
+        "content": 0.2592592592592593,
+        "item": 0.3611111111111111,
+        "user": 0.2222222222222222,
+        "als": 0.12962962962962965,
+        "popularity": 0.027777777777777776
+      },
+      "fallback": false
+    },
+    {
+      "video_id": "V3561",
+      "title": "Behind the scenes of quantum physics - Quick highlights",
+      "rank": 4,
+      "original_rank": 4,
+      "score": 0.4984903027704834,
+      "base": 0.4984903027704834,
+      "exploration": 0.0,
+      "mmr": 0.0,
+      "contributions": {
+        "content": 0.004428688660423388,
+        "item": 0.2652140033894989,
+        "user": 0.18871086275606322,
+        "als": 0.04013674796449791,
+        "popularity": 0.0
+      },
+      "weights": {
+        "content": 0.2592592592592593,
+        "item": 0.3611111111111111,
+        "user": 0.2222222222222222,
+        "als": 0.12962962962962965,
+        "popularity": 0.027777777777777776
+      },
+      "fallback": false
+    },
+    {
+      "video_id": "V2585",
+      "title": "Five questions about standup - Expert reactions",
+      "rank": 5,
+      "original_rank": 5,
+      "score": 0.48531848870469396,
+      "base": 0.48531848870469396,
+      "exploration": 0.0,
+      "mmr": 0.0,
+      "contributions": {
+        "content": 0.1884120696911537,
+        "item": 0.29690641901354026,
+        "user": 0.0,
+        "als": 0.0,
+        "popularity": 0.0
+      },
+      "weights": {
+        "content": 0.2592592592592593,
+        "item": 0.3611111111111111,
+        "user": 0.2222222222222222,
+        "als": 0.12962962962962965,
+        "popularity": 0.027777777777777776
+      },
+      "fallback": false
+    },
+    {
+      "video_id": "V2682",
+      "title": "Five questions about sibling pranks - Deep dive",
+      "rank": 6,
+      "original_rank": 6,
+      "score": 0.4708414302013948,
+      "base": 0.4708414302013948,
+      "exploration": 0.0,
+      "mmr": 0.0,
+      "contributions": {
+        "content": 0.0,
+        "item": 0.2802744492273993,
+        "user": 0.1905669809739955,
+        "als": 0.0,
+        "popularity": 0.0
+      },
+      "weights": {
+        "content": 0.2592592592592593,
+        "item": 0.3611111111111111,
+        "user": 0.2222222222222222,
+        "als": 0.12962962962962965,
+        "popularity": 0.027777777777777776
+      },
+      "fallback": false
+    },
+    {
+      "video_id": "V2939",
+      "title": "Revisiting comic timing - Creator diary",
+      "rank": 7,
+      "original_rank": 7,
+      "score": 0.42222309001015823,
+      "base": 0.42222309001015823,
+      "exploration": 0.0,
+      "mmr": 0.0,
+      "contributions": {
+        "content": 0.0,
+        "item": 0.2979117601187709,
+        "user": 0.12431132989138732,
+        "als": 0.0,
+        "popularity": 0.0
+      },
+      "weights": {
+        "content": 0.2592592592592593,
+        "item": 0.3611111111111111,
+        "user": 0.2222222222222222,
+        "als": 0.12962962962962965,
+        "popularity": 0.027777777777777776
+      },
+      "fallback": false
+    },
+    {
+      "video_id": "V2561",
+      "title": "Behind the scenes of standup - Quick highlights",
+      "rank": 8,
+      "original_rank": 8,
+      "score": 0.41307022115623676,
+      "base": 0.41307022115623676,
+      "exploration": 0.0,
+      "mmr": 0.0,
+      "contributions": {
+        "content": 0.0,
+        "item": 0.19084799893401455,
+        "user": 0.2222222222222222,
+        "als": 0.0,
+        "popularity": 0.0
+      },
+      "weights": {
+        "content": 0.2592592592592593,
+        "item": 0.3611111111111111,
+        "user": 0.2222222222222222,
+        "als": 0.12962962962962965,
+        "popularity": 0.027777777777777776
+      },
+      "fallback": false
+    },
+    {
+      "video_id": "V3513",
+      "title": "Behind the scenes of black holes - Viewer Q&A",
+      "rank": 9,
+      "original_rank": 9,
+      "score": 0.40628224767019017,
+      "base": 0.40628224767019017,
+      "exploration": 0.0,
+      "mmr": 0.0,
+      "contributions": {
+        "content": 0.0,
+        "item": 0.3181230225950887,
+        "user": 0.08815922507510147,
+        "als": 0.0,
+        "popularity": 0.0
+      },
+      "weights": {
+        "content": 0.2592592592592593,
+        "item": 0.3611111111111111,
+        "user": 0.2222222222222222,
+        "als": 0.12962962962962965,
+        "popularity": 0.027777777777777776
+      },
+      "fallback": false
+    },
+    {
+      "video_id": "V2717",
+      "title": "The best of school sketches - Deep dive",
+      "rank": 10,
+      "original_rank": 10,
+      "score": 0.3980968771329888,
+      "base": 0.3980968771329888,
+      "exploration": 0.0,
+      "mmr": 0.0,
+      "contributions": {
+        "content": 0.0,
+        "item": 0.14565736487125247,
+        "user": 0.21531994371838256,
+        "als": 0.03711956854335376,
+        "popularity": 0.0
+      },
+      "weights": {
+        "content": 0.2592592592592593,
+        "item": 0.3611111111111111,
+        "user": 0.2222222222222222,
+        "als": 0.12962962962962965,
+        "popularity": 0.027777777777777776
+      },
+      "fallback": false
+    }
+  ]
+}

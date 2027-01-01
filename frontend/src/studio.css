@@ -1,0 +1,333 @@
+.cs {
+  display: grid;
+  gap: 20px;
+  overflow-wrap: anywhere;
+  --soft: color-mix(in srgb, var(--purple) 12%, var(--panel));
+}
+.cs :is(h1, h2, h3) {
+  font-family: "Space Grotesk Variable", sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+.cs h1 {
+  font-size: clamp(26px, 3vw, 37px);
+}
+.cs h2 {
+  font-size: 20px;
+}
+.cs h3 {
+  font-size: 17px;
+}
+.cs p,
+.cs span,
+.cs small,
+.cs label {
+  color: var(--muted);
+}
+.cs p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+.cs p[role="alert"] {
+  color: #ef735d;
+}
+.csLine,
+.csRow,
+.csKpis span {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.csRow {
+  justify-content: space-between;
+}
+.cs .btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 15px;
+  border-radius: 11px;
+}
+.cs :disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.cs select {
+  min-height: 38px;
+}
+.csTabs {
+  display: flex;
+  gap: 22px;
+  overflow: auto;
+  border-bottom: 1px solid var(--line);
+  scrollbar-width: thin;
+}
+.csTabs a {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  padding: 4px 0 13px;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+}
+.csTabs .active,
+.csTabs a:hover {
+  color: var(--purple);
+  border-color: var(--purple);
+}
+.csPill,
+.csRank i {
+  background: var(--soft);
+  color: var(--purple);
+  border-radius: 20px;
+  font-size: 12px;
+  padding: 6px 11px;
+}
+.csPanel,
+.csKpis button,
+.cs article {
+  display: grid;
+  align-content: start;
+  gap: 15px;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  padding: 21px;
+}
+.csSplit,
+.csKpis,
+.csMini,
+.csForm,
+.csCards {
+  display: grid;
+  gap: 16px;
+}
+.csKpis {
+  grid-template-columns: repeat(4, 1fr);
+}
+.csKpis button {
+  text-align: left;
+  background:
+    radial-gradient(circle at 100% 0%, var(--soft), transparent 65%),
+    var(--panel);
+  gap: 9px;
+}
+.csKpis button:hover,
+.csRank:hover {
+  background: var(--raised);
+}
+.csKpis b {
+  font: 700 clamp(22px, 2.3vw, 35px) "Space Grotesk Variable";
+  letter-spacing: -0.055em;
+}
+.cs svg,
+.cs a:not(.btn, .csTabs a),
+.cs small,
+.cs summary {
+  color: var(--purple);
+}
+.cs .primary svg {
+  color: white;
+}
+.csKpis button:nth-child(even) svg,
+.csRow > .csLine > svg {
+  color: var(--cyan);
+}
+.csSplit {
+  grid-template-columns: 1.8fr 1fr;
+}
+.csChart {
+  height: 250px;
+  font-size: 11px;
+}
+.csChart svg {
+  width: 100%;
+  height: 100%;
+}
+.csRank {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  font-size: 13px;
+}
+.csRank span {
+  flex: 1;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  color: var(--text);
+}
+.csRank i {
+  font-style: normal;
+}
+.csMini {
+  grid-template-columns: repeat(auto-fit, minmax(118px, 1fr));
+}
+.csMini div {
+  font-size: 12px;
+  color: var(--muted);
+}
+.csMini b {
+  display: block;
+  font-size: 18px;
+  color: var(--text);
+}
+.csTable,
+.csBoard {
+  overflow: auto;
+  max-width: 100%;
+}
+.csTable table {
+  width: 100%;
+  font-size: 13px;
+  white-space: nowrap;
+  text-align: left;
+}
+.csTable th,
+.csTable td {
+  padding: 12px 15px;
+  border-bottom: 1px solid var(--line);
+  max-width: 330px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.csTable th,
+.cs article {
+  background: var(--bg);
+}
+.csTable td button {
+  color: var(--purple);
+}
+.csForm {
+  grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+}
+.cs label:not(.csLine, .csDrop) {
+  display: grid;
+  gap: 5px;
+  font-size: 12px;
+}
+.csCards {
+  grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr));
+}
+.cs article {
+  gap: 9px;
+}
+.cs article img {
+  border-radius: 10px;
+}
+.csDrop {
+  padding: 35px;
+  border: 1px dashed var(--purple);
+  border-radius: 14px;
+  background: var(--soft);
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+  cursor: pointer;
+  text-align: center;
+}
+.csDrop input[hidden] {
+  display: none;
+}
+.csDrop svg {
+  width: 34px;
+  height: 34px;
+}
+.csBoard {
+  display: flex;
+  gap: 9px;
+}
+.csBoard article {
+  min-width: 200px;
+}
+.csCalendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+.csCalendar button {
+  display: grid;
+  align-content: start;
+  min-height: 68px;
+  background: var(--raised);
+  border-radius: 8px;
+  text-align: left;
+  padding: 7px;
+}
+.csCalendar small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.cs summary {
+  cursor: pointer;
+}
+.cs details[open] summary {
+  margin-bottom: 12px;
+}
+@media (max-width: 1100px) {
+  .csSplit {
+    grid-template-columns: 1fr;
+  }
+  .csKpis {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 640px) {
+  .cs {
+    gap: 14px;
+  }
+  .csPanel,
+  .csKpis button,
+  .cs article {
+    padding: 13px;
+  }
+  .csKpis {
+    gap: 8px;
+  }
+  .csKpis span {
+    font-size: 12px;
+    gap: 5px;
+  }
+  .csChart {
+    height: 210px;
+  }
+  .csLine {
+    gap: 7px;
+  }
+  .csCalendar button {
+    padding: 3px;
+    min-height: 45px;
+  }
+  .csTabs {
+    gap: 17px;
+  }
+  .cs h2 {
+    font-size: 18px;
+  }
+}
+.csTabs a {
+  flex: none;
+}
+.csTabs {
+  position: relative;
+}
+.csKpis button {
+  justify-items: start;
+}
+.csKpis b {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.025em;
+}
+.csPanel .csLine {
+  align-items: end;
+}
+.csTable tbody td:first-child {
+  max-width: 250px;
+}
+.cs .csLine label {
+  max-width: 100%;
+}

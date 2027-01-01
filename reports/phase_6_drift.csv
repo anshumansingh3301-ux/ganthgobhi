@@ -1,0 +1,43 @@
+scenario,step,js,alert,top10_share,sensitive,standard,conservative
+Gaming / Technology,1,0.1938544073363738,False,0.0,,,
+Gaming / Technology,3,0.46004014425990314,False,0.0,3.0,,
+Gaming / Technology,5,0.7464181910777599,True,1.0,3.0,4.0,5.0
+Gaming / Technology,10,0.7425167678408313,True,1.0,3.0,4.0,5.0
+Gaming / Technology,20,0.5135344915828253,True,1.0,3.0,4.0,5.0
+Gaming / Technology,50,0.2345817611547213,True,1.0,3.0,4.0,5.0
+Technology / Finance,1,0.19017799862020784,False,0.0,,,
+Technology / Finance,3,0.4623659761317862,False,0.0,3.0,,
+Technology / Finance,5,0.7532174985586302,True,1.0,3.0,4.0,5.0
+Technology / Finance,10,0.7496306542018357,True,1.0,3.0,4.0,5.0
+Technology / Finance,20,0.519349289770619,True,1.0,3.0,4.0,5.0
+Technology / Finance,50,0.239042209317189,True,1.0,3.0,4.0,5.0
+Comedy / Education,1,0.11859725480432162,False,0.0,,,
+Comedy / Education,3,0.3802053736241676,False,0.0,3.0,,
+Comedy / Education,5,0.6701561477655151,True,1.0,3.0,4.0,5.0
+Comedy / Education,10,0.7072120600410651,True,1.0,3.0,4.0,5.0
+Comedy / Education,20,0.4960989688085616,True,1.0,3.0,4.0,5.0
+Comedy / Education,50,0.22991448099212844,True,1.0,3.0,4.0,5.0
+Gaming / Daily Vlogs,1,0.19385440733637377,False,0.0,,,
+Gaming / Daily Vlogs,3,0.46004014425990325,False,0.0,3.0,,
+Gaming / Daily Vlogs,5,0.7464181910777599,True,1.0,3.0,4.0,5.0
+Gaming / Daily Vlogs,10,0.7425167678408314,True,1.0,3.0,4.0,5.0
+Gaming / Daily Vlogs,20,0.5135344915828253,True,1.0,3.0,4.0,5.0
+Gaming / Daily Vlogs,50,0.2345817611547214,True,1.0,3.0,4.0,5.0
+Gaming / mixed,1,0.1938544073363738,False,0.0,,,
+Gaming / mixed,3,0.29505955575613874,False,0.0,,,
+Gaming / mixed,5,0.37023489688233496,False,0.0,5.0,,
+Gaming / mixed,10,0.2075659750617793,False,0.0,5.0,,
+Gaming / mixed,20,0.12113151564298616,False,0.1,5.0,,
+Gaming / mixed,50,0.03880679301231415,False,0.1,5.0,,
+Gaming / temporary,1,0.1938544073363738,False,0.0,,,
+Gaming / temporary,3,0.1387638175303734,False,0.0,,,
+Gaming / temporary,5,0.10536665237953276,False,0.0,,,
+Gaming / temporary,10,0.05238449395419363,False,0.0,,,
+Gaming / temporary,20,0.04153184716876794,False,0.0,,,
+Gaming / temporary,50,0.022794342901594974,False,0.0,,,
+Gaming / return,1,0.19533737507697546,True,0.3,,,
+Gaming / return,3,0.04084578805886384,False,1.0,,,
+Gaming / return,5,0.08903269241185569,False,1.0,5.0,,
+Gaming / return,10,0.1747013844026882,True,1.0,5.0,6.0,
+Gaming / return,20,0.13915140401113613,False,1.0,5.0,6.0,
+Gaming / return,50,0.07464374921191907,False,1.0,5.0,6.0,

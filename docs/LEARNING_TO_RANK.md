@@ -1,0 +1,19 @@
+# Learning to Rank | GanthGobhi
+
+Video ka ek universal score kaafi nahi hai. Har user aur cutoff ek query hai. Is query ke eligible videos ko relative order mein rakhna hai. Stage 1 mein TF-IDF, item KNN, user KNN, ALS, popularity aur semantic lists ke saath RRF list interleave hoti hai. Har source se maximum 500 rows milti hain. Duplicate hatne ke baad 50, 100, 200 ya 500 ka prefix lete hain. User ke pehle dekhe items remove hote hain. Local mode mein dislikes, not-interested aur hidden creators bhi filter hote hain.
+
+## Training ko reproduce karna
+
+July aur October 2025 ke start par base models dobara fit hue. Agle quarter ka outcome label hai. Model ko cutoff se pehle ke interactions hi milte hain. Purane phase ki selected settings reuse hoti hain. Historical hyperparameter search ka fully nested rerun nahi hua. January–March 2026 mein 200 users par pool aur tree count validation hui. Winner 200 candidates aur 30 trees tha. Lock file likhne ke baad April–June synthetic continuation banaya gaya. 1,000 existing simulated users ke 14,000 naye events hain. 400 test users aur 100 separate cold profiles hain. Same catalogue aur generator family hone se external validity limited hai.
+
+1,966 groups aur 88,805 examples mein 299 skip/dislike, 78,640 unknown, 2,093 partial aur 7,773 strong positives hain. Grade 3 like, share ya 75% watch ko milta hai. Skip/dislike pehle check hota hai aur grade 0 milta hai. Baaki recorded engagement grade 2 hai. Har query mein maximum 40 unknowns uniformly without replacement sample hote hain. Unknown grade 1 preference ka evidence nahi hai. Real ignored impression ke liye separate branch hai, default grade bhi 1 hai. Original CSV mein genuine impressions nahi hain. Useful pair ke bina query drop hoti hai. Alternate experiments mein src.evaluation.phase6.run(grades=..., unknown_limit=...) ko project copy par run karein. Frozen artifacts replace honge.
+
+Logistic regression strong-positive indicator fit karta hai, grade 1 ka weight 0.2 hai. LightGBM CPU LambdaMART trees har group mein order galat hone ki cost ko NDCG change se weight karte hain. Training sampled hai. Evaluation complete selected pool ko rank karti hai aur retrieval misses denominator mein rehte hain. Legacy models apni original retrieval aur fusion settings rakhte hain. Evaluation table ka candidate_recall shared Phase 6 pool ka diagnostic hai, har legacy engine ka private recall nahi hai.
+
+## Result padhna
+
+Top ten mein quarter ka koi bhi positive ho to HR10 = 1. MRR yahan top ten tak truncated hai. NDCG relevant item ko upar rakhne par zyada credit deta hai. Category breakdown positive-item recall hai. Main cohort mein sabki history 64+ hai. Cold report separately 0, 1, 3, 5, 10 events retain karta hai. Latency warm in-process estimate hai. Common retrieval mein teen legacy orders aur learned path mein up to 500 feature rows included hain. Behaviour replay extra processing karta hai. CLI ka initial model build alag hai.
+
+Offline A/B mein experiment name, variant, seed aur user se deterministic arm banta hai. Har comparison ke split means aur 2,000 bootstrap draws alag hain. Paired estimate ek hi user ke do scores ka difference average karta hai. Paired learned minus optimized NDCG +0.00389 ka 95% interval [-0.00890, +0.01688] hai. Multiple comparisons exploratory hain. Real traffic assignment, CTR uplift aur causal conclusions available nahi hain.
+
+Gain batata hai split se total training objective kitna improve hua. Local LightGBM pred_contrib bias ke saath add hokar raw score deta hai. U0997 ke V4296 mein topic affinity +1.1491, creator ID +0.4522, TF-IDF +0.3217 aur bias -0.9791 hain. Baaki terms mila kar 1.31610 hai. Balanced adjustment -0.00067 ke baad 1.31543 hai. Creator ID aur creator preference alag features hain. Score probability nahi hai.

@@ -1,0 +1,8 @@
+model,users,adapted,any_tech,median_steps_to_first,median_steps,mean_final_tech
+balanced,20,0,20,1.0,,4.85
+decay,20,0,16,2.0,,1.3
+dynamic,20,0,16,2.0,,1.3
+optimized,20,0,0,,,0.0
+rrf,20,0,0,,,0.0
+semantic,20,0,0,,,0.0
+session,20,0,16,2.0,,1.4

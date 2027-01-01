@@ -1,0 +1,37 @@
+
+> frontend@1.0.0 build
+> tsc --noEmit && vite build
+
+vite v8.4.6 building client environment for production...
+transforming...
+✓ 3452 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                    0.44 kB │ gzip:   0.33 kB
+dist/assets/space-grotesk-vietnamese-wght-normal-D0rl6rjA.woff2    6.71 kB
+dist/assets/inter-vietnamese-wght-normal-DhWuCktV.woff2           10.30 kB
+dist/assets/inter-greek-ext-wght-normal-B3KD7d9_.woff2            11.33 kB
+dist/assets/inter-cyrillic-wght-normal-2agz58b6.woff2             18.78 kB
+dist/assets/inter-greek-wght-normal-Cya7PFu9.woff2                18.90 kB
+dist/assets/space-grotesk-latin-ext-wght-normal-D9tNdqV9.woff2    18.94 kB
+dist/assets/space-grotesk-latin-wght-normal-BhU9QXUp.woff2        22.28 kB
+dist/assets/inter-cyrillic-ext-wght-normal-msQlbvh4.woff2         25.98 kB
+dist/assets/inter-latin-wght-normal-B-_oQOMI.woff2                48.36 kB
+dist/assets/inter-latin-ext-wght-normal-D1UEuuI2.woff2            85.16 kB
+dist/assets/Studio-BcNsEuAL.css                                    4.23 kB │ gzip:   1.49 kB
+dist/assets/index-DmkfPVZ3.css                                    29.12 kB │ gzip:   8.04 kB
+dist/assets/arrow-down-BrIUfPiL.js                                 0.19 kB │ gzip:   0.18 kB
+dist/assets/play-DkOxt5Wp.js                                       0.21 kB │ gzip:   0.19 kB
+dist/assets/eye-BgDs7v98.js                                        0.28 kB │ gzip:   0.22 kB
+dist/assets/refresh-cw-C8TDzcEm.js                                 0.35 kB │ gzip:   0.24 kB
+dist/assets/Account-DVarH41J.js                                    3.60 kB │ gzip:   1.45 kB
+dist/assets/Insights-DqZMrmY1.js                                   5.84 kB │ gzip:   2.55 kB
+dist/assets/Browse-i3aYGUgG.js                                     6.20 kB │ gzip:   2.67 kB
+dist/assets/Media-BLAqEBBn.js                                     11.71 kB │ gzip:   4.71 kB
+dist/assets/Studio-Blvy0GUT.js                                    47.43 kB │ gzip:  16.69 kB
+dist/assets/Lab-3g1CjOsD.js                                       70.73 kB │ gzip:  21.60 kB
+dist/assets/Auth-Dw6jW4xd.js                                     121.93 kB │ gzip:  37.63 kB
+dist/assets/CartesianChart-ti2KMXZd.js                           402.44 kB │ gzip: 113.45 kB
+dist/assets/index-LYJSAHc3.js                                    469.84 kB │ gzip: 154.07 kB
+
+✓ built in 1.23s

@@ -1,0 +1,522 @@
+[
+  {
+    "video_id": "V2955",
+    "title": "A closer look at pet bloopers - Expert reactions",
+    "category": "Comedy",
+    "score": 0.5141242603658488,
+    "base": 0.5141242603658488,
+    "adjustment": 0.0,
+    "contributions": {
+      "semantic": 0.3050767215810696,
+      "content": 0.13892633700413803,
+      "item": 0.07012120178064118,
+      "user": 0.0,
+      "als": 0.0,
+      "popularity": 0.0
+    },
+    "weights": {
+      "semantic": 0.35156250000000006,
+      "content": 0.15625000000000003,
+      "item": 0.25390625,
+      "user": 0.1171875,
+      "als": 0.10937499999999999,
+      "popularity": 0.01171875
+    },
+    "collaborative": 0.07012120178064118,
+    "semantic_evidence": {
+      "similarity": 0.8300803899765015,
+      "interests": [
+        "Comedy",
+        "Science",
+        "Finance"
+      ],
+      "matches": [
+        {
+          "id": "V2965",
+          "title": "Behind the scenes of pet bloopers - Expert reactions",
+          "cosine": 0.9872047305107117
+        },
+        {
+          "id": "V2970",
+          "title": "The best of pet bloopers - Expert reactions",
+          "cosine": 0.9814503788948059
+        },
+        {
+          "id": "V2953",
+          "title": "A closer look at pet bloopers - Viewer Q&A",
+          "cosine": 0.9420641660690308
+        }
+      ],
+      "reason": "Closest positive history by text cosine. Profile also discounts skips, dislikes and old events."
+    },
+    "strongest": "semantic"
+  },
+  {
+    "video_id": "V2985",
+    "title": "Five questions about pet bloopers - Expert reactions",
+    "category": "Comedy",
+    "score": 0.5078125000000001,
+    "base": 0.5078125000000001,
+    "adjustment": 0.0,
+    "contributions": {
+      "semantic": 0.35156250000000006,
+      "content": 0.15625000000000003,
+      "item": 0.0,
+      "user": 0.0,
+      "als": 0.0,
+      "popularity": 0.0
+    },
+    "weights": {
+      "semantic": 0.35156250000000006,
+      "content": 0.15625000000000003,
+      "item": 0.25390625,
+      "user": 0.1171875,
+      "als": 0.10937499999999999,
+      "popularity": 0.01171875
+    },
+    "collaborative": 0.0,
+    "semantic_evidence": {
+      "similarity": 0.8422771692276001,
+      "interests": [
+        "Comedy",
+        "Science",
+        "Finance"
+      ],
+      "matches": [
+        {
+          "id": "V2965",
+          "title": "Behind the scenes of pet bloopers - Expert reactions",
+          "cosine": 0.971802830696106
+        },
+        {
+          "id": "V2970",
+          "title": "The best of pet bloopers - Expert reactions",
+          "cosine": 0.9653968811035156
+        },
+        {
+          "id": "V2953",
+          "title": "A closer look at pet bloopers - Viewer Q&A",
+          "cosine": 0.9097533822059631
+        }
+      ],
+      "reason": "Closest positive history by text cosine. Profile also discounts skips, dislikes and old events."
+    },
+    "strongest": "semantic"
+  },
+  {
+    "video_id": "V2990",
+    "title": "Revisiting pet bloopers - Expert reactions",
+    "category": "Comedy",
+    "score": 0.4797950082673339,
+    "base": 0.4797950082673339,
+    "adjustment": 0.0,
+    "contributions": {
+      "semantic": 0.3335795542660705,
+      "content": 0.14621545400126343,
+      "item": 0.0,
+      "user": 0.0,
+      "als": 0.0,
+      "popularity": 0.0
+    },
+    "weights": {
+      "semantic": 0.35156250000000006,
+      "content": 0.15625000000000003,
+      "item": 0.25390625,
+      "user": 0.1171875,
+      "als": 0.10937499999999999,
+      "popularity": 0.01171875
+    },
+    "collaborative": 0.0,
+    "semantic_evidence": {
+      "similarity": 0.8375588655471802,
+      "interests": [
+        "Comedy",
+        "Science",
+        "Finance"
+      ],
+      "matches": [
+        {
+          "id": "V2965",
+          "title": "Behind the scenes of pet bloopers - Expert reactions",
+          "cosine": 0.9908434152603149
+        },
+        {
+          "id": "V2970",
+          "title": "The best of pet bloopers - Expert reactions",
+          "cosine": 0.9888759255409241
+        },
+        {
+          "id": "V2953",
+          "title": "A closer look at pet bloopers - Viewer Q&A",
+          "cosine": 0.9362608194351196
+        }
+      ],
+      "reason": "Closest positive history by text cosine. Profile also discounts skips, dislikes and old events."
+    },
+    "strongest": "semantic"
+  },
+  {
+    "video_id": "V2975",
+    "title": "What surprised me about pet bloopers - Expert reactions",
+    "category": "Comedy",
+    "score": 0.46342320439697354,
+    "base": 0.46342320439697354,
+    "adjustment": 0.0,
+    "contributions": {
+      "semantic": 0.31690489282321854,
+      "content": 0.146518311573755,
+      "item": 0.0,
+      "user": 0.0,
+      "als": 0.0,
+      "popularity": 0.0
+    },
+    "weights": {
+      "semantic": 0.35156250000000006,
+      "content": 0.15625000000000003,
+      "item": 0.25390625,
+      "user": 0.1171875,
+      "als": 0.10937499999999999,
+      "popularity": 0.01171875
+    },
+    "collaborative": 0.0,
+    "semantic_evidence": {
+      "similarity": 0.8331838250160217,
+      "interests": [
+        "Comedy",
+        "Science",
+        "Finance"
+      ],
+      "matches": [
+        {
+          "id": "V2965",
+          "title": "Behind the scenes of pet bloopers - Expert reactions",
+          "cosine": 0.9859147667884827
+        },
+        {
+          "id": "V2970",
+          "title": "The best of pet bloopers - Expert reactions",
+          "cosine": 0.9821697473526001
+        },
+        {
+          "id": "V2953",
+          "title": "A closer look at pet bloopers - Viewer Q&A",
+          "cosine": 0.9263229966163635
+        }
+      ],
+      "reason": "Closest positive history by text cosine. Profile also discounts skips, dislikes and old events."
+    },
+    "strongest": "semantic"
+  },
+  {
+    "video_id": "V2960",
+    "title": "My first week with pet bloopers - Expert reactions",
+    "category": "Comedy",
+    "score": 0.4323638164864468,
+    "base": 0.4323638164864468,
+    "adjustment": 0.0,
+    "contributions": {
+      "semantic": 0.2924595815348032,
+      "content": 0.13990423495164356,
+      "item": 0.0,
+      "user": 0.0,
+      "als": 0.0,
+      "popularity": 0.0
+    },
+    "weights": {
+      "semantic": 0.35156250000000006,
+      "content": 0.15625000000000003,
+      "item": 0.25390625,
+      "user": 0.1171875,
+      "als": 0.10937499999999999,
+      "popularity": 0.01171875
+    },
+    "collaborative": 0.0,
+    "semantic_evidence": {
+      "similarity": 0.8267699480056763,
+      "interests": [
+        "Comedy",
+        "Science",
+        "Finance"
+      ],
+      "matches": [
+        {
+          "id": "V2970",
+          "title": "The best of pet bloopers - Expert reactions",
+          "cosine": 0.9749426245689392
+        },
+        {
+          "id": "V2965",
+          "title": "Behind the scenes of pet bloopers - Expert reactions",
+          "cosine": 0.9708523750305176
+        },
+        {
+          "id": "V2958",
+          "title": "My first week with pet bloopers - Viewer Q&A",
+          "cosine": 0.9522329568862915
+        }
+      ],
+      "reason": "Closest positive history by text cosine. Profile also discounts skips, dislikes and old events."
+    },
+    "strongest": "semantic"
+  },
+  {
+    "video_id": "V2980",
+    "title": "A quick intro to pet bloopers - Expert reactions",
+    "category": "Comedy",
+    "score": 0.43074420430564636,
+    "base": 0.43074420430564636,
+    "adjustment": 0.0,
+    "contributions": {
+      "semantic": 0.27982767530014996,
+      "content": 0.1509165290054964,
+      "item": 0.0,
+      "user": 0.0,
+      "als": 0.0,
+      "popularity": 0.0
+    },
+    "weights": {
+      "semantic": 0.35156250000000006,
+      "content": 0.15625000000000003,
+      "item": 0.25390625,
+      "user": 0.1171875,
+      "als": 0.10937499999999999,
+      "popularity": 0.01171875
+    },
+    "collaborative": 0.0,
+    "semantic_evidence": {
+      "similarity": 0.8234556317329407,
+      "interests": [
+        "Comedy",
+        "Science",
+        "Finance"
+      ],
+      "matches": [
+        {
+          "id": "V2970",
+          "title": "The best of pet bloopers - Expert reactions",
+          "cosine": 0.9892520904541016
+        },
+        {
+          "id": "V2965",
+          "title": "Behind the scenes of pet bloopers - Expert reactions",
+          "cosine": 0.9876843094825745
+        },
+        {
+          "id": "V2953",
+          "title": "A closer look at pet bloopers - Viewer Q&A",
+          "cosine": 0.9452117085456848
+        }
+      ],
+      "reason": "Closest positive history by text cosine. Profile also discounts skips, dislikes and old events."
+    },
+    "strongest": "semantic"
+  },
+  {
+    "video_id": "V3000",
+    "title": "The story of pet bloopers - Expert reactions",
+    "category": "Comedy",
+    "score": 0.40785442980742587,
+    "base": 0.40785442980742587,
+    "adjustment": 0.0,
+    "contributions": {
+      "semantic": 0.2659206519052574,
+      "content": 0.1419337779021685,
+      "item": 0.0,
+      "user": 0.0,
+      "als": 0.0,
+      "popularity": 0.0
+    },
+    "weights": {
+      "semantic": 0.35156250000000006,
+      "content": 0.15625000000000003,
+      "item": 0.25390625,
+      "user": 0.1171875,
+      "als": 0.10937499999999999,
+      "popularity": 0.01171875
+    },
+    "collaborative": 0.0,
+    "semantic_evidence": {
+      "similarity": 0.8198067545890808,
+      "interests": [
+        "Comedy",
+        "Science",
+        "Finance"
+      ],
+      "matches": [
+        {
+          "id": "V2965",
+          "title": "Behind the scenes of pet bloopers - Expert reactions",
+          "cosine": 0.9835596084594727
+        },
+        {
+          "id": "V2970",
+          "title": "The best of pet bloopers - Expert reactions",
+          "cosine": 0.9816077947616577
+        },
+        {
+          "id": "V2953",
+          "title": "A closer look at pet bloopers - Viewer Q&A",
+          "cosine": 0.9275088906288147
+        }
+      ],
+      "reason": "Closest positive history by text cosine. Profile also discounts skips, dislikes and old events."
+    },
+    "strongest": "semantic"
+  },
+  {
+    "video_id": "V2995",
+    "title": "A fresh take on pet bloopers - Expert reactions",
+    "category": "Comedy",
+    "score": 0.3611431980531786,
+    "base": 0.3611431980531786,
+    "adjustment": 0.0,
+    "contributions": {
+      "semantic": 0.22414665061451577,
+      "content": 0.13699654743866285,
+      "item": 0.0,
+      "user": 0.0,
+      "als": 0.0,
+      "popularity": 0.0
+    },
+    "weights": {
+      "semantic": 0.35156250000000006,
+      "content": 0.15625000000000003,
+      "item": 0.25390625,
+      "user": 0.1171875,
+      "als": 0.10937499999999999,
+      "popularity": 0.01171875
+    },
+    "collaborative": 0.0,
+    "semantic_evidence": {
+      "similarity": 0.8088462352752686,
+      "interests": [
+        "Comedy",
+        "Science",
+        "Finance"
+      ],
+      "matches": [
+        {
+          "id": "V2970",
+          "title": "The best of pet bloopers - Expert reactions",
+          "cosine": 0.979539155960083
+        },
+        {
+          "id": "V2965",
+          "title": "Behind the scenes of pet bloopers - Expert reactions",
+          "cosine": 0.9794570803642273
+        },
+        {
+          "id": "V2953",
+          "title": "A closer look at pet bloopers - Viewer Q&A",
+          "cosine": 0.9353548288345337
+        }
+      ],
+      "reason": "Closest positive history by text cosine. Profile also discounts skips, dislikes and old events."
+    },
+    "strongest": "semantic"
+  },
+  {
+    "video_id": "V2981",
+    "title": "Five questions about pet bloopers - Quick highlights",
+    "category": "Comedy",
+    "score": 0.32876173927724517,
+    "base": 0.32876173927724517,
+    "adjustment": 0.0,
+    "contributions": {
+      "semantic": 0.23412950265256277,
+      "content": 0.09463223662468243,
+      "item": 0.0,
+      "user": 0.0,
+      "als": 0.0,
+      "popularity": 0.0
+    },
+    "weights": {
+      "semantic": 0.35156250000000006,
+      "content": 0.15625000000000003,
+      "item": 0.25390625,
+      "user": 0.1171875,
+      "als": 0.10937499999999999,
+      "popularity": 0.01171875
+    },
+    "collaborative": 0.0,
+    "semantic_evidence": {
+      "similarity": 0.8114655017852783,
+      "interests": [
+        "Comedy",
+        "Science",
+        "Finance"
+      ],
+      "matches": [
+        {
+          "id": "V2971",
+          "title": "What surprised me about pet bloopers - Quick highlights",
+          "cosine": 0.9825701713562012
+        },
+        {
+          "id": "V2951",
+          "title": "A closer look at pet bloopers - Quick highlights",
+          "cosine": 0.9822666645050049
+        },
+        {
+          "id": "V2996",
+          "title": "The story of pet bloopers - Quick highlights",
+          "cosine": 0.9811388254165649
+        }
+      ],
+      "reason": "Closest positive history by text cosine. Profile also discounts skips, dislikes and old events."
+    },
+    "strongest": "semantic"
+  },
+  {
+    "video_id": "V2536",
+    "title": "Revisiting office jokes - Quick highlights",
+    "category": "Comedy",
+    "score": 0.310518827536746,
+    "base": 0.310518827536746,
+    "adjustment": 0.0,
+    "contributions": {
+      "semantic": 0.0,
+      "content": 0.0,
+      "item": 0.23888391729122996,
+      "user": 0.07163491024551602,
+      "als": 0.0,
+      "popularity": 0.0
+    },
+    "weights": {
+      "semantic": 0.35156250000000006,
+      "content": 0.15625000000000003,
+      "item": 0.25390625,
+      "user": 0.1171875,
+      "als": 0.10937499999999999,
+      "popularity": 0.01171875
+    },
+    "collaborative": 0.310518827536746,
+    "semantic_evidence": {
+      "similarity": 0.5662298202514648,
+      "interests": [
+        "Comedy",
+        "Science",
+        "Finance"
+      ],
+      "matches": [
+        {
+          "id": "V2516",
+          "title": "The best of office jokes - Quick highlights",
+          "cosine": 0.9765230417251587
+        },
+        {
+          "id": "V2566",
+          "title": "The best of standup - Quick highlights",
+          "cosine": 0.6295908689498901
+        },
+        {
+          "id": "V2606",
+          "title": "My first week with improv - Quick highlights",
+          "cosine": 0.6156629323959351
+        }
+      ],
+      "reason": "Closest positive history by text cosine. Profile also discounts skips, dislikes and old events."
+    },
+    "strongest": "item"
+  }
+]

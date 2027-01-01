@@ -1,0 +1,39 @@
+{
+  "frozen": true,
+  "seed": 603,
+  "pool": 200,
+  "trees": 30,
+  "validation_ndcg": 0.09611043620460079,
+  "folds": [
+    {
+      "cutoff": "2025-07-01",
+      "label_end": "2025-10-01",
+      "queries": 978,
+      "last_event": "2025-06-30 23:58:54"
+    },
+    {
+      "cutoff": "2025-10-01",
+      "label_end": "2026-01-01",
+      "queries": 988,
+      "last_event": "2025-09-30 23:42:03"
+    }
+  ],
+  "labels": {
+    "positive": 3,
+    "observed": 2,
+    "unknown": 1,
+    "ignored": 1,
+    "negative": 0
+  },
+  "unknown_per_query": 40,
+  "rows": 88805,
+  "label_counts": [
+    299,
+    78640,
+    2093,
+    7773
+  ],
+  "holdout_seed": 614037,
+  "control": "rrf",
+  "default": "phase3 optimized unchanged"
+}

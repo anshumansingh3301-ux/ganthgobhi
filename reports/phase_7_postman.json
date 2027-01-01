@@ -1,0 +1,1282 @@
+{
+  "info": {
+    "name": "GanthGobhi local v1",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:8000"
+    },
+    {
+      "key": "accessToken",
+      "value": ""
+    },
+    {
+      "key": "refreshToken",
+      "value": ""
+    },
+    {
+      "key": "email",
+      "value": ""
+    },
+    {
+      "key": "password",
+      "value": ""
+    },
+    {
+      "key": "sessionId",
+      "value": ""
+    },
+    {
+      "key": "accountId",
+      "value": ""
+    },
+    {
+      "key": "newPassword",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Register",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/auth/register",
+        "description": "Register. Local endpoint.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\": \"{{email}}\", \"password\": \"{{password}}\", \"name\": \"Demo\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/auth/login",
+        "description": "Login. Local endpoint.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\": \"{{email}}\", \"password\": \"{{password}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Refresh",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/auth/refresh",
+        "description": "Refresh. Local endpoint.",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"refresh_token\": \"{{refreshToken}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Logout",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/auth/logout",
+        "description": "Logout. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Change",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/auth/change-password",
+        "description": "Change. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"current\": \"{{password}}\", \"new\": \"{{newPassword}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Me",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/users/me",
+        "description": "Me. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Remove",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/v1/users/me",
+        "description": "Remove. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"confirmation\": \"DELETE {{accountId}}\", \"password\": \"{{password}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Rename",
+      "request": {
+        "method": "PATCH",
+        "url": "{{baseUrl}}/api/v1/users/me",
+        "description": "Rename. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Demo\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Me",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/auth/me",
+        "description": "Me. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Begin",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/sessions/start",
+        "description": "Begin. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Session",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/sessions/current",
+        "description": "Session. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "End",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/sessions/end",
+        "description": "End. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"session_id\": \"{{sessionId}}\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Event",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/events",
+        "description": "Event. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"kind\": \"watch\", \"video_id\": \"V0001\", \"seconds\": 5}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Batch",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/events/batch",
+        "description": "Batch. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"events\": [{\"kind\": \"watch\", \"video_id\": \"V0001\", \"seconds\": 5}]}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Record Like",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/interactions/like",
+        "description": "Record Like. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"video_id\": \"V0001\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Record Dislike",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/interactions/dislike",
+        "description": "Record Dislike. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"video_id\": \"V0001\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Record Save",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/interactions/save",
+        "description": "Record Save. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"video_id\": \"V0001\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Record Share",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/interactions/share",
+        "description": "Record Share. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"video_id\": \"V0001\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Record Skip",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/interactions/skip",
+        "description": "Record Skip. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"video_id\": \"V0001\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Record Watch",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/interactions/watch",
+        "description": "Record Watch. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"video_id\": \"V0001\", \"seconds\": 5}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Record Not-Interested",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/interactions/not-interested",
+        "description": "Record Not-Interested. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"video_id\": \"V0001\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Record Follow",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/interactions/follow",
+        "description": "Record Follow. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"video_id\": \"V0001\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Record Unfollow",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/interactions/unfollow",
+        "description": "Record Unfollow. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"video_id\": \"V0001\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Preferences",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/users/me/preferences",
+        "description": "Preferences. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Set Preferences",
+      "request": {
+        "method": "PUT",
+        "url": "{{baseUrl}}/api/v1/users/me/preferences",
+        "description": "Set Preferences. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"categories\": [\"Gaming\"]}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "History",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/users/me/history",
+        "description": "History. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Export",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/users/me/export",
+        "description": "Export. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Analytics",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/users/me/interests",
+        "description": "Analytics. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Analytics",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/analytics/recommendation-quality",
+        "description": "Analytics. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Analytics",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/analytics/watch-time",
+        "description": "Analytics. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Analytics",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/analytics/categories",
+        "description": "Analytics. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Analytics",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/analytics/interests",
+        "description": "Analytics. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Analytics",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/analytics/me",
+        "description": "Analytics. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Videos",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/videos",
+        "description": "Videos. Local endpoint."
+      }
+    },
+    {
+      "name": "Video",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/videos/V0001",
+        "description": "Video. Local endpoint."
+      }
+    },
+    {
+      "name": "Similar",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/videos/V0001/similar",
+        "description": "Similar. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Categories",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/categories",
+        "description": "Categories. Local endpoint."
+      }
+    },
+    {
+      "name": "Creators",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/creators",
+        "description": "Creators. Local endpoint."
+      }
+    },
+    {
+      "name": "Creator",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/creators/C010",
+        "description": "Creator. Local endpoint."
+      }
+    },
+    {
+      "name": "Search",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/search/suggestions?q=Gaming",
+        "description": "Search. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Search",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/search/semantic?q=Gaming",
+        "description": "Search. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Search",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/search?q=Gaming",
+        "description": "Search. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Searches",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/search/history",
+        "description": "Searches. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Clear",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/v1/search/history",
+        "description": "Clear. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Recommend Feed",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/recommendations/feed",
+        "description": "Authenticated snapshot. Scores are uncalibrated. Follow next_cursor with identical model. Models: optimized, rrf, content, collaborative, semantic, behaviour, learned, balanced, discovery, session, trending",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Recommend Trending",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/recommendations/trending",
+        "description": "Authenticated snapshot. Scores are uncalibrated. Follow next_cursor with identical model. Models: optimized, rrf, content, collaborative, semantic, behaviour, learned, balanced, discovery, session, trending",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Recommend Discover",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/recommendations/discover",
+        "description": "Authenticated snapshot. Scores are uncalibrated. Follow next_cursor with identical model. Models: optimized, rrf, content, collaborative, semantic, behaviour, learned, balanced, discovery, session, trending",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Recommend Balanced",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/recommendations/balanced",
+        "description": "Authenticated snapshot. Scores are uncalibrated. Follow next_cursor with identical model. Models: optimized, rrf, content, collaborative, semantic, behaviour, learned, balanced, discovery, session, trending",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Recommend Semantic",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/recommendations/semantic",
+        "description": "Authenticated snapshot. Scores are uncalibrated. Follow next_cursor with identical model. Models: optimized, rrf, content, collaborative, semantic, behaviour, learned, balanced, discovery, session, trending",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Recommend Session",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/recommendations/session",
+        "description": "Authenticated snapshot. Scores are uncalibrated. Follow next_cursor with identical model. Models: optimized, rrf, content, collaborative, semantic, behaviour, learned, balanced, discovery, session, trending",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Explain",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/recommendations/V0001/explain",
+        "description": "Explain. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Models",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/models",
+        "description": "Models. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Current Model",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/models/active",
+        "description": "Current Model. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Performance",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/models/performance",
+        "description": "Performance. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Experiments",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/experiments",
+        "description": "Experiments. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Comparison",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/experiments/compare",
+        "description": "Comparison. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"seed\": 603, \"control\": \"optimized\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Simulate",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/experiments/simulate",
+        "description": "Simulate. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"seed\": 603, \"control\": \"optimized\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Stats",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/admin/statistics",
+        "description": "Stats. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Status",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/admin/model-status",
+        "description": "Status. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Activate",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/admin/models/activate",
+        "description": "Activate. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\"model\": \"optimized\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Retrain",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/admin/models/retrain",
+        "description": "Retrain. Bearer authentication required.",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/health/live",
+        "description": "Health. Local endpoint."
+      }
+    },
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/health",
+        "description": "Health. Local endpoint."
+      }
+    },
+    {
+      "name": "Ready",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/health/ready",
+        "description": "Ready. Local endpoint."
+      }
+    }
+  ]
+}

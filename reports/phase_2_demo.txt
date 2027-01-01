@@ -1,0 +1,418 @@
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+Select: Page 1-67 [1]: user_id  views
+  U0001     50
+  U0002     50
+  U0003     50
+  U0004     50
+  U0005     50
+  U0006     50
+  U0007     50
+  U0008     50
+  U0009     50
+  U0010     50
+  U0011     50
+  U0012     50
+  U0013     50
+  U0014     50
+  U0015     50
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+Select: Page 1-334 [1]: video_id category                                                title  duration_seconds
+   V0001   Gaming     A closer look at speedrunning - Quick highlights                38
+   V0002   Gaming            A closer look at speedrunning - Deep dive              1415
+   V0003   Gaming           A closer look at speedrunning - Viewer Q&A               411
+   V0004   Gaming        A closer look at speedrunning - Creator diary               506
+   V0005   Gaming     A closer look at speedrunning - Expert reactions               983
+   V0006   Gaming   My first week with speedrunning - Quick highlights               143
+   V0007   Gaming          My first week with speedrunning - Deep dive              1298
+   V0008   Gaming         My first week with speedrunning - Viewer Q&A              1400
+   V0009   Gaming      My first week with speedrunning - Creator diary              1100
+   V0010   Gaming   My first week with speedrunning - Expert reactions              1595
+   V0011   Gaming Behind the scenes of speedrunning - Quick highlights                74
+   V0012   Gaming        Behind the scenes of speedrunning - Deep dive               817
+   V0013   Gaming       Behind the scenes of speedrunning - Viewer Q&A               462
+   V0014   Gaming    Behind the scenes of speedrunning - Creator diary              1685
+   V0015   Gaming Behind the scenes of speedrunning - Expert reactions              1522
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+Select: User ID (U0001 or NEW): Page 1-4 [1]:           timestamp video_id category  watch_percentage  liked  disliked  shared  skipped
+2025-12-29 17:32:15    V3575  Science         53.670000      0         0       0        0
+2025-12-23 00:04:22    V2996   Comedy         90.700000      1         0       0        0
+2025-12-21 04:32:52    V3875  Science         48.610000      0         0       0        0
+2025-12-19 23:37:32    V2931   Comedy         94.740000      1         0       0        0
+2025-12-16 18:54:44    V2785   Comedy         89.400000      0         0       0        0
+2025-12-01 02:13:13    V2965   Comedy         98.810000      0         0       0        0
+2025-11-30 04:33:19    V2969   Comedy        100.000000      1         0       0        0
+2025-11-25 21:57:00    V3590  Science         96.300000      1         0       1        0
+2025-11-15 09:20:54    V2684   Comedy         67.570000      0         0       0        0
+2025-10-28 12:18:29    V3868  Science        100.000000      1         0       0        0
+2025-10-20 06:48:39    V3928  Science         69.400000      0         0       0        0
+2025-10-17 10:44:31    V2516   Comedy         71.930000      1         0       0        0
+2025-10-15 02:45:23    V2780   Comedy         54.030000      0         0       0        0
+2025-10-12 13:02:07    V2962   Comedy        100.000000      0         0       0        0
+2025-10-12 02:18:15    V3640  Science         75.470000      0         0       0        0
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+Select: User ID (U0001 or NEW):      category  interest_pct
+       Comedy     74.790000
+      Science     21.670000
+    Education      2.840000
+       Travel      0.670000
+      Finance      0.020000
+  Daily Vlogs      0.000000
+      Fitness      0.000000
+Entertainment      0.000000
+       Gaming      0.000000
+   Technology      0.000000
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+Select: User ID (U0001 or NEW): video_id                                                   title category    score method
+   V2985    Five questions about pet bloopers - Expert reactions   Comedy 0.798985 cosine
+   V2980        A quick intro to pet bloopers - Expert reactions   Comedy 0.794743 cosine
+   V2975 What surprised me about pet bloopers - Expert reactions   Comedy 0.791245 cosine
+   V2990              Revisiting pet bloopers - Expert reactions   Comedy 0.791004 cosine
+   V2770                 The best of parodies - Expert reactions   Comedy 0.529931 cosine
+   V2570                  The best of standup - Expert reactions   Comedy 0.521652 cosine
+   V2585         Five questions about standup - Expert reactions   Comedy 0.519299 cosine
+   V3870          The best of climate science - Expert reactions  Science 0.344109 cosine
+   V3570          The best of quantum physics - Expert reactions  Science 0.342265 cosine
+   V3880     A quick intro to climate science - Expert reactions  Science 0.341240 cosine
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+Select: Video ID (V0001): video_id                                                   title category    score method
+   V0031    Five questions about speedrunning - Quick highlights   Gaming 0.950206 cosine
+   V0006      My first week with speedrunning - Quick highlights   Gaming 0.939899 cosine
+   V0011    Behind the scenes of speedrunning - Quick highlights   Gaming 0.939899 cosine
+   V0016             The best of speedrunning - Quick highlights   Gaming 0.939899 cosine
+   V0021 What surprised me about speedrunning - Quick highlights   Gaming 0.939899 cosine
+   V0036              Revisiting speedrunning - Quick highlights   Gaming 0.939899 cosine
+   V0041         A fresh take on speedrunning - Quick highlights   Gaming 0.939899 cosine
+   V0046            The story of speedrunning - Quick highlights   Gaming 0.939899 cosine
+   V0026        A quick intro to speedrunning - Quick highlights   Gaming 0.939050 cosine
+   V0003              A closer look at speedrunning - Viewer Q&A   Gaming 0.761143 cosine
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+Select: User ID (U0001 or NEW): Video ID (V0001): Comedy | cosine 0.7990 | strongest matching terms: pet, bloopers, comedy, expert, reactions
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+Select: 5000 videos | 1000 users | 50000 events
+     category  views  avg_watch_pct  likes
+       Comedy   4556      63.833670   1215
+  Daily Vlogs   4689      63.913549   1267
+    Education   5256      66.185607   1477
+Entertainment   4844      64.693825   1364
+      Finance   4845      65.003350   1342
+      Fitness   4922      64.819409   1364
+       Gaming   4886      65.358191   1317
+      Science   4964      66.006489   1427
+   Technology   5201      66.697668   1445
+       Travel   5837      67.254357   1762
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+Select: User ID (U0001 or NEW): user_id  similarity
+  U0271    0.040514
+  U0714    0.034616
+  U0551    0.032182
+  U0175    0.029300
+  U0359    0.028310
+  U0769    0.027484
+  U0879    0.027122
+  U0702    0.026858
+  U0089    0.024859
+  U0263    0.024598
+  U0874    0.024326
+  U0043    0.023894
+  U0378    0.022549
+  U0615    0.022245
+  U0467    0.018947
+  U0836    0.017913
+  U0505    0.017888
+  U0054    0.017781
+  U0799    0.017678
+  U0304    0.017618
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+Select: Video ID: video_id  similarity
+   V0026    0.093152
+   V0342    0.079479
+   V0043    0.077180
+   V0028    0.068672
+   V3608    0.067766
+   V0364    0.065542
+   V0456    0.063290
+   V0075    0.062603
+   V0299    0.062261
+   V0109    0.058844
+   V0002    0.054893
+   V3633    0.054480
+   V3340    0.053604
+   V3975    0.052043
+   V0746    0.050669
+   V3606    0.049132
+   V0517    0.044992
+   V3530    0.043891
+   V3607    0.043380
+   V3620    0.043186
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+Select: User ID (U0001 or NEW): video_id                                                   title    score source
+   V2561         Behind the scenes of standup - Quick highlights 0.016714   user
+   V2717                 The best of school sketches - Deep dive 0.016424   user
+   V2716          The best of school sketches - Quick highlights 0.016057   user
+   V2682         Five questions about sibling pranks - Deep dive 0.015381   user
+   V3561 Behind the scenes of quantum physics - Quick highlights 0.015303   user
+   V2912           Behind the scenes of comic timing - Deep dive 0.015087   user
+   V2631          Five questions about improv - Quick highlights 0.015032   user
+   V2586                   Revisiting standup - Quick highlights 0.014762   user
+   V2649                     The story of improv - Creator diary 0.014738   user
+   V2536              Revisiting office jokes - Quick highlights 0.014549   user
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+Select: User ID (U0001 or NEW): video_id                                           title    score source
+   V2504   A closer look at office jokes - Creator diary 0.051635   item
+   V2536      Revisiting office jokes - Quick highlights 0.050521   item
+   V2587                  Revisiting standup - Deep dive 0.050359   item
+   V3513   Behind the scenes of black holes - Viewer Q&A 0.048174   item
+   V2939         Revisiting comic timing - Creator diary 0.046546   item
+   V2585 Five questions about standup - Expert reactions 0.046465   item
+   V2551     A closer look at standup - Quick highlights 0.045619   item
+   V2682 Five questions about sibling pranks - Deep dive 0.045126   item
+   V2666   The best of sibling pranks - Quick highlights 0.044904   item
+   V2959 My first week with pet bloopers - Creator diary 0.044774   item
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+Select: User ID (U0001 or NEW): video_id                                                title    score source
+   V2867                    The best of dad jokes - Deep dive 0.490927    als
+   V2511 Behind the scenes of office jokes - Quick highlights 0.486457    als
+   V2716       The best of school sketches - Quick highlights 0.482204    als
+   V4226   A quick intro to island hopping - Quick highlights 0.458958    als
+   V2586                Revisiting standup - Quick highlights 0.444139    als
+   V2530     A quick intro to office jokes - Expert reactions 0.436381    als
+   V2742          A fresh take on school sketches - Deep dive 0.430479    als
+   V2649                  The story of improv - Creator diary 0.404884    als
+   V2692           A fresh take on sibling pranks - Deep dive 0.402699    als
+   V2909      My first week with comic timing - Creator diary 0.398671    als
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+Select: October holdout | stored benchmark | rates in fractions
+model         popularity   content      user      item       als
+P5              0.001600  0.048400  0.037400  0.035800  0.029600
+P10             0.001800  0.026300  0.030600  0.031500  0.026400
+R5              0.001280  0.037992  0.029202  0.027380  0.024427
+R10             0.002947  0.040971  0.047343  0.047870  0.041460
+NDCG10          0.002455  0.046379  0.044194  0.042962  0.036237
+HR10            0.018000  0.243000  0.255000  0.270000  0.222000
+diversity       0.718133  0.469200  0.107578  0.134111  0.148044
+latency_ms      0.006665  1.659426  0.186129  0.169286  0.221259
+fallback        0.000000  0.000000  0.000000  0.000000  0.000000
+any_backfill    0.000000  0.000000  0.000000  0.000000  0.000000
+coverage        0.002600  0.783000  0.611000  0.683200  0.510400
+train_s         0.019411  0.063468  0.028766  0.107499  1.333616
+sparsity        0.992505  0.992505  0.992505  0.992505  0.992505
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+Select: User ID (U0001 or NEW): Model (user/item/als): Video ID: user KNN 0.01671. Strongest positive contributions: U0271 (+0.01250), U0702 (+0.00421)
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+Select: User ID (U0001 or NEW): Model (user/item/als): Video ID: item KNN 0.05164. Strongest positive contributions: V2958 (+0.02272), V2625 (+0.01638), V2971 (+0.00657)
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+Select: User ID (U0001 or NEW): Model (user/item/als): Video ID: ALS 0.49093. Largest contribution: factor 61 (+0.07922)
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+Select: Full history | 1000 users x 5000 videos | 50000 observed
+Sparsity 99.0000% | positive 43604 | negative 6396
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+Select: Goodbye

@@ -1,0 +1,17 @@
+{
+  "source": "https://files.grouplens.org/datasets/movielens/ml-100k.zip",
+  "cutoff": "1998-03-07 02:21:09+00:00",
+  "training": 79999,
+  "testing": 20001,
+  "users": 943,
+  "movies": 1682,
+  "cold_user_rows": 17048,
+  "global_mean": {
+    "MAE": 0.9477278582976437,
+    "RMSE": 1.1190993707931747
+  },
+  "regularized_bias": {
+    "MAE": 0.8371197539579419,
+    "RMSE": 1.0366215801216088
+  }
+}

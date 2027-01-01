@@ -1,0 +1,341 @@
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+19  Hybrid simulator             20  Live feedback session
+21  Phase 3 benchmark results
+Select: User ID [U0001] or NEW:  rank video_id                                                   title   score  original_rank
+    1    V2959         My first week with pet bloopers - Creator diary 0.58554              1
+    2    V2586                   Revisiting standup - Quick highlights 0.52666              2
+    3    V2955        A closer look at pet bloopers - Expert reactions 0.52565              3
+    4    V2536              Revisiting office jokes - Quick highlights 0.51799              4
+    5    V2504           A closer look at office jokes - Creator diary 0.51749              5
+    6    V3561 Behind the scenes of quantum physics - Quick highlights 0.49363              6
+    7    V2956      My first week with pet bloopers - Quick highlights 0.47551              7
+    8    V2981    Five questions about pet bloopers - Quick highlights 0.47350              8
+    9    V2682         Five questions about sibling pranks - Deep dive 0.47052              9
+   10    V2939                 Revisiting comic timing - Creator diary 0.42191             10
+weights / toggle / preset / diversity / exploration / strategy / reset / show / compare / explain / export / exit
+adaptive {'content': 0.35, 'item': 0.3, 'user': 0.2, 'als': 0.1, 'popularity': 0.05} MMR 0.0 exploration 0.0
+> Video: {
+  "video_id": "V2959",
+  "title": "My first week with pet bloopers - Creator diary",
+  "rank": 1,
+  "original_rank": 1,
+  "score": 0.585540835290704,
+  "base": 0.585540835290704,
+  "exploration": 0.0,
+  "mmr": 0.0,
+  "contributions": {
+    "content": 0.15979781422953632,
+    "item": 0.27560041277706676,
+    "user": 0.08490767900518946,
+    "als": 0.06523492927891146,
+    "popularity": 0.0
+  },
+  "weights": {
+    "content": 0.2592592592592593,
+    "item": 0.3611111111111111,
+    "user": 0.2222222222222222,
+    "als": 0.12962962962962965,
+    "popularity": 0.027777777777777776
+  },
+  "fallback": false,
+  "reason": "Co-watch patterns link this to your history. Category: Comedy. Rank 1 to 1."
+}
+weights / toggle / preset / diversity / exploration / strategy / reset / show / compare / explain / export / exit
+adaptive {'content': 0.35, 'item': 0.3, 'user': 0.2, 'als': 0.1, 'popularity': 0.05} MMR 0.0 exploration 0.0
+> content item user als popularity:  rank video_id                                                   title   score  original_rank
+    1    V2586                   Revisiting standup - Quick highlights 0.57277              1
+    2    V2716          The best of school sketches - Quick highlights 0.57053              2
+    3    V2511    Behind the scenes of office jokes - Quick highlights 0.45073              3
+    4    V2649                     The story of improv - Creator diary 0.43000              4
+    5    V3561 Behind the scenes of quantum physics - Quick highlights 0.42917              5
+    6    V2959         My first week with pet bloopers - Creator diary 0.42763              6
+    7    V2530        A quick intro to office jokes - Expert reactions 0.40248              7
+    8    V2717                 The best of school sketches - Deep dive 0.39309              8
+    9    V2867                       The best of dad jokes - Deep dive 0.35897              9
+   10    V3564    Behind the scenes of quantum physics - Creator diary 0.34917             10
+video_id previous current
+   V2586        2       1
+   V2716      new       2
+   V2511      new       3
+   V2649      new       4
+   V3561        6       5
+   V2959        1       6
+   V2530      new       7
+   V2717      new       8
+   V2867      new       9
+   V3564      new      10
+   V2955        3     out
+   V2536        4     out
+   V2504        5     out
+   V2956        7     out
+   V2981        8     out
+   V2682        9     out
+   V2939       10     out
+weights / toggle / preset / diversity / exploration / strategy / reset / show / compare / explain / export / exit
+adaptive {'content': 0.0667, 'item': 0.1333, 'user': 0.2, 'als': 0.2667, 'popularity': 0.3333} MMR 0.0 exploration 0.0
+> Model:  rank video_id                                                   title   score  original_rank
+    1    V2716          The best of school sketches - Quick highlights 0.66952              1
+    2    V2586                   Revisiting standup - Quick highlights 0.55060              2
+    3    V2511    Behind the scenes of office jokes - Quick highlights 0.54087              3
+    4    V2649                     The story of improv - Creator diary 0.46464              4
+    5    V2530        A quick intro to office jokes - Expert reactions 0.43160              5
+    6    V2867                       The best of dad jokes - Deep dive 0.43077              6
+    7    V2717                 The best of school sketches - Deep dive 0.39146              7
+    8    V2619                      The best of improv - Creator diary 0.37027              8
+    9    V3561 Behind the scenes of quantum physics - Quick highlights 0.36831              9
+   10    V4226      A quick intro to island hopping - Quick highlights 0.36220             10
+video_id previous current
+   V2716        2       1
+   V2586        1       2
+   V2511        3       3
+   V2649        4       4
+   V2530        7       5
+   V2867        9       6
+   V2717        8       7
+   V2619      new       8
+   V3561        5       9
+   V4226      new      10
+   V2959        6     out
+   V3564       10     out
+weights / toggle / preset / diversity / exploration / strategy / reset / show / compare / explain / export / exit
+adaptive {'content': 0.0769, 'item': 0.0, 'user': 0.2308, 'als': 0.3077, 'popularity': 0.3846} MMR 0.0 exploration 0.0
+> ['Balanced', 'Content-focused', 'Collaborative-focused', 'Discovery-focused', 'Popularity-focused', 'Optimized Hybrid']
+Exact preset name:  rank video_id                                                   title   score  original_rank
+    1    V2955        A closer look at pet bloopers - Expert reactions 0.33049              1
+    2    V3513           Behind the scenes of black holes - Viewer Q&A 0.26072             16
+    3    V4274     What surprised me about street food - Creator diary 0.17621            221
+    4    V0461  Behind the scenes of strategy games - Quick highlights 0.16410            342
+    5    V3096                 The story of running - Quick highlights 0.16219            370
+    6    V2410         My first week with meal prep - Expert reactions 0.15434            253
+    7    V1441            A fresh take on bank fees - Quick highlights 0.14790            249
+    8    V4548                  The story of film reviews - Viewer Q&A 0.14720            261
+    9    V1731 Five questions about public speaking - Quick highlights 0.14709            268
+   10    V0665  Behind the scenes of Linux desktops - Expert reactions 0.13828            354
+video_id previous current
+   V2955      new       1
+   V3513      new       2
+   V4274      new       3
+   V0461      new       4
+   V3096      new       5
+   V2410      new       6
+   V1441      new       7
+   V4548      new       8
+   V1731      new       9
+   V0665      new      10
+   V2716        1     out
+   V2586        2     out
+   V2511        3     out
+   V2649        4     out
+   V2530        5     out
+   V2867        6     out
+   V2717        7     out
+   V2619        8     out
+   V3561        9     out
+   V4226       10     out
+weights / toggle / preset / diversity / exploration / strategy / reset / show / compare / explain / export / exit
+weighted {'content': 0.35, 'item': 0.3, 'user': 0.2, 'als': 0.1, 'popularity': 0.05} MMR 0.4 exploration 0.45
+> 0-1:  rank video_id                                                   title   score  original_rank
+    1    V2955        A closer look at pet bloopers - Expert reactions 0.34319              1
+    2    V3561 Behind the scenes of quantum physics - Quick highlights 0.25247              8
+    3    V2959         My first week with pet bloopers - Creator diary 0.10286              2
+    4    V2956      My first week with pet bloopers - Quick highlights 0.06717              3
+    5    V4226      A quick intro to island hopping - Quick highlights 0.05045             95
+    6    V2586                   Revisiting standup - Quick highlights 0.02770              4
+    7    V1004              A closer look at budgeting - Creator diary 0.02553            156
+    8    V2536              Revisiting office jokes - Quick highlights 0.02529              5
+    9    V2504           A closer look at office jokes - Creator diary 0.02385              6
+   10    V1541         A fresh take on study habits - Quick highlights 0.02129            167
+video_id previous current
+   V2955        1       1
+   V3561      new       2
+   V2959      new       3
+   V2956      new       4
+   V4226      new       5
+   V2586      new       6
+   V1004      new       7
+   V2536      new       8
+   V2504      new       9
+   V1541      new      10
+   V3513        2     out
+   V4274        3     out
+   V0461        4     out
+   V3096        5     out
+   V2410        6     out
+   V1441        7     out
+   V4548        8     out
+   V1731        9     out
+   V0665       10     out
+weights / toggle / preset / diversity / exploration / strategy / reset / show / compare / explain / export / exit
+weighted {'content': 0.35, 'item': 0.3, 'user': 0.2, 'als': 0.1, 'popularity': 0.05} MMR 0.4 exploration 0.0
+> 0-1:  rank video_id                                                   title   score  original_rank
+    1    V2955        A closer look at pet bloopers - Expert reactions 0.45759              1
+    2    V2959         My first week with pet bloopers - Creator diary 0.33714              2
+    3    V3561 Behind the scenes of quantum physics - Quick highlights 0.33662              8
+    4    V2956      My first week with pet bloopers - Quick highlights 0.28956              3
+    5    V2586                   Revisiting standup - Quick highlights 0.23693              4
+    6    V2536              Revisiting office jokes - Quick highlights 0.23372              5
+    7    V2504           A closer look at office jokes - Creator diary 0.23179              6
+    8    V2981    Five questions about pet bloopers - Quick highlights 0.22338              7
+    9    V2682         Five questions about sibling pranks - Deep dive 0.20327              9
+   10    V2980        A quick intro to pet bloopers - Expert reactions 0.18408             10
+video_id previous current
+   V2955        1       1
+   V2959        3       2
+   V3561        2       3
+   V2956        4       4
+   V2586        6       5
+   V2536        8       6
+   V2504        9       7
+   V2981      new       8
+   V2682      new       9
+   V2980      new      10
+   V4226        5     out
+   V1004        7     out
+   V1541       10     out
+weights / toggle / preset / diversity / exploration / strategy / reset / show / compare / explain / export / exit
+weighted {'content': 0.35, 'item': 0.3, 'user': 0.2, 'als': 0.1, 'popularity': 0.05} MMR 0.2 exploration 0.0
+>  rank video_id                                                   title   score  original_rank
+    1    V2955        A closer look at pet bloopers - Expert reactions 0.49852              1
+    2    V2959         My first week with pet bloopers - Creator diary 0.47417              2
+    3    V2536              Revisiting office jokes - Quick highlights 0.42574              3
+    4    V2956      My first week with pet bloopers - Quick highlights 0.42378              4
+    5    V2504           A closer look at office jokes - Creator diary 0.41423              5
+    6    V2586                   Revisiting standup - Quick highlights 0.39975              6
+    7    V2682         Five questions about sibling pranks - Deep dive 0.37953              7
+    8    V3561 Behind the scenes of quantum physics - Quick highlights 0.37719              8
+    9    V2985    Five questions about pet bloopers - Expert reactions 0.35000              9
+   10    V2980        A quick intro to pet bloopers - Expert reactions 0.34481             10
+video_id previous current
+   V2955        1       1
+   V2959        2       2
+   V2536        6       3
+   V2956        4       4
+   V2504        7       5
+   V2586        5       6
+   V2682        9       7
+   V3561        3       8
+   V2985      new       9
+   V2980       10      10
+   V2981        8     out
+weights / toggle / preset / diversity / exploration / strategy / reset / show / compare / explain / export / exit
+weighted {'content': 0.35, 'item': 0.3, 'user': 0.2, 'als': 0.1, 'popularity': 0.05} MMR 0.0 exploration 0.0
+> popularity content  user  item   als hybrid
+     V4263   V2985 V2561 V2504 V2867  V2955
+     V3589   V2980 V2717 V2536 V2511  V2959
+     V4267   V2975 V2716 V2587 V2716  V2536
+     V4294   V2990 V2682 V3513 V4226  V2956
+     V0637   V2770 V3561 V2939 V2586  V2504
+     V4265   V2570 V2912 V2585 V2530  V2586
+     V4497   V2585 V2631 V2551 V2742  V2682
+     V1947   V3870 V2586 V2682 V2649  V3561
+     V4129   V3570 V2649 V2666 V2692  V2985
+     V3811   V3880 V2536 V2959 V2909  V2980
+weights / toggle / preset / diversity / exploration / strategy / reset / show / compare / explain / export / exit
+weighted {'content': 0.35, 'item': 0.3, 'user': 0.2, 'als': 0.1, 'popularity': 0.05} MMR 0.0 exploration 0.0
+> 
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+19  Hybrid simulator             20  Live feedback session
+21  Phase 3 benchmark results
+Select: User ID [U0001] or NEW:  rank video_id                                                   title   score  original_rank
+    1    V2959         My first week with pet bloopers - Creator diary 0.58554              1
+    2    V2586                   Revisiting standup - Quick highlights 0.52666              2
+    3    V2955        A closer look at pet bloopers - Expert reactions 0.52565              3
+    4    V2536              Revisiting office jokes - Quick highlights 0.51799              4
+    5    V2504           A closer look at office jokes - Creator diary 0.51749              5
+    6    V3561 Behind the scenes of quantum physics - Quick highlights 0.49363              6
+    7    V2956      My first week with pet bloopers - Quick highlights 0.47551              7
+    8    V2981    Five questions about pet bloopers - Quick highlights 0.47350              8
+    9    V2682         Five questions about sibling pranks - Deep dive 0.47052              9
+   10    V2939                 Revisiting comic timing - Creator diary 0.42191             10
+watch / like / dislike / skip / hide (not interested) / percent / explain / export / exit
+Content and exclusions update now. KNN, ALS and global popularity stay fixed.
+> Video ID:  rank video_id                                                   title   score  original_rank
+    1    V2586                   Revisiting standup - Quick highlights 0.52259              1
+    2    V2536              Revisiting office jokes - Quick highlights 0.51817              2
+    3    V2504           A closer look at office jokes - Creator diary 0.51764              3
+    4    V3561 Behind the scenes of quantum physics - Quick highlights 0.49849              4
+    5    V2585         Five questions about standup - Expert reactions 0.48532              5
+    6    V2682         Five questions about sibling pranks - Deep dive 0.47084              6
+    7    V2939                 Revisiting comic timing - Creator diary 0.42222              7
+    8    V2561         Behind the scenes of standup - Quick highlights 0.41307              8
+    9    V3513           Behind the scenes of black holes - Viewer Q&A 0.40628              9
+   10    V2717                 The best of school sketches - Deep dive 0.39810             10
+video_id previous current
+   V2586        2       1
+   V2536        4       2
+   V2504        5       3
+   V3561        6       4
+   V2585      new       5
+   V2682        9       6
+   V2939       10       7
+   V2561      new       8
+   V3513      new       9
+   V2717      new      10
+   V2959        1     out
+   V2955        3     out
+   V2956        7     out
+   V2981        8     out
+watch / like / dislike / skip / hide (not interested) / percent / explain / export / exit
+Content and exclusions update now. KNN, ALS and global popularity stay fixed.
+> 
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+19  Hybrid simulator             20  Live feedback session
+21  Phase 3 benchmark results
+Select:      model      P10      R10   NDCG10     HR10  coverage  mean_ms
+popularity 0.001800 0.002947 0.002455 0.018000  0.002600 0.037784
+   content 0.026300 0.040971 0.046379 0.243000  0.783000 1.631744
+      user 0.030600 0.047343 0.044194 0.255000  0.611000 0.279436
+      item 0.031500 0.047870 0.042962 0.270000  0.683200 0.289597
+       als 0.026400 0.041460 0.036237 0.222000  0.510400 0.273837
+     fixed 0.055200 0.084699 0.073186 0.433000  0.706800 1.822983
+       rrf 0.057500 0.089869 0.077607 0.449000  0.818200 1.695123
+  adaptive 0.054900 0.084779 0.073913 0.435000  0.666600 1.918388
+ optimized 0.054900 0.084779 0.073913 0.435000  0.666600 1.983725
+   diverse 0.054300 0.083856 0.072719 0.430000  0.664600 2.216777
+unreranked 0.054900 0.084779 0.073913 0.435000  0.666600 1.877388
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+
+11  Find similar users           15  ALS recommendations
+12  Behaviour-based videos       16  Compare five models
+13  User KNN recommendations     17  Explain collaborative result
+14  Item KNN recommendations     18  Interaction matrix statistics
+19  Hybrid simulator             20  Live feedback session
+21  Phase 3 benchmark results
+Select: Goodbye

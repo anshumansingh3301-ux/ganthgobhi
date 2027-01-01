@@ -1,0 +1,169 @@
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+Select: Page 1-67 [1]: user_id  views
+  U0001     50
+  U0002     50
+  U0003     50
+  U0004     50
+  U0005     50
+  U0006     50
+  U0007     50
+  U0008     50
+  U0009     50
+  U0010     50
+  U0011     50
+  U0012     50
+  U0013     50
+  U0014     50
+  U0015     50
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+Select: Page 1-334 [1]: video_id category                                                title  duration_seconds
+   V0001   Gaming     A closer look at speedrunning - Quick highlights                38
+   V0002   Gaming            A closer look at speedrunning - Deep dive              1415
+   V0003   Gaming           A closer look at speedrunning - Viewer Q&A               411
+   V0004   Gaming        A closer look at speedrunning - Creator diary               506
+   V0005   Gaming     A closer look at speedrunning - Expert reactions               983
+   V0006   Gaming   My first week with speedrunning - Quick highlights               143
+   V0007   Gaming          My first week with speedrunning - Deep dive              1298
+   V0008   Gaming         My first week with speedrunning - Viewer Q&A              1400
+   V0009   Gaming      My first week with speedrunning - Creator diary              1100
+   V0010   Gaming   My first week with speedrunning - Expert reactions              1595
+   V0011   Gaming Behind the scenes of speedrunning - Quick highlights                74
+   V0012   Gaming        Behind the scenes of speedrunning - Deep dive               817
+   V0013   Gaming       Behind the scenes of speedrunning - Viewer Q&A               462
+   V0014   Gaming    Behind the scenes of speedrunning - Creator diary              1685
+   V0015   Gaming Behind the scenes of speedrunning - Expert reactions              1522
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+Select: User ID (U0001 or NEW): Page 1-4 [1]:           timestamp video_id category  watch_percentage  liked  disliked  shared  skipped
+2025-12-29 17:32:15    V3575  Science         53.670000      0         0       0        0
+2025-12-23 00:04:22    V2996   Comedy         90.700000      1         0       0        0
+2025-12-21 04:32:52    V3875  Science         48.610000      0         0       0        0
+2025-12-19 23:37:32    V2931   Comedy         94.740000      1         0       0        0
+2025-12-16 18:54:44    V2785   Comedy         89.400000      0         0       0        0
+2025-12-01 02:13:13    V2965   Comedy         98.810000      0         0       0        0
+2025-11-30 04:33:19    V2969   Comedy        100.000000      1         0       0        0
+2025-11-25 21:57:00    V3590  Science         96.300000      1         0       1        0
+2025-11-15 09:20:54    V2684   Comedy         67.570000      0         0       0        0
+2025-10-28 12:18:29    V3868  Science        100.000000      1         0       0        0
+2025-10-20 06:48:39    V3928  Science         69.400000      0         0       0        0
+2025-10-17 10:44:31    V2516   Comedy         71.930000      1         0       0        0
+2025-10-15 02:45:23    V2780   Comedy         54.030000      0         0       0        0
+2025-10-12 13:02:07    V2962   Comedy        100.000000      0         0       0        0
+2025-10-12 02:18:15    V3640  Science         75.470000      0         0       0        0
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+Select: User ID (U0001 or NEW):      category  interest_pct
+       Comedy     74.790000
+      Science     21.670000
+    Education      2.840000
+       Travel      0.670000
+      Finance      0.020000
+  Daily Vlogs      0.000000
+      Fitness      0.000000
+Entertainment      0.000000
+       Gaming      0.000000
+   Technology      0.000000
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+Select: User ID (U0001 or NEW): video_id                                                   title category    score method
+   V2985    Five questions about pet bloopers - Expert reactions   Comedy 0.798985 cosine
+   V2980        A quick intro to pet bloopers - Expert reactions   Comedy 0.794743 cosine
+   V2975 What surprised me about pet bloopers - Expert reactions   Comedy 0.791245 cosine
+   V2990              Revisiting pet bloopers - Expert reactions   Comedy 0.791004 cosine
+   V2770                 The best of parodies - Expert reactions   Comedy 0.529931 cosine
+   V2570                  The best of standup - Expert reactions   Comedy 0.521652 cosine
+   V2585         Five questions about standup - Expert reactions   Comedy 0.519299 cosine
+   V3870          The best of climate science - Expert reactions  Science 0.344109 cosine
+   V3570          The best of quantum physics - Expert reactions  Science 0.342265 cosine
+   V3880     A quick intro to climate science - Expert reactions  Science 0.341240 cosine
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+Select: Video ID (V0001): video_id                                                   title category    score method
+   V0031    Five questions about speedrunning - Quick highlights   Gaming 0.950206 cosine
+   V0006      My first week with speedrunning - Quick highlights   Gaming 0.939899 cosine
+   V0011    Behind the scenes of speedrunning - Quick highlights   Gaming 0.939899 cosine
+   V0016             The best of speedrunning - Quick highlights   Gaming 0.939899 cosine
+   V0021 What surprised me about speedrunning - Quick highlights   Gaming 0.939899 cosine
+   V0036              Revisiting speedrunning - Quick highlights   Gaming 0.939899 cosine
+   V0041         A fresh take on speedrunning - Quick highlights   Gaming 0.939899 cosine
+   V0046            The story of speedrunning - Quick highlights   Gaming 0.939899 cosine
+   V0026        A quick intro to speedrunning - Quick highlights   Gaming 0.939050 cosine
+   V0003              A closer look at speedrunning - Viewer Q&A   Gaming 0.761143 cosine
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+Select: User ID (U0001 or NEW): Video ID (V0001): Comedy | cosine 0.7990 | strongest matching terms: pet, bloopers, comedy, expert, reactions
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+Select: 5000 videos | 1000 users | 50000 events
+     category  views  avg_watch_pct  likes
+       Comedy   4556      63.833670   1215
+  Daily Vlogs   4689      63.913549   1267
+    Education   5256      66.185607   1477
+Entertainment   4844      64.693825   1364
+      Finance   4845      65.003350   1342
+      Fitness   4922      64.819409   1364
+       Gaming   4886      65.358191   1317
+      Science   4964      66.006489   1427
+   Technology   5201      66.697668   1445
+       Travel   5837      67.254357   1762
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+Select: Train 37475 | Test 12525 | Relevant events 6485
+     model  users  precision@10  recall@10  NDCG@10  coverage
+    TF-IDF   1000      0.026300   0.040971 0.046379  0.783000
+Popularity   1000      0.001800   0.002947 0.002455  0.002600
+
+GanthGobhi  |  Synthetic demo
+ 1  View available users          6  Find similar videos
+ 2  View video catalogue          7  Explain a recommendation
+ 3  View user watch history       8  View dataset statistics
+ 4  View user interests           9  Evaluate recommendation model
+ 5  Personalized recommendations 10  Exit
+Select: Goodbye

@@ -1,0 +1,683 @@
+{
+  "validation_selection": {
+    "mix": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "windows": [
+      1,
+      7,
+      365
+    ],
+    "half": [
+      0.5,
+      2,
+      45
+    ],
+    "weights": {
+      "like": 2,
+      "share": 3,
+      "save": 3,
+      "completion": 3,
+      "replay": 2,
+      "follow": 4,
+      "skip": -2,
+      "dislike": -4,
+      "not_interested": -6,
+      "watch": 4,
+      "click": 0.15
+    },
+    "creator_limit": 2,
+    "category_limit": 5,
+    "explore": 2
+  },
+  "models": [
+    {
+      "model": "optimized",
+      "users": 100,
+      "requests": 1400,
+      "positives": 745,
+      "precision10": 0.007651006711409396,
+      "recall10": 0.07651006711409396,
+      "ndcg10": 0.03442047284665993,
+      "hit10": 0.07651006711409396,
+      "category_diversity": 0.013111111111111113,
+      "creator_diversity": 0.964984126984127,
+      "novelty": 12.162263448890123,
+      "coverage": 0.1778,
+      "latency_ms": 0.511641784895411,
+      "p95_ms": 0.8829799713566898
+    },
+    {
+      "model": "rrf",
+      "users": 100,
+      "requests": 1400,
+      "positives": 745,
+      "precision10": 0.00953020134228188,
+      "recall10": 0.0953020134228188,
+      "ndcg10": 0.041576334655043984,
+      "hit10": 0.0953020134228188,
+      "category_diversity": 0.0,
+      "creator_diversity": 0.9610634920634922,
+      "novelty": 12.236953834844872,
+      "coverage": 0.188,
+      "latency_ms": 0.2302371434468244,
+      "p95_ms": 0.43916496506426433
+    },
+    {
+      "model": "semantic",
+      "users": 100,
+      "requests": 1400,
+      "positives": 745,
+      "precision10": 0.00912751677852349,
+      "recall10": 0.0912751677852349,
+      "ndcg10": 0.04074888017858526,
+      "hit10": 0.0912751677852349,
+      "category_diversity": 0.014444444444444444,
+      "creator_diversity": 0.9687460317460318,
+      "novelty": 12.271615396226542,
+      "coverage": 0.1868,
+      "latency_ms": 0.24422992864856496,
+      "p95_ms": 0.46981002669781446
+    },
+    {
+      "model": "session",
+      "users": 100,
+      "requests": 1400,
+      "positives": 745,
+      "precision10": 0.007919463087248323,
+      "recall10": 0.07919463087248323,
+      "ndcg10": 0.03501425002550077,
+      "hit10": 0.07919463087248323,
+      "category_diversity": 0.01419047619047619,
+      "creator_diversity": 0.9633650793650794,
+      "novelty": 12.137857410379095,
+      "coverage": 0.205,
+      "latency_ms": 4.575633928553933,
+      "p95_ms": 7.156575002591125
+    },
+    {
+      "model": "decay",
+      "users": 100,
+      "requests": 1400,
+      "positives": 745,
+      "precision10": 0.007785234899328859,
+      "recall10": 0.07785234899328859,
+      "ndcg10": 0.03460740607878102,
+      "hit10": 0.07785234899328859,
+      "category_diversity": 0.029968253968253974,
+      "creator_diversity": 0.9637301587301587,
+      "novelty": 12.132906505682351,
+      "coverage": 0.2176,
+      "latency_ms": 4.334730857060224,
+      "p95_ms": 6.718015039223245
+    },
+    {
+      "model": "dynamic",
+      "users": 100,
+      "requests": 1400,
+      "positives": 745,
+      "precision10": 0.007785234899328859,
+      "recall10": 0.07785234899328859,
+      "ndcg10": 0.03460740607878102,
+      "hit10": 0.07785234899328859,
+      "category_diversity": 0.01707936507936508,
+      "creator_diversity": 0.963047619047619,
+      "novelty": 12.136579537457349,
+      "coverage": 0.211,
+      "latency_ms": 4.234757355796838,
+      "p95_ms": 6.562710014986804
+    },
+    {
+      "model": "balanced",
+      "users": 100,
+      "requests": 1400,
+      "positives": 745,
+      "precision10": 0.003087248322147651,
+      "recall10": 0.03087248322147651,
+      "ndcg10": 0.017772775796979567,
+      "hit10": 0.03087248322147651,
+      "category_diversity": 0.21857142857142858,
+      "creator_diversity": 0.9914603174603175,
+      "novelty": 12.019883467162337,
+      "coverage": 0.3356,
+      "latency_ms": 4.597266643249895,
+      "p95_ms": 6.868900029803626
+    }
+  ],
+  "bootstrap": [
+    {
+      "reference": "optimized",
+      "dynamic_delta": 0.00018693323212108247,
+      "lo": -0.00227825043928004,
+      "hi": 0.0024938156441473274
+    },
+    {
+      "reference": "rrf",
+      "dynamic_delta": -0.0069689285762629715,
+      "lo": -0.013966047128497592,
+      "hi": 0.0007642729433959059
+    },
+    {
+      "reference": "semantic",
+      "dynamic_delta": -0.0061414740998042465,
+      "lo": -0.015047158632226998,
+      "hi": 0.003418003403397146
+    },
+    {
+      "reference": "session",
+      "dynamic_delta": -0.0004068439467197564,
+      "lo": -0.0013131982087208158,
+      "hi": 0.00011516823294846136
+    },
+    {
+      "reference": "decay",
+      "dynamic_delta": -7.45116123909501e-20,
+      "lo": -7.336812990086878e-05,
+      "hi": 7.039634317387656e-05
+    },
+    {
+      "reference": "balanced",
+      "dynamic_delta": 0.016834630281801446,
+      "lo": 0.01152098098090343,
+      "hi": 0.02242644011291858
+    }
+  ],
+  "cold": [
+    {
+      "history": 0,
+      "precision10": 0.001,
+      "recall10": 0.00125,
+      "hit10": 0.01,
+      "ndcg10": 0.0025294270276765714
+    },
+    {
+      "history": 1,
+      "precision10": 0.015,
+      "recall10": 0.023103535353535355,
+      "hit10": 0.14,
+      "ndcg10": 0.016194605274882628
+    },
+    {
+      "history": 3,
+      "precision10": 0.02,
+      "recall10": 0.027761904761904762,
+      "hit10": 0.15,
+      "ndcg10": 0.021868536391712406
+    },
+    {
+      "history": 5,
+      "precision10": 0.019000000000000003,
+      "recall10": 0.025706349206349205,
+      "hit10": 0.16,
+      "ndcg10": 0.019718911164166426
+    },
+    {
+      "history": 10,
+      "precision10": 0.016,
+      "recall10": 0.02133369408369408,
+      "hit10": 0.15,
+      "ndcg10": 0.0165827738346669
+    },
+    {
+      "history": 50,
+      "precision10": 0.023000000000000003,
+      "recall10": 0.0315995670995671,
+      "hit10": 0.18,
+      "ndcg10": 0.024756692636329243
+    }
+  ],
+  "behavioural_demo": {
+    "experiment": "44b8c7db93974b2e960321423ba89419",
+    "observed_events": 25,
+    "storage_bytes": 401408,
+    "mean_ms": 7.826084000989795,
+    "p95_ms": 9.227459994144738,
+    "first_tech_majority": {
+      "balanced": 1,
+      "relevance": 1
+    },
+    "shift": [
+      "Technology"
+    ],
+    "before": {
+      "relevance": [
+        {
+          "video_id": "V0141",
+          "category": "Gaming",
+          "creator": "C002",
+          "title": "A fresh take on survival builds - Quick highlights",
+          "score": 1.236802590562153,
+          "affinity": 1.0,
+          "reason": "Category affinity +1.00, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0227",
+          "category": "Gaming",
+          "creator": "C028",
+          "title": "A quick intro to puzzle games - Deep dive",
+          "score": 1.2333315467135884,
+          "affinity": 1.0,
+          "reason": "Category affinity +1.00, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0054",
+          "category": "Gaming",
+          "creator": "C007",
+          "title": "A closer look at racing games - Creator diary",
+          "score": 1.2295586586883362,
+          "affinity": 1.0,
+          "reason": "Category affinity +1.00, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0056",
+          "category": "Gaming",
+          "creator": "C004",
+          "title": "My first week with racing games - Quick highlights",
+          "score": 1.217082530123709,
+          "affinity": 1.0,
+          "reason": "Category affinity +1.00, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0241",
+          "category": "Gaming",
+          "creator": "C014",
+          "title": "A fresh take on puzzle games - Quick highlights",
+          "score": 1.210926399089083,
+          "affinity": 1.0,
+          "reason": "Category affinity +1.00, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0043",
+          "category": "Gaming",
+          "creator": "C013",
+          "title": "A fresh take on speedrunning - Viewer Q&A",
+          "score": 1.1925122605748317,
+          "affinity": 1.0,
+          "reason": "Category affinity +1.00, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0094",
+          "category": "Gaming",
+          "creator": "C007",
+          "title": "A fresh take on racing games - Creator diary",
+          "score": 1.1838453841680758,
+          "affinity": 1.0,
+          "reason": "Category affinity +1.00, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0109",
+          "category": "Gaming",
+          "creator": "C009",
+          "title": "My first week with survival builds - Creator diary",
+          "score": 1.1835475055312545,
+          "affinity": 1.0,
+          "reason": "Category affinity +1.00, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0173",
+          "category": "Gaming",
+          "creator": "C006",
+          "title": "What surprised me about team tactics - Viewer Q&A",
+          "score": 1.1703564040471843,
+          "affinity": 1.0,
+          "reason": "Category affinity +1.00, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0217",
+          "category": "Gaming",
+          "creator": "C010",
+          "title": "The best of puzzle games - Deep dive",
+          "score": 1.1614314073402872,
+          "affinity": 1.0,
+          "reason": "Category affinity +1.00, strongest base signal semantic"
+        }
+      ],
+      "balanced": [
+        {
+          "video_id": "V0141",
+          "category": "Gaming",
+          "creator": "C002",
+          "title": "A fresh take on survival builds - Quick highlights",
+          "score": 1.236802590562153,
+          "affinity": 1.0,
+          "reason": "Category affinity +1.00, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0227",
+          "category": "Gaming",
+          "creator": "C028",
+          "title": "A quick intro to puzzle games - Deep dive",
+          "score": 1.2333315467135884,
+          "affinity": 1.0,
+          "reason": "Category affinity +1.00, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0054",
+          "category": "Gaming",
+          "creator": "C007",
+          "title": "A closer look at racing games - Creator diary",
+          "score": 1.2295586586883362,
+          "affinity": 1.0,
+          "reason": "Category affinity +1.00, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0043",
+          "category": "Gaming",
+          "creator": "C013",
+          "title": "A fresh take on speedrunning - Viewer Q&A",
+          "score": 1.1925122605748317,
+          "affinity": 1.0,
+          "reason": "Category affinity +1.00, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0173",
+          "category": "Gaming",
+          "creator": "C006",
+          "title": "What surprised me about team tactics - Viewer Q&A",
+          "score": 1.1703564040471843,
+          "affinity": 1.0,
+          "reason": "Category affinity +1.00, strongest base signal semantic"
+        },
+        {
+          "video_id": "V4265",
+          "category": "Travel",
+          "creator": "C268",
+          "title": "Behind the scenes of street food - Expert reactions",
+          "score": 0.39317217865705734,
+          "affinity": 0,
+          "reason": "Category affinity +0.00, strongest base signal popular"
+        },
+        {
+          "video_id": "V3321",
+          "category": "Fitness",
+          "creator": "C202",
+          "title": "What surprised me about swimming - Quick highlights",
+          "score": 0.3901916094335044,
+          "affinity": 0,
+          "reason": "Category affinity +0.00, strongest base signal popular"
+        },
+        {
+          "video_id": "V4151",
+          "category": "Travel",
+          "creator": "C249",
+          "title": "A closer look at desert camping - Quick highlights",
+          "score": 0.3802943513509661,
+          "affinity": 0,
+          "reason": "Category affinity +0.00, strongest base signal popular"
+        },
+        {
+          "video_id": "V4270",
+          "category": "Travel",
+          "creator": "C270",
+          "title": "The best of street food - Expert reactions",
+          "score": 0.377976292001012,
+          "affinity": 0,
+          "reason": "Category affinity +0.00, strongest base signal popular"
+        },
+        {
+          "video_id": "V0442",
+          "category": "Gaming",
+          "creator": "C001",
+          "title": "A fresh take on level design - Deep dive",
+          "score": 1.068787287449568,
+          "affinity": 1.0,
+          "reason": "Category affinity +1.00, strongest base signal semantic"
+        }
+      ]
+    },
+    "after": {
+      "relevance": [
+        {
+          "video_id": "V0706",
+          "category": "Technology",
+          "creator": "C040",
+          "title": "My first week with PC building - Quick highlights",
+          "score": 1.2697842334052165,
+          "affinity": 0.9329946484874748,
+          "reason": "Category affinity +0.93, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0560",
+          "category": "Technology",
+          "creator": "C057",
+          "title": "My first week with Python automation - Expert reactions",
+          "score": 1.2484922431294103,
+          "affinity": 0.9329946484874748,
+          "reason": "Category affinity +0.93, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0646",
+          "category": "Technology",
+          "creator": "C057",
+          "title": "The story of phone cameras - Quick highlights",
+          "score": 1.213905452342407,
+          "affinity": 0.9329946484874748,
+          "reason": "Category affinity +0.93, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0637",
+          "category": "Technology",
+          "creator": "C046",
+          "title": "Revisiting phone cameras - Deep dive",
+          "score": 1.208230779278381,
+          "affinity": 0.9329946484874748,
+          "reason": "Category affinity +0.93, strongest base signal popular"
+        },
+        {
+          "video_id": "V0574",
+          "category": "Technology",
+          "creator": "C058",
+          "title": "What surprised me about Python automation - Creator diary",
+          "score": 1.1919337574724325,
+          "affinity": 0.9329946484874748,
+          "reason": "Category affinity +0.93, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0509",
+          "category": "Technology",
+          "creator": "C036",
+          "title": "My first week with robotics - Creator diary",
+          "score": 1.1845749516757802,
+          "affinity": 0.9329946484874748,
+          "reason": "Category affinity +0.93, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0557",
+          "category": "Technology",
+          "creator": "C039",
+          "title": "My first week with Python automation - Deep dive",
+          "score": 1.163810543985062,
+          "affinity": 0.9329946484874748,
+          "reason": "Category affinity +0.93, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0700",
+          "category": "Technology",
+          "creator": "C054",
+          "title": "The story of Linux desktops - Expert reactions",
+          "score": 1.1599831879197269,
+          "affinity": 0.9329946484874748,
+          "reason": "Category affinity +0.93, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0563",
+          "category": "Technology",
+          "creator": "C054",
+          "title": "Behind the scenes of Python automation - Viewer Q&A",
+          "score": 1.1549248296369141,
+          "affinity": 0.9329946484874748,
+          "reason": "Category affinity +0.93, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0684",
+          "category": "Technology",
+          "creator": "C040",
+          "title": "Five questions about Linux desktops - Creator diary",
+          "score": 1.1520935267224526,
+          "affinity": 0.9329946484874748,
+          "reason": "Category affinity +0.93, strongest base signal semantic"
+        }
+      ],
+      "balanced": [
+        {
+          "video_id": "V0706",
+          "category": "Technology",
+          "creator": "C040",
+          "title": "My first week with PC building - Quick highlights",
+          "score": 1.2697842334052165,
+          "affinity": 0.9329946484874748,
+          "reason": "Category affinity +0.93, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0560",
+          "category": "Technology",
+          "creator": "C057",
+          "title": "My first week with Python automation - Expert reactions",
+          "score": 1.2484922431294103,
+          "affinity": 0.9329946484874748,
+          "reason": "Category affinity +0.93, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0637",
+          "category": "Technology",
+          "creator": "C046",
+          "title": "Revisiting phone cameras - Deep dive",
+          "score": 1.208230779278381,
+          "affinity": 0.9329946484874748,
+          "reason": "Category affinity +0.93, strongest base signal popular"
+        },
+        {
+          "video_id": "V0509",
+          "category": "Technology",
+          "creator": "C036",
+          "title": "My first week with robotics - Creator diary",
+          "score": 1.1845749516757802,
+          "affinity": 0.9329946484874748,
+          "reason": "Category affinity +0.93, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0700",
+          "category": "Technology",
+          "creator": "C054",
+          "title": "The story of Linux desktops - Expert reactions",
+          "score": 1.1599831879197269,
+          "affinity": 0.9329946484874748,
+          "reason": "Category affinity +0.93, strongest base signal semantic"
+        },
+        {
+          "video_id": "V3811",
+          "category": "Science",
+          "creator": "C221",
+          "title": "Behind the scenes of robot motion - Quick highlights",
+          "score": 0.3833772419539416,
+          "affinity": 0,
+          "reason": "Category affinity +0.00, strongest base signal popular"
+        },
+        {
+          "video_id": "V0804",
+          "category": "Technology",
+          "creator": "C039",
+          "title": "A closer look at AI models - Creator diary",
+          "score": 1.1519652419446995,
+          "affinity": 0.9329946484874748,
+          "reason": "Category affinity +0.93, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0991",
+          "category": "Technology",
+          "creator": "C041",
+          "title": "A fresh take on battery life - Quick highlights",
+          "score": 1.1314408341735758,
+          "affinity": 0.9329946484874748,
+          "reason": "Category affinity +0.93, strongest base signal popular"
+        },
+        {
+          "video_id": "V0574",
+          "category": "Technology",
+          "creator": "C058",
+          "title": "What surprised me about Python automation - Creator diary",
+          "score": 1.1919337574724325,
+          "affinity": 0.9329946484874748,
+          "reason": "Category affinity +0.93, strongest base signal semantic"
+        },
+        {
+          "video_id": "V0906",
+          "category": "Technology",
+          "creator": "C044",
+          "title": "My first week with web design - Quick highlights",
+          "score": 1.0702454501780905,
+          "affinity": 0.9329946484874748,
+          "reason": "Category affinity +0.93, strongest base signal semantic"
+        }
+      ]
+    }
+  },
+  "peak_process_MiB": 392.70703125,
+  "adaptation": [
+    {
+      "model": "balanced",
+      "users": 20,
+      "adapted": 0,
+      "any_tech": 20,
+      "median_steps_to_first": 1.0,
+      "median_steps": null,
+      "mean_final_tech": 4.85
+    },
+    {
+      "model": "decay",
+      "users": 20,
+      "adapted": 0,
+      "any_tech": 16,
+      "median_steps_to_first": 2.0,
+      "median_steps": null,
+      "mean_final_tech": 1.3
+    },
+    {
+      "model": "dynamic",
+      "users": 20,
+      "adapted": 0,
+      "any_tech": 16,
+      "median_steps_to_first": 2.0,
+      "median_steps": null,
+      "mean_final_tech": 1.3
+    },
+    {
+      "model": "optimized",
+      "users": 20,
+      "adapted": 0,
+      "any_tech": 0,
+      "median_steps_to_first": null,
+      "median_steps": null,
+      "mean_final_tech": 0.0
+    },
+    {
+      "model": "rrf",
+      "users": 20,
+      "adapted": 0,
+      "any_tech": 0,
+      "median_steps_to_first": null,
+      "median_steps": null,
+      "mean_final_tech": 0.0
+    },
+    {
+      "model": "semantic",
+      "users": 20,
+      "adapted": 0,
+      "any_tech": 0,
+      "median_steps_to_first": null,
+      "median_steps": null,
+      "mean_final_tech": 0.0
+    },
+    {
+      "model": "session",
+      "users": 20,
+      "adapted": 0,
+      "any_tech": 16,
+      "median_steps_to_first": 2.0,
+      "median_steps": null,
+      "mean_final_tech": 1.4
+    }
+  ]
+}

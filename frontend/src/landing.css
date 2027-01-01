@@ -1,0 +1,345 @@
+.landing {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 76% 24%, #282044 0, transparent 33%), #0b0d12;
+  color: #f8fafc;
+  overflow: hidden;
+  --purple: #b7a4ff;
+  --muted: #b6b7cb;
+  --panel: #151820;
+  --raised: #201e32;
+  --text: white;
+  --line: #323147;
+}
+.landing header,
+.landing section,
+.landStrip {
+  width: min(1230px, 89%);
+  margin: auto;
+}
+.landing header,
+.landing header > div,
+.landActions,
+.landActions a,
+.landStrip,
+.landing small {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+.landing header,
+.landStrip {
+  justify-content: space-between;
+  border-bottom: 1px solid #ffffff18;
+  height: 86px;
+}
+.landing header {
+  position: relative;
+  background: transparent;
+  inset: auto;
+  padding: 0;
+  z-index: 1;
+}
+.landing a:hover {
+  color: #bcabff;
+}
+.landing .btn {
+  border: 1px solid #ffffff25;
+  border-radius: 12px;
+  padding: 12px 21px;
+  color: white;
+  display: inline-flex;
+  gap: 9px;
+  align-items: center;
+  height: auto;
+}
+.landing button.primary {
+  background: linear-gradient(115deg, #7647f4, #6035ca) !important;
+  box-shadow: 0 6px 24px #623fd534;
+}
+.landing small {
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  font-weight: 700;
+  gap: 10px;
+  color: #b59cff;
+}
+.landing small i {
+  width: 7px;
+  height: 7px;
+  background: #a3e635;
+  border-radius: 50%;
+  box-shadow: 0 0 12px #a3e635;
+}
+.landing section {
+  padding: 68px 0;
+}
+.landHero,
+.tour {
+  display: grid;
+  grid-template-columns: 1.12fr 1fr;
+  align-items: center;
+  gap: 4%;
+}
+.landing h1,
+.landing h2,
+.landing h3 {
+  font-family: "Space Grotesk Variable";
+  letter-spacing: -0.058em;
+  font-weight: 700;
+  line-height: 1.03;
+}
+.landing h1 {
+  font-size: clamp(42px, 4.83vw, 72px);
+  margin: 25px 0;
+}
+.landing h1 em {
+  font-style: normal;
+  background: linear-gradient(100deg, #d0bbff, #a78bfa);
+  color: transparent;
+  background-clip: text;
+}
+.landing p {
+  font-size: 17px;
+  line-height: 1.65;
+  color: #b3b5c7;
+  max-width: 535px;
+  margin: 20px 0 28px;
+}
+.landing .landNote {
+  font-size: 12px;
+  margin: 15px 0 0;
+  color: #a0a1b6;
+}
+.fan {
+  position: relative;
+  aspect-ratio: 1.07;
+}
+.fan > div:not(.fanCard) {
+  width: 76%;
+  aspect-ratio: 1.62;
+  border-radius: 22px;
+  overflow: hidden;
+  position: absolute;
+  box-shadow: 0 24px 40px #08091399;
+  border: 2px solid #ffffff50;
+}
+.fanBack {
+  transform: rotate(12deg);
+  right: 3%;
+  top: 3%;
+}
+.fanMid {
+  transform: rotate(3deg);
+  left: 11%;
+  top: 18%;
+}
+.fanFront {
+  transform: rotate(-8deg);
+  left: 0;
+  top: 35%;
+}
+.fanFront > div:last-child {
+  position: absolute;
+  inset: auto 0 0;
+  background: linear-gradient(transparent, #090819ee);
+  padding: 40px 20px 20px;
+}
+.fanFront span {
+  font-size: 10px;
+  letter-spacing: 0.18em;
+}
+.fanCard {
+  position: absolute;
+  right: 0;
+  bottom: 1%;
+  width: 53%;
+  padding: 5%;
+  background: #171826f5;
+  border: 1px solid #ffffff38;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px #0006;
+  display: grid;
+  gap: 12px;
+}
+.fanCard label {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr auto;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+}
+.fanCard meter {
+  width: 100%;
+  height: 12px;
+}
+.fanCard meter::-webkit-meter-optimum-value {
+  background: var(--primary);
+}
+.fanCard span {
+  color: #bbb;
+  font-size: 10px;
+}
+.landStrip {
+  border-top: 1px solid #ffffff18;
+  height: auto;
+  padding: 26px 0;
+}
+.landStrip strong {
+  font: 700 26px "Space Grotesk Variable";
+}
+.landStrip span {
+  font: 400 14px "Inter Variable";
+  color: #b8b8c8;
+  margin-left: 7px;
+}
+.landing section > h2 {
+  font-size: 42px;
+  margin: 16px 0 27px;
+}
+.landing h3,
+.fan h2 {
+  font-size: 26px;
+}
+.landActions {
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.landActions a {
+  gap: 7px;
+}
+.tour {
+  margin-top: 30px;
+  grid-template-columns: 0.8fr 1.2fr;
+}
+.tour img {
+  border: 1px solid #ffffff30;
+  border-radius: 16px;
+}
+.tour > div > button {
+  margin-top: 18px;
+  display: flex !important;
+}
+.tour input {
+  display: block;
+}
+.landing #stack {
+  border-top: 1px solid #ffffff18;
+}
+.landing #stack p {
+  max-width: 780px;
+}
+@media (max-width: 850px) {
+  .landing header > div:first-of-type {
+    display: none;
+  }
+  .landing header > div {
+    gap: 12px;
+  }
+  .landing header {
+    height: 70px;
+  }
+  .landing header .btn {
+    padding: 7px 11px;
+  }
+  .landHero,
+  .tour {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .landing section {
+    padding: 38px 0;
+  }
+  .landing h1 {
+    font-size: clamp(31px, 9.1vw, 60px);
+  }
+  .landing p {
+    font-size: 15px;
+  }
+  .fan {
+    width: min(100%, 490px);
+    margin: auto;
+  }
+  .fanCard {
+    width: 59%;
+    gap: 7px;
+  }
+  .fanCard label {
+    font-size: 10px;
+    gap: 4px;
+  }
+  .fanCard small {
+    letter-spacing: 0;
+  }
+  .landStrip {
+    gap: 14px;
+    align-items: start;
+  }
+  .landStrip strong {
+    font-size: 20px;
+  }
+  .landStrip span {
+    display: block;
+    font-size: 12px;
+    margin: 0;
+  }
+  .landing .logo em {
+    display: inline;
+  }
+  .fan h2 {
+    font-size: 17px;
+  }
+  .landActions {
+    gap: 10px;
+  }
+  .landActions .btn {
+    padding: 10px 13px;
+  }
+  .landing .logo {
+    font-size: 17px;
+  }
+  .landing .landNote {
+    font-size: 11px;
+  }
+}
+
+.landing h1 {
+  font-size: clamp(44px, 5.7vw, 86px);
+}
+.landing .logo strong {
+  color: var(--green) !important;
+}
+.landing .logo img {
+  content: url("/mark.svg") !important;
+}
+.landing .fanCard small,
+.landing .fanFront span {
+  color: var(--green);
+}
+.landing .brandFooter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-between;
+  width: min(1230px, 89%);
+  margin: auto;
+  border-top: 1px solid #ffffff22;
+  padding: 26px 0;
+  color: var(--muted);
+}
+@media (max-width: 720px) {
+  .landing h1 {
+    font-size: clamp(37px, 11vw, 62px);
+  }
+  .landing .logo img {
+    width: 30px;
+  }
+  .landing .logo {
+    gap: 4px;
+    font-size: 16px;
+  }
+  .landing header > div {
+    gap: 9px;
+  }
+}

@@ -1,0 +1,9 @@
+digraph G {graph [bgcolor="transparent" rankdir=TB pad=0.16 nodesep=.24 ranksep=.38];node [shape=box style="rounded,filled" color="#a2a6d0" fillcolor="#f2f3fc" fontname="Arial" fontcolor="#1a2042" fontsize=15 margin=".17,.12"];edge [color="#7464aa" penwidth=1.5 arrowsize=.7];UI [label="React + TypeScript\nBrowser",fillcolor="#dfd7ff"]
+API [label="FastAPI\nREST + WebSocket",fillcolor="#dcf6f7"]
+UI->API
+API->Sessions;API->Ranker;API->Studio;API->Media
+Sessions[label="Auth & activity"];Ranker[label="Hybrid ranking"];Studio[label="Creator Studio"];Media[label="Media validation"]
+Store[label="SQLite / PostgreSQL",fillcolor="#dfd7ff"]
+Sessions->Store;Studio->Store;Media->Files;Ranker->Catalogue
+Files[label="Private files"];Catalogue[label="Synthetic catalogue"]
+}

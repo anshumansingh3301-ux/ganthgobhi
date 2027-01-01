@@ -1,0 +1,80 @@
+[
+  {
+    "rate": 0.5,
+    "wall_seconds": 120.01539999997615,
+    "elapsed_seconds": 120.0102000000179,
+    "content_seconds": 60,
+    "unique_seconds": 60,
+    "completion_percentage": 100,
+    "estimated": false,
+    "legacy_seconds": 0,
+    "playback_speed": 0.5,
+    "replay_count": 0,
+    "skipped_seconds": 0
+  },
+  {
+    "rate": 0.75,
+    "wall_seconds": 80.01309999999404,
+    "elapsed_seconds": 80.009,
+    "content_seconds": 60,
+    "unique_seconds": 60,
+    "completion_percentage": 100,
+    "estimated": false,
+    "legacy_seconds": 0,
+    "playback_speed": 0.75,
+    "replay_count": 0,
+    "skipped_seconds": 0
+  },
+  {
+    "rate": 1,
+    "wall_seconds": 60.01190000000596,
+    "elapsed_seconds": 60.00770000001788,
+    "content_seconds": 60,
+    "unique_seconds": 60,
+    "completion_percentage": 100,
+    "estimated": false,
+    "legacy_seconds": 0,
+    "playback_speed": 1,
+    "replay_count": 0,
+    "skipped_seconds": 0
+  },
+  {
+    "rate": 1.25,
+    "wall_seconds": 48.013,
+    "elapsed_seconds": 48.01119999998808,
+    "content_seconds": 60,
+    "unique_seconds": 60,
+    "completion_percentage": 100,
+    "estimated": false,
+    "legacy_seconds": 0,
+    "playback_speed": 1.25,
+    "replay_count": 0,
+    "skipped_seconds": 0
+  },
+  {
+    "rate": 1.5,
+    "wall_seconds": 40.00869999998808,
+    "elapsed_seconds": 40.007199999988075,
+    "content_seconds": 60,
+    "unique_seconds": 60,
+    "completion_percentage": 100,
+    "estimated": false,
+    "legacy_seconds": 0,
+    "playback_speed": 1.5,
+    "replay_count": 0,
+    "skipped_seconds": 0
+  },
+  {
+    "rate": 2,
+    "wall_seconds": 30.01290000000596,
+    "elapsed_seconds": 30.00929999995232,
+    "content_seconds": 60,
+    "unique_seconds": 60,
+    "completion_percentage": 100,
+    "estimated": false,
+    "legacy_seconds": 0,
+    "playback_speed": 2,
+    "replay_count": 0,
+    "skipped_seconds": 0
+  }
+]

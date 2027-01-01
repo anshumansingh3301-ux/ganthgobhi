@@ -1,0 +1,59 @@
+name: recmind-rc
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: provisioner
+      POSTGRES_PASSWORD: ${PG_ADMIN_PASSWORD:?set private postgres admin password}
+      DB_PASSWORD: ${DB_PASSWORD:?set a private random hex DB_PASSWORD}
+      POSTGRES_DB: recmind
+    volumes:
+      - ./deploy/init-db.sh:/docker-entrypoint-initdb.d/10-role.sh:ro
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U recmind -d recmind"]
+      interval: 5s
+      timeout: 4s
+      retries: 20
+    restart: unless-stopped
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      RECMIND_DATABASE_URL: postgresql+psycopg://recmind:${DB_PASSWORD:?required}@db:5432/recmind
+      RECMIND_SIGNING_KEY: ${APP_KEY:?set private APP_KEY of 32 or more characters}
+      RECMIND_ORIGINS: '["http://127.0.0.1:8080"]'
+      RECMIND_LITE: "${RECMIND_LITE:-0}"
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - appdata:/app/.local
+      - models:/app/.semantic_cache
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health/ready',timeout=4)"]
+      interval: 15s
+      timeout: 7s
+      retries: 10
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+  web:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    ports: ["127.0.0.1:8080:8080"]
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD","wget","-qO-","http://127.0.0.1:8080/"]
+      interval: 20s
+      timeout: 6s
+      retries: 5
+    restart: unless-stopped
+volumes:
+  pgdata:
+  appdata:
+  models:
+

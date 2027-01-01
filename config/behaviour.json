@@ -1,0 +1,1 @@
+{"mix": [0.5, 0.3, 0.2], "windows": [1, 7, 365], "half": [0.5, 2, 45], "weights": {"like": 2, "share": 3, "save": 3, "completion": 3, "replay": 2, "follow": 4, "skip": -2, "dislike": -4, "not_interested": -6, "watch": 4, "click": 0.15}, "creator_limit": 2, "category_limit": 5, "explore": 2}

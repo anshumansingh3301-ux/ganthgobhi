@@ -1,0 +1,16 @@
+sid,vid,seconds,paused,completed,skipped,replayed
+1,V0001,38.0,False,True,False,False
+1,V0052,574.0,False,True,False,False
+1,V0103,1015.0,False,True,False,False
+1,V0154,958.0,False,True,False,False
+1,V0205,668.0,False,True,False,False
+2,V0501,33.0,False,True,False,False
+2,V0256,3.0,False,False,True,False
+2,V0552,322.0,False,True,False,False
+2,V0307,3.0,False,False,True,False
+2,V0603,633.0,False,True,False,False
+2,V0358,3.0,False,False,True,False
+2,V0654,700.0,False,True,False,False
+2,V0409,3.0,False,False,True,False
+2,V0705,676.0,False,True,False,False
+2,V0460,3.0,False,False,True,False

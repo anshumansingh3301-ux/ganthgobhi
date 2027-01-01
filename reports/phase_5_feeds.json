@@ -1,0 +1,374 @@
+{
+  "before": {
+    "relevance": [
+      {
+        "video_id": "V0141",
+        "category": "Gaming",
+        "creator": "C002",
+        "title": "A fresh take on survival builds - Quick highlights",
+        "score": 1.236802590562153,
+        "affinity": 1.0,
+        "reason": "Category affinity +1.00, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0227",
+        "category": "Gaming",
+        "creator": "C028",
+        "title": "A quick intro to puzzle games - Deep dive",
+        "score": 1.2333315467135884,
+        "affinity": 1.0,
+        "reason": "Category affinity +1.00, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0054",
+        "category": "Gaming",
+        "creator": "C007",
+        "title": "A closer look at racing games - Creator diary",
+        "score": 1.2295586586883362,
+        "affinity": 1.0,
+        "reason": "Category affinity +1.00, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0056",
+        "category": "Gaming",
+        "creator": "C004",
+        "title": "My first week with racing games - Quick highlights",
+        "score": 1.217082530123709,
+        "affinity": 1.0,
+        "reason": "Category affinity +1.00, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0241",
+        "category": "Gaming",
+        "creator": "C014",
+        "title": "A fresh take on puzzle games - Quick highlights",
+        "score": 1.210926399089083,
+        "affinity": 1.0,
+        "reason": "Category affinity +1.00, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0043",
+        "category": "Gaming",
+        "creator": "C013",
+        "title": "A fresh take on speedrunning - Viewer Q&A",
+        "score": 1.1925122605748317,
+        "affinity": 1.0,
+        "reason": "Category affinity +1.00, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0094",
+        "category": "Gaming",
+        "creator": "C007",
+        "title": "A fresh take on racing games - Creator diary",
+        "score": 1.1838453841680758,
+        "affinity": 1.0,
+        "reason": "Category affinity +1.00, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0109",
+        "category": "Gaming",
+        "creator": "C009",
+        "title": "My first week with survival builds - Creator diary",
+        "score": 1.1835475055312545,
+        "affinity": 1.0,
+        "reason": "Category affinity +1.00, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0173",
+        "category": "Gaming",
+        "creator": "C006",
+        "title": "What surprised me about team tactics - Viewer Q&A",
+        "score": 1.1703564040471843,
+        "affinity": 1.0,
+        "reason": "Category affinity +1.00, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0217",
+        "category": "Gaming",
+        "creator": "C010",
+        "title": "The best of puzzle games - Deep dive",
+        "score": 1.1614314073402872,
+        "affinity": 1.0,
+        "reason": "Category affinity +1.00, strongest base signal semantic"
+      }
+    ],
+    "balanced": [
+      {
+        "video_id": "V0141",
+        "category": "Gaming",
+        "creator": "C002",
+        "title": "A fresh take on survival builds - Quick highlights",
+        "score": 1.236802590562153,
+        "affinity": 1.0,
+        "reason": "Category affinity +1.00, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0227",
+        "category": "Gaming",
+        "creator": "C028",
+        "title": "A quick intro to puzzle games - Deep dive",
+        "score": 1.2333315467135884,
+        "affinity": 1.0,
+        "reason": "Category affinity +1.00, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0054",
+        "category": "Gaming",
+        "creator": "C007",
+        "title": "A closer look at racing games - Creator diary",
+        "score": 1.2295586586883362,
+        "affinity": 1.0,
+        "reason": "Category affinity +1.00, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0043",
+        "category": "Gaming",
+        "creator": "C013",
+        "title": "A fresh take on speedrunning - Viewer Q&A",
+        "score": 1.1925122605748317,
+        "affinity": 1.0,
+        "reason": "Category affinity +1.00, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0173",
+        "category": "Gaming",
+        "creator": "C006",
+        "title": "What surprised me about team tactics - Viewer Q&A",
+        "score": 1.1703564040471843,
+        "affinity": 1.0,
+        "reason": "Category affinity +1.00, strongest base signal semantic"
+      },
+      {
+        "video_id": "V4265",
+        "category": "Travel",
+        "creator": "C268",
+        "title": "Behind the scenes of street food - Expert reactions",
+        "score": 0.39317217865705734,
+        "affinity": 0,
+        "reason": "Category affinity +0.00, strongest base signal popular"
+      },
+      {
+        "video_id": "V3321",
+        "category": "Fitness",
+        "creator": "C202",
+        "title": "What surprised me about swimming - Quick highlights",
+        "score": 0.3901916094335044,
+        "affinity": 0,
+        "reason": "Category affinity +0.00, strongest base signal popular"
+      },
+      {
+        "video_id": "V4151",
+        "category": "Travel",
+        "creator": "C249",
+        "title": "A closer look at desert camping - Quick highlights",
+        "score": 0.3802943513509661,
+        "affinity": 0,
+        "reason": "Category affinity +0.00, strongest base signal popular"
+      },
+      {
+        "video_id": "V4270",
+        "category": "Travel",
+        "creator": "C270",
+        "title": "The best of street food - Expert reactions",
+        "score": 0.377976292001012,
+        "affinity": 0,
+        "reason": "Category affinity +0.00, strongest base signal popular"
+      },
+      {
+        "video_id": "V0442",
+        "category": "Gaming",
+        "creator": "C001",
+        "title": "A fresh take on level design - Deep dive",
+        "score": 1.068787287449568,
+        "affinity": 1.0,
+        "reason": "Category affinity +1.00, strongest base signal semantic"
+      }
+    ]
+  },
+  "after": {
+    "relevance": [
+      {
+        "video_id": "V0706",
+        "category": "Technology",
+        "creator": "C040",
+        "title": "My first week with PC building - Quick highlights",
+        "score": 1.2697842334052165,
+        "affinity": 0.9329946484874748,
+        "reason": "Category affinity +0.93, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0560",
+        "category": "Technology",
+        "creator": "C057",
+        "title": "My first week with Python automation - Expert reactions",
+        "score": 1.2484922431294103,
+        "affinity": 0.9329946484874748,
+        "reason": "Category affinity +0.93, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0646",
+        "category": "Technology",
+        "creator": "C057",
+        "title": "The story of phone cameras - Quick highlights",
+        "score": 1.213905452342407,
+        "affinity": 0.9329946484874748,
+        "reason": "Category affinity +0.93, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0637",
+        "category": "Technology",
+        "creator": "C046",
+        "title": "Revisiting phone cameras - Deep dive",
+        "score": 1.208230779278381,
+        "affinity": 0.9329946484874748,
+        "reason": "Category affinity +0.93, strongest base signal popular"
+      },
+      {
+        "video_id": "V0574",
+        "category": "Technology",
+        "creator": "C058",
+        "title": "What surprised me about Python automation - Creator diary",
+        "score": 1.1919337574724325,
+        "affinity": 0.9329946484874748,
+        "reason": "Category affinity +0.93, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0509",
+        "category": "Technology",
+        "creator": "C036",
+        "title": "My first week with robotics - Creator diary",
+        "score": 1.1845749516757802,
+        "affinity": 0.9329946484874748,
+        "reason": "Category affinity +0.93, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0557",
+        "category": "Technology",
+        "creator": "C039",
+        "title": "My first week with Python automation - Deep dive",
+        "score": 1.163810543985062,
+        "affinity": 0.9329946484874748,
+        "reason": "Category affinity +0.93, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0700",
+        "category": "Technology",
+        "creator": "C054",
+        "title": "The story of Linux desktops - Expert reactions",
+        "score": 1.1599831879197269,
+        "affinity": 0.9329946484874748,
+        "reason": "Category affinity +0.93, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0563",
+        "category": "Technology",
+        "creator": "C054",
+        "title": "Behind the scenes of Python automation - Viewer Q&A",
+        "score": 1.1549248296369141,
+        "affinity": 0.9329946484874748,
+        "reason": "Category affinity +0.93, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0684",
+        "category": "Technology",
+        "creator": "C040",
+        "title": "Five questions about Linux desktops - Creator diary",
+        "score": 1.1520935267224526,
+        "affinity": 0.9329946484874748,
+        "reason": "Category affinity +0.93, strongest base signal semantic"
+      }
+    ],
+    "balanced": [
+      {
+        "video_id": "V0706",
+        "category": "Technology",
+        "creator": "C040",
+        "title": "My first week with PC building - Quick highlights",
+        "score": 1.2697842334052165,
+        "affinity": 0.9329946484874748,
+        "reason": "Category affinity +0.93, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0560",
+        "category": "Technology",
+        "creator": "C057",
+        "title": "My first week with Python automation - Expert reactions",
+        "score": 1.2484922431294103,
+        "affinity": 0.9329946484874748,
+        "reason": "Category affinity +0.93, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0637",
+        "category": "Technology",
+        "creator": "C046",
+        "title": "Revisiting phone cameras - Deep dive",
+        "score": 1.208230779278381,
+        "affinity": 0.9329946484874748,
+        "reason": "Category affinity +0.93, strongest base signal popular"
+      },
+      {
+        "video_id": "V0509",
+        "category": "Technology",
+        "creator": "C036",
+        "title": "My first week with robotics - Creator diary",
+        "score": 1.1845749516757802,
+        "affinity": 0.9329946484874748,
+        "reason": "Category affinity +0.93, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0700",
+        "category": "Technology",
+        "creator": "C054",
+        "title": "The story of Linux desktops - Expert reactions",
+        "score": 1.1599831879197269,
+        "affinity": 0.9329946484874748,
+        "reason": "Category affinity +0.93, strongest base signal semantic"
+      },
+      {
+        "video_id": "V3811",
+        "category": "Science",
+        "creator": "C221",
+        "title": "Behind the scenes of robot motion - Quick highlights",
+        "score": 0.3833772419539416,
+        "affinity": 0,
+        "reason": "Category affinity +0.00, strongest base signal popular"
+      },
+      {
+        "video_id": "V0804",
+        "category": "Technology",
+        "creator": "C039",
+        "title": "A closer look at AI models - Creator diary",
+        "score": 1.1519652419446995,
+        "affinity": 0.9329946484874748,
+        "reason": "Category affinity +0.93, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0991",
+        "category": "Technology",
+        "creator": "C041",
+        "title": "A fresh take on battery life - Quick highlights",
+        "score": 1.1314408341735758,
+        "affinity": 0.9329946484874748,
+        "reason": "Category affinity +0.93, strongest base signal popular"
+      },
+      {
+        "video_id": "V0574",
+        "category": "Technology",
+        "creator": "C058",
+        "title": "What surprised me about Python automation - Creator diary",
+        "score": 1.1919337574724325,
+        "affinity": 0.9329946484874748,
+        "reason": "Category affinity +0.93, strongest base signal semantic"
+      },
+      {
+        "video_id": "V0906",
+        "category": "Technology",
+        "creator": "C044",
+        "title": "My first week with web design - Quick highlights",
+        "score": 1.0702454501780905,
+        "affinity": 0.9329946484874748,
+        "reason": "Category affinity +0.93, strongest base signal semantic"
+      }
+    ]
+  }
+}
